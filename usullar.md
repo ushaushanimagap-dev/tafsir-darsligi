@@ -16,8 +16,9 @@ Manbalar (satr raqamlari shu fayllarga tegishli):
 | 2 | Ixtilof bayoni | Muallifning o'zi ixtilofni ochiq aytadi | Fotiha taqdimi |
 | 3 | Mahzufni taqdir qilish | Aytilmagan so'z o'rniga qo'yiladi | Fotiha taqdimi |
 | 4 | Muqaddar savolga javob | Yozilmagan savolga javob beriladi | Fotiha taqdimi, Fotiha 2 |
-| 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2 |
+| 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2, Fotiha 3 |
 | 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi | Fotiha 2, Fotiha 3 |
+| 7 | Aqidaviy tanzih | Alloh sifatining lug'aviy ma'nosi Unga munosib emas bo'lsa, Allohga yarasha ma'noda izohlanadi | Fotiha 3 |
 
 *Bir izohda bir necha usul jamlanishi mumkin.*
 
@@ -207,6 +208,19 @@ Sharhlar: Soviy jomid qavlni «وهو الصحيح» deb tarjih qiladi. Futuhot 
 
 > **Talabaga eslatma:** Bu masalada ixtilof bor. Jaloloyn tarjih qilmagan. Soviy va Futuhot jomid qavlni tarjih qilgan. Boshqa kitoblardan ham tekshirib ko'ring.
 
+**5.6. «الرحمة»: zot sifatimi yoki fe'l sifatimi** (Jaloloyn, Fotiha 3, satr 54)
+
+> { الرحمن الرحيم } أي ذي الرحمة وهي إرادة الخير لأهله
+
+Biz topgan o'qishlar:
+
+- **sifati zot** — rahmat Allohning irodasi, ya'ni yaxshilikni xohlashi (Jaloloyn: «إرادة الخير»);
+- **sifati fe'l** — rahmat Allohning ish-harakati, ya'ni ne'mat berib yaxshilik qilishi («المتفضل المحسن»).
+
+**Muallif holati:** (a) Jaloloyn bittasini tanlagan: «إرادة الخير» deb sifati zot ma'nosini yozgan. Soviy ikkinchi o'qish ham to'g'ri deydi.
+
+Sharhlar: Soviy (satr 81-82): «أشار بذلك إلى أنهما صفتا ذات، ويصح أن يكونا صفتي فعل، أي المتفضل المحسن». Futuhotda sifati fe'l haqida gap topilmadi.
+
 ---
 
 ## 6. Lafzni izohlash
@@ -248,6 +262,28 @@ Sharhlar: Soviy (satr 77-79) nega shunday ta'riflanganini aytadi. Rahmat aslida 
 «عالم» so'zi «علامة», ya'ni «belgi» so'zidan olingan. Chunki olam o'zini yaratgan zotga belgi bo'lib turadi.
 
 Sharhlar: Futuhot (satr 147189, OCR) bu ibora Boyzoviyniki ekanini aytadi: «وقوله: وهو من العلامة الخ عبارة البيضاوي، والعالم اسم لما يعلم به كالخاتم والقالب». Soviy (satr 72-73) olam nega belgi ekanini tushuntiradi: «علامة على موجده لأنه حادث، وكل حادث يحتاج إلى محدث».
+
+---
+
+## 7. Aqidaviy tanzih
+
+**Ta'rif.** Muallif Allohning bir sifatini Unga munosib ma'noda izohlaydi. Bu o'sha sifatning lug'aviy ma'nosi Alloh haqida mumkin bo'lmaganda qilinadi. Lug'aviy ma'no o'rniga uning natijasi (غاية) olinadi.
+
+**Nimaga kerak.** Talaba Allohning sifatini yaratilganlar sifatiga o'xshatib qo'ymaydi. U Jaloloyn nega oddiy ma'noni emas, aynan shu ma'noni yozganini tushunadi.
+
+**Misollar**
+
+**7.1. «الرحمة»: qalb yumshoqligi emas, yaxshilikni xohlash** (Jaloloyn, Fotiha 3, satr 54)
+
+> { الرحمن الرحيم } أي ذي الرحمة وهي إرادة الخير لأهله
+
+Lug'atda «رحمة» qalb yumshoqligi (رقة القلب) demak. Bu ma'no Alloh haqida mumkin emas. Shuning uchun u o'z natijasi bilan izohlanadi: «إرادة الخير», ya'ni yaxshilikni xohlash. Alloh haqida shu ma'no olinadi.
+
+«لأهله» so'zi: Futuhotda u «المؤمنين» deb ochiladi, ya'ni rahmat mo'minlarga yo'naltiriladi.
+
+Sharhlar: Soviy (satr 73-82): «والرحمة في الأصل رقة في القلب، تقتضي التفضل والإحسان، وهي بهذا المعنى مستحيلة في حقه تعالى، فتحمل على غايتها، لأن ما استحال على الله باعتبار مبدئه، وورد، يطلق ويراد منه لازمه وغايته». Futuhot (satr 147196-147198, OCR): «والرحمة في الأصل رقة في القلب تقتضي ms5407 التفضل والخير وهي يهذا الاعتبار تستحيل في حقه تعالى فتحمل على غايتها كما قال وهي ارادة الخير لأمله المؤمنين كنظائرها من الصفات». Futuhot «لأهله» o'rniga OCR'da «لأمله» yozilgan.
+
+Bu misol 5-usulga ham kiradi: 5.6 ga qarang. Jaloloyn «إرادة الخير» deb sifati zotni tanlagan.
 
 ---
 
