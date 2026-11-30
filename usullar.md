@@ -19,8 +19,28 @@ Manbalar (satr raqamlari shu fayllarga tegishli):
 | 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2, Fotiha 3 |
 | 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi | Fotiha 2, Fotiha 3 |
 | 7 | Aqidaviy tanzih | Alloh sifatining lug'aviy ma'nosi Unga munosib emas bo'lsa, Allohga yarasha ma'noda izohlanadi | Fotiha 3 |
+| 8 | Qiroat bayoni | Muallif qiroatni eslatib, boshqa o'qishni va uning ma'nosini yoki nahviy natijasini aytadi | Fotiha 4 |
 
 *Bir izohda bir necha usul jamlanishi mumkin.*
+
+## Usullar jamlanishi
+
+Jaloloyn bitta izohda bir necha usulni birga ishlatadi. Shuning uchun izohni bitta usulga solib qo'ymasdan, undagi hamma usulni birga ko'rish kerak. Talaba shunga o'rgansa, biz hali yoritmagan usullarni o'zi payqaydi va ularni chiqarib oladi (istixroj). Quyida uchta birlashgan misol.
+
+**1. Fotiha taqdimi: «ويقدر في أولها قولوا ...»** — usullar: **3 + 4**.
+«قولوا» so'zi tushirib qoldirilgan so'z sifatida taqdir qilinadi (3). Shu bilan yozilmagan savolga javob beriladi (4).
+
+**2. Fotiha 2: «{ رب العالمين } أي مالك ...»** — usullar: **6 (sinonim) + 5**.
+«رب» so'zi «مالك» bilan izohlanadi (6). Bir necha ma'nodan bittasi tanlanadi (5). Soviy: «اقتصر المفسر على المالك».
+
+**3. Fotiha 3: «أي ذي الرحمة وهي إرادة الخير لأهله»** — usullar: **6, 7, 5**.
+
+- **6 (so'zning asli):** «ذي الرحمة»; ikkala ism «رحم» dan, mubolag'a vaznida (Soviy, satr 73-78);
+- **6 (ta'rif):** «إرادة الخير»;
+- **7 (tanzih):** rahmatning lug'aviy ma'nosi o'rniga uning natijasi olingan;
+- **5.6:** sifati zot tanlangan, sifati fe'l emas;
+- **5.7 (jim):** «الرحمن» bilan «الرحيم» orasidagi farq aytilmagan.
+
 
 ---
 
@@ -221,6 +241,21 @@ Biz topgan o'qishlar:
 
 Sharhlar: Soviy (satr 81-82): «أشار بذلك إلى أنهما صفتا ذات، ويصح أن يكونا صفتي فعل، أي المتفضل المحسن». Futuhotda sifati fe'l haqida gap topilmadi.
 
+**5.7. «الرحمن» va «الرحيم» farqi** (Jaloloyn, Fotiha 3, satr 54)
+
+> { الرحمن الرحيم } أي ذي الرحمة وهي إرادة الخير لأهله
+
+Biz topgan o'qishlar:
+
+- **Rahmon katta ne'matlar beruvchi, Rahim mayda ne'matlar beruvchi** (Soviy);
+- **Rahmon barcha mo'minga madad, Rahim tavba qilganlarga** (Ali (r.a.)ga nisbat berilgan rivoyat, Futuhot).
+
+**Muallif holati:** (c) Jaloloyn jim. U ikkala ismni bitta ibora bilan izohlaydi va ular orasidagi farqni aytmaydi.
+
+Sharhlar: Soviy (satr 20-22, basmala qismida): «والرحمن المنعم بجلائل النعم، كما وكيفا دنيا وأخرى، والرحيم المنعم بدقائقها كذلك». Futuhot (satr 147104-147106, OCR): «روي عن هلي بن ابي طالب كرم الله وجهه أنه قال ... وأما الرحمن فهو عون لكل من آمن به وهو اسم لم يم به غيره، وأما الرحيم فهو لمن تاب وامن وعمل صالحا».
+
+> **Talabaga eslatma:** Bu masalada farq bor. Jaloloyn aytmagan. Soviy aytgan. Boshqa kitoblardan ham tekshirib ko'ring.
+
 ---
 
 ## 6. Lafzni izohlash
@@ -287,6 +322,41 @@ Bu misol 5-usulga ham kiradi: 5.6 ga qarang. Jaloloyn «إرادة الخير» 
 
 ---
 
+## 8. Qiroat bayoni
+
+**Ta'rif.** Muallif qiroat haqida gapirganda boshqa o'qishni va uning ma'nosini yoki nahviy natijasini aytadi. Bunday joyda bizning vazifamiz: a) shu yerdagi barcha o'qishlarni sanash va sharhlarda topilgan qorilarni yozish; b) muallif qaysi o'qishni asos qilib olganini ko'rsatish.
+
+Muallifning qiroatdagi mazhabi butun kitob ko'rib chiqilgach aniqlanadi; shuning uchun har bir qiroat misoli shu yerga yozib boriladi.
+
+**Nimaga kerak.** Talaba oyatning ikki o'qilishida ma'no yoki grammatika qanday farq qilishini ko'radi va muallifning asosiy o'qishini biladi.
+
+**Misollar**
+
+**8.1. «مالك» / «ملك»** (Jaloloyn, Fotiha 4, satr 57-60)
+
+> ومن قرأ مالك فمعناه مالك الأمر كله في يوم القيامة أو هو موصوف بذلك دائما كغافر الذنب فصح وقوعه صفة لمعرفة
+
+Biz topgan o'qishlar:
+
+- **«ملك»** (alifsiz) — asosiy o'qish. Soviy (satr 91): «قوله: { ملك يوم الدين }». Soviy (satr 98-100): «في لفظ { ملك } قراءتين سبعيتين، الأولى بحذف الألف والوصف بها ظاهر، والثانية، بإثباتها وفيها إشكال».
+- **«مالك»** (alifli) — Osim, Kisoiy, Ya'qub o'qishi. Qolganlar «ملك» o'qiydi; bu Haramayn ahlining ham o'qishi. Futuhot (satr 147220-147222, Boyzoviydan, OCR): «مالك يوم الدين بإثبات الألف قراءة عاصم والكساني ويعقوب ... قرا الباقون ملك بحذف الالف وهي قراعة أعل الحرمين». Futuhot (satr 147230-147231, Karxiydan, OCR): «ومن قرا مالك) أي بالألف كسامع اسم فاعل من ملك ملكا بالكسر وهو الكسائي وعاصم».
+
+**Muallif holati:** asosiy o'qish «ملك». «مالك» ni Jaloloyn «ومن قرأ» bilan ikkinchi o'qish sifatida keltiradi.
+
+> **Matn haqida ogohlantirish.** OpenITI JK000818 nusxasi lemmani «مالك» (Hafs) deb yozgan, ya'ni oyat matni Hafsga o'zgartirilgan. Soviy esa Jaloloyn asosiy matnini «ملك» deb keltiradi. Lemma Jaloloynning «ومن قرأ» / «وفي قراءة» so'zlariga zid kelgan joyda Soviyning lemmasiga ergashamiz.
+
+**Qiroat mazhabini aniqlash uchun ma'lumotlar**
+
+| Oyat | Fayldagi lemma | Asosiy o'qish | Dalil |
+|------|----------------|---------------|-------|
+| 1:4 | «مالك» | «ملك» | Soviy satr 91 va 98-101 |
+| 2:259 | «ننشزها» (zay) | «ننشرها» (ra) | Jaloloyn izohi (satr 1984-1985: «من أنشر ونشر»); Futuhot satr 11816, OCR: «والعامل فيها ننشرها» |
+| 3:146 | «قاتل» | «قتل» | Soviy satr 10515-10517: «وجملة قتل خبرها ... وعلى القراءة الثانية يكون الضمير فاعل قاتل» |
+
+Qorilar nomi faqat sharhlarda topilganicha yoziladi. Yangi misollar shu jadvalga qo'shib boriladi.
+
+---
+
 ## Hali misol topilmagan kuzatuvlar
 
 Bu kuzatuvlar oldingi ro'yxatda bor edi, lekin Fotihada ularga misol topilmadi. Keyingi suralarda misol topilsa, shu faylga qo'shiladi.
@@ -294,3 +364,4 @@ Bu kuzatuvlar oldingi ro'yxatda bor edi, lekin Fotihada ularga misol topilmadi. 
 - **Maf'ul bih keltirish.** Muallif fe'lning maf'ul bihini keltirib, fe'l muta'addiy yoki lozim ekanini ko'rsatadi.
 - **«Maf'ul yo'q — maqsad fe'lning o'zi».** Muta'addiy fe'lning maf'uli aytilmagan, chunki maqsad fe'lning o'zi.
 - **Sababi nuzul.** Oyatning nozil bo'lish sababi keltiriladi.
+- **Qayd bilan cheklash (nomzod).** Muallif so'zni qayd bilan toraytiradi. Misol: «لأهله» (Fotiha 3). Futuhot uni «المؤمنين» deb izohlaydi (satr 147198, OCR: «لأمله المؤمنين»). Yana misol topilmaguncha usul qilinmaydi.
