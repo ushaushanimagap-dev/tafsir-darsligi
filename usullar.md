@@ -1,128 +1,260 @@
 # Jaloloyn manhaji — usullar
 
-## Dastlabki kuzatuvlar (Fotiha va Baqarada tekshiriladi)
+Bu faylda Jaloloyn tafsirining usullari jamlangan. Har bir usulga Fotiha surasidan misol keltirilgan. Misol ostida ikki hoshiyaning so'zi qisqa beriladi: Soviy va Futuhot.
 
-1. sinonim (muqobil so'z)
-2. ikki ehtimoldan birini tarjih
-3. ikki ma'noni ham taqrir
-4. maf'ul bih keltirib fe'lning muta'addiy/lozimligini bayon
-5. muta'addiy fe'lning maf'uli yo'q, maqsad fe'lning o'zi
-6. sababi nuzul
-7. jumlaning bir necha tarkibi va har biri bo'yicha ma'no
-8. bir necha tarkibdan birini keltirib tarjihga ishora
-9. ixtilofli masalada qisqa jumla bilan bir qavlni tarjih
+Manbalar (satr raqamlari shu fayllarga tegishli):
 
-## Tasdiqlangan usullar (misollar bilan)
+- **Jaloloyn**: `manba/0911Suyuti.TafsirJalalayn.JK000818-ara1`
+- **Soviy**: `manba/hoshiyatus-soviy/1241IbnMuhammadKhalwatiSawi.HashiyaCalaTafsirJalalayn.Tafsir02096-ara1`
+- **Futuhot**: `manba/futuhotul-ilohiyya/1204SulaymanJamal.FutuhatIlahiyya.Kraken220727035853-ara1`. Bu matn tuzatilmagan OCR. Undan olingan iqtiboslar xatolari bilan, o'zgartirilmasdan beriladi.
+
+## Umumiy jadval
+
+| № | Usul | Qisqa ta'rif | Misollar joyi |
+|---|------|--------------|---------------|
+| 1 | Sura taqdimi | Tafsirdan oldin sura haqida ma'lumot beriladi | Fotiha taqdimi |
+| 2 | Ixtilof bayoni | Muallifning o'zi ixtilofni ochiq aytadi | Fotiha taqdimi |
+| 3 | Mahzufni taqdir qilish | Aytilmagan so'z o'rniga qo'yiladi | Fotiha taqdimi |
+| 4 | Muqaddar savolga javob | Yozilmagan savolga javob beriladi | Fotiha taqdimi, Fotiha 2 |
+| 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2 |
+| 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi | Fotiha 2, Fotiha 3 |
 
 *Bir izohda bir necha usul jamlanishi mumkin.*
 
-| № | Usul | Misol joyi |
-|---|------|------------|
-| 1 | Sura taqdimi | Fotiha taqdimi |
-| 2 | Ixtilof bayoni | Fotiha taqdimi |
-| 3 | Mahzufni taqdir qilish | Fotiha taqdimi |
-| 4 | Muqaddar savolga javob | Fotiha taqdimi, Fotiha 2 |
-| 5 | Bir necha tarkib yoki qavldan birini tanlash | Fotiha 2 |
-| 6 | Ikki ma'noni ham qoldirish (taqrir) | Fotiha 2 |
-| 7 | Lafzning ta'rifi | Fotiha 2 |
-| 8 | Ishtiqoq (so'zning asli) | Fotiha 2 |
-| 9 | Sinonim (muqobil so'z) | Fotiha 2 |
+---
 
+## 1. Sura taqdimi
 
-### 1. Sura taqdimi
+**Ta'rif.** Muallif tafsirni boshlashdan oldin sura haqida qisqa ma'lumot beradi. Sura Makkada yoki Madinada nozil bo'lganini va oyatlari sonini aytadi.
 
-Ta'rif: tafsirdan oldin sura haqida ma'lumot berish (makkiy/madaniy, oyatlar soni).
+**Nimaga kerak.** Talaba oyatlarni o'qishdan oldin sura qachon tushganini va necha oyatdan iborat ekanini biladi.
 
-Jaloloyn misoli (Fotiha, sura taqdimi; manba `0911Suyuti.TafsirJalalayn.JK000818-ara1`, satr 40):
+**Misollar**
+
+**1.1. Fotiha taqdimi** (Jaloloyn, satr 40)
+
 > مكية سبع آيات
 
-Sharhlar: Futuhot (satr 146937-146950) «مكية» so'zini sharhlab makkiy/madaniy ixtilofini keltiradi (aksariyat makkiy, Mujohid madaniy, deyilgan: ikki marta nozil bo'lgan); Soviyda sura taqdimi sharhi topilmadi.
+Jaloloyn bu yerda ikki narsani aytadi. Birinchisi: sura makkiy, ya'ni Makkada nozil bo'lgan. Ikkinchisi: suraning yetti oyati bor.
 
-### 2. Ixtilof bayoni
+Sharhlar: Futuhot (satr 146937-146938, OCR) «مكية» so'zida boshqa qavllarni ham keltiradi: «أي في قول الاكثر، وقال مجاهد: مدنية، وقيل: نزلت مرتين». Keyin Bag'aviydan «والأول أصح» degan so'zni naql qiladi. Soviyda sura taqdimiga sharh topilmadi.
 
-Ta'rif: ixtilofni keltirish; bu yerda ikki ehtimol shart bilan berilgan, birortasi tarjih qilinmagan.
+Jaloloyn bu yerda bitta qavlni yozgan, boshqa qavllar sharhdan ma'lum bo'ladi. Shuning uchun bu joy 5-usulga ham misol bo'la oladi.
 
-Jaloloyn misoli (Fotiha, sura taqdimi, satr 40-41):
-> مكية سبع آيات بالبسملة إن كانت منها والسابعة صراط الذين إلى آخرها وإن لم تكن منها فالسابعة غير المغضوب إلى آخرها
+---
 
-Sharhlar: Futuhot (satr 146994-147012, «الخطيب» nomli manbadan) basmala Fotihaning oyati ekanini (Makka, Kufa, Shofe'iy) va oyat emasligini (Madina, Basra, Sham, Molik, Avzo'iy) keltiradi; Futuhot (satr 146975-146977) Jaloloyn iborasi noaniq, boshqacha aytilsa ravshanroq bo'lardi deydi, Jaloloyn qaysi qavlni afzal ko'rganini aytmaydi; Soviyda bu ixtilof haqida gap topilmadi.
+## 2. Ixtilof bayoni
 
-### 3. Mahzufni taqdir qilish
+**Ta'rif.** Muallifning o'zi masalada ixtilof borligini ochiq aytadi va har bir qavlni ko'rsatadi. Ba'zan bir qavlni tarjih qiladi, ya'ni kuchliroq deb tanlaydi. Ba'zan tarjih qilmaydi.
 
-Ta'rif: gap to'g'ri bo'lishi uchun tushirib qoldirilgan so'zni taqdir qilib qo'yish.
+**Nimaga kerak.** Talaba masalada bir necha qavl borligini biladi va muallif ulardan birini tanlagan-tanlamaganini ajrata oladi.
 
-Jaloloyn misoli (Fotiha, sura taqdimi, satr 41):
-> ويقدر في أولها قولوا
+**Misollar**
 
-Sharhlar: Futuhot (satr 147021-147023) «قولوا» qayerga taqdir qilinishini aytadi (basmala Fotihadan bo'lsa basmaladan oldin yoki keyin, bo'lmasa «الحمد لله»dan oldin); Soviyda topilmadi.
+**2.1. Basmala va Fotihaning yettinchi oyati** (Jaloloyn, Fotiha taqdimi, satr 40-41)
 
-### 4. Muqaddar savolga javob (جواب سؤال مقدر)
+> سبع آيات بالبسملة إن كانت منها والسابعة صراط الذين إلى آخرها وإن لم تكن منها فالسابعة غير المغضوب إلى آخرها
 
-Ta'rif: o'ylanishi mumkin bo'lgan e'tirozga javob berish. Bu yerdagi e'tiroz: «Alloh o'zini o'zi maqtaydimi, «Sanga ibodat qilamiz» deydimi?»; javob: «قولوا» taqdir qilinadi, shunda Fotiha bandalar gapi bo'ladi.
+Fotiha yetti oyat ekanida ixtilof yo'q. Ixtilof basmalada: u Fotihaning oyatimi yoki yo'qmi. Jaloloyn ikki qavlni shart bilan beradi:
 
-Jaloloyn misoli (Fotiha, sura taqdimi, satr 41-42):
+- **1-qavl.** Basmala Fotihadan bo'lsa, u birinchi oyat bo'ladi. Unda yettinchi oyat «صراط الذين» dan sura oxirigacha.
+- **2-qavl.** Basmala Fotihadan bo'lmasa, yettinchi oyat «غير المغضوب» dan sura oxirigacha.
+
+**Tarjih:** Jaloloyn tarjih qilmagan. U ikki qavlni «إن كانت» va «وإن لم تكن» shartlari bilan beradi, qaysi biri kuchli ekanini aytmaydi.
+
+Sharhlar: Futuhot (satr 146994-146995, OCR) al-Xatibdan har qavlning egalarini keltiradi. 1-qavl: «آية من الفاتحة وعليه قراء مكة والكوفة ونقهاؤهما وابن المبارك والشافعي», ya'ni Makka va Kufa qorilari va faqihlari, Ibn al-Muborak, Shofe'iy. 2-qavl: «وقيل: ليست متها وعليه قراء المدينة والبصرة والشام ونقهاؤها والأوزاعي ومالك», ya'ni Madina, Basra va Sham qorilari va faqihlari, Avzo'iy, Molik. Futuhot (satr 146975-146977, OCR) bu iborani noaniq deydi: «هذا التعبير يوهم أنها ان لم تكن منها فليست سبعا». Ya'ni ibora «basmala Fotihadan bo'lmasa, sura yetti oyat bo'lmaydi» degan xayolni berishi mumkin. Futuhot boshqacha tartib taklif qilib, shunday aytilsa «لكان أوضح» deydi. Soviy bu ixtilofni muhokama qilmagan.
+
+---
+
+## 3. Mahzufni taqdir qilish
+
+**Ta'rif.** Oyatda bir so'z aytilmagan, lekin ma'no uni talab qiladi. Muallif shu so'zni o'rniga qo'yib, gapni ochib beradi. Aytilmagan so'z «mahzuf», uni o'rniga qo'yish esa «taqdir» deyiladi.
+
+**Nimaga kerak.** Taqdir qilingan so'zni bilmagan talaba gap kimning tilidan aytilganini yoki kimga qaratilganini noto'g'ri tushunishi mumkin.
+
+**Misollar**
+
+**3.1. Fotiha boshidagi «قولوا»** (Jaloloyn, Fotiha taqdimi, satr 41-42)
+
 > ويقدر في أولها قولوا ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد
 
-Sharhlar: Futuhot (satr 147033-147037) sababini tushuntiradi: «قولوا» taqdir qilinmasa «الحمد لله» va undan keyingisi Allohning o'z so'zi bo'lib qolishi mumkin edi, endi hammasi bandalar gapi (e'tiroz savol ko'rinishida aniq aytilmagan, shu ma'noda ishora); Soviyda topilmadi.
+«قولوا» — «aytinglar» degani. Jaloloyn bu so'zni Fotiha boshiga taqdir qiladi.
 
-Jaloloyn misoli (Fotiha 2, satr 46-51):
+**Nega kerak:** «إياك نعبد» — «Senga ibodat qilamiz» — aniq bandalarning so'zi. Undan oldingi qism esa, ya'ni «الحمد لله» va undan keyingi oyatlar, Allohning o'zini o'zi maqtashi deb o'qilishi mumkin. Unda Fotihaning bir qismi Allohning so'zi, qolgani bandalarning so'zi bo'lib qoladi. «قولوا» taqdir qilinsa, butun Fotiha bandalarning so'zi bo'ladi. Shunda sura boshi «إياك نعبد» ga mos keladi. Jaloloyn bu sababni o'zi aytadi: «ليكون ما قبل إياك نعبد مناسبا له».
+
+Sharhlar: Futuhot (satr 147033-147037, OCR) buni ochiq yozadi: «ولو ترك هذا التقدير لاحتمل أن قوله الحمد لله رب العالمين إلى آخرها ثناء من الله على نفسه». Lekin Futuhot bu o'qishni xato demaydi: «وهو صحيح في حد ذاته». Taqdirning foydasi shundaki, suraning ikki qismi bir xil bo'ladi: «والتوافق أبلغ من التخالف». Futuhot (satr 147021-147022, OCR) «قولوا» qayerga qo'yilishini ham aytadi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «الحمد لله» dan oldin. Soviyda bu taqdirga sharh topilmadi.
+
+Demak, «قولوا» siz o'qish xato emas, lekin sura ikki xil so'zlovchiga bo'linib qoladi; taqdir uni bir butun qiladi.
+
+---
+
+## 4. Muqaddar savolga javob (جواب سؤال مقدر)
+
+**Ta'rif.** O'quvchining ko'nglida bir savol tug'ilishi mumkin. Muallif savolni yozmaydi, faqat javobini beradi. Talaba savolni o'zi topib olishi kerak.
+
+**Nimaga kerak.** Savolni topgan talaba muallif bu so'zni nega qo'shganini tushunadi.
+
+**Misollar**
+
+**4.1. «قولوا»** (Jaloloyn, Fotiha taqdimi, satr 41-42)
+
+> ويقدر في أولها قولوا ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد
+
+**Savol:** Qur'on Allohning kalomi. «إياك نعبد» — «Senga ibodat qilamiz» — esa bandaning so'zi. Unda Fotiha kimning tilidan aytilgan? Undagi hamdni Alloh o'zi aytyaptimi?
+
+**Javob:** Fotiha boshiga «قولوا» taqdir qilinadi. Demak, suradagi so'zlar bandalarniki: Alloh bandalariga shunday aytishni o'rgatgan.
+
+**Javob bo'lgan so'zlar:** «ويقدر في أولها قولوا» va «بكونها من مقول العباد».
+
+Eslatma: bu matn 3-usulga ham misol. Bir joyda bir necha usul bo'lishi mumkin.
+
+Sharhlar: Futuhot (satr 147033-147036, OCR) javobni shunday xulosa qiladi: «فتكون الفاتحة كلها من مقول العباد». Futuhot Allohning o'zini maqtashini o'z-o'zicha to'g'ri deb biladi va An'om hamda Kahf suralarining boshini misol qiladi: «كما في فاتحة الأنسام وناتحة الكهف». Demak, savolning asli Alloh o'zini maqtashida emas, balki suraning bir qismi «إياك نعبد» ga mos kelmay qolishida. Soviyda topilmadi.
+
+**4.2. «العالمين» nega «ين» bilan jam' qilingan** (Jaloloyn, Fotiha 2, satr 50)
+
 > وغلب في جمعه بالياء والنون أولى العلم على غيرهم
 
-Bu misolda e'tiroz: «العالم» rasmiy ravishda aqlli zotlar uchun bo'lgan «ين/ون» jam'i bilan nega jam' qilingan? Javob: taghlib (aqlli zotlar ustun qilingan).
+**Savol:** «عالم» so'ziga insonlar, jinlar, farishtalar, hayvonlar va boshqa maxluqlar kiradi. «ين» va «ون» bilan yasaladigan jam' esa aql egalari uchun ishlatiladi. Unda nega aqlsiz maxluqlarni ham o'z ichiga olgan so'z «العالمين» deb jam' qilingan?
 
-Sharhlar: Futuhot (satr 147189-147193, Boyzoviydan) javobni taghlib bilan beradi: `وإنسا جمعه لقل ما تحته من الأجناس المخلفة وغلب العقلاء منهم نجع بالياء والنون كاتر أوصافهم`; Soviy (satr 70-71) taghlibni aytib, boshqa qavlni ham keltiradi: `وقيل: لا تغليب، بل هو اسم وضع لذوي العلم من الملائكة والثقلين، وتناوله لغيرهم بطريق التبع`; Futuhot (satr 147192-147193) shu qavlni va yana «الناس» ma'nosini ham keltiradi; savol «nega ين/ون» deb ochiq yozilmagan, javob ma'nosi bor.
+**Javob:** Taghlib. Ilm egalari boshqalardan ustun qo'yilgan, shuning uchun jam' ularga qarab yasalgan.
 
-### 5. Bir necha tarkib yoki qavldan birini tanlash
+**Javob bo'lgan so'zlar:** «وغلب ... أولى العلم على غيرهم».
 
-Ta'rif: gapning bir necha tarkibi/ma'nosi bo'lishi mumkin bo'lganda, bittasini tanlab keltirish.
+Sharhlar: Soviy (satr 71-72) ilm egalari nega ustun qo'yilganini aytadi: «أي لشرفهم». Futuhot (satr 147191-147192, OCR) Boyzoviy iborasini keltiradi: «وغلب العقلاء منهم نجع بالياء والنون كاتر أوصافهم». Soviy va Futuhot bu yerda boshqa qavllarni ham keltiradi (5-usul, 5.4-misolga qarang).
 
-Jaloloyn misoli (Fotiha 2, satr 46):
+---
+
+## 5. Bir necha tarkib yoki qavl
+
+**Ta'rif.** Bir jumlani bir necha xil tarkib qilish yoki bir necha xil tushunish mumkin. Muallif ulardan bittasini yozadi. Boshqa o'qishlar borligini sharhlardan bilamiz. So'ng qaraymiz: muallif (a) bittasini tanlaganmi, (b) hammasini qoldirganmi yoki (c) jim turganmi.
+
+**Nimaga kerak.** Talaba Jaloloyn yozgan narsa yagona qavl emasligini biladi va muallifning tanlovini boshqa qavllardan ajrata oladi.
+
+Har misolda faqat biz topgan o'qishlar sanaladi. Boshqa kitoblarda yana qavllar bo'lishi mumkin.
+
+**Misollar**
+
+**5.1. «الحمد لله» jumlasining turi** (Jaloloyn, Fotiha 2, satr 46)
+
 > { الحمد لله } جملة خبرية قصد بها الثناء على الله بمضمونها
 
-Sharhlar: Futuhot (satr 147126-147127) va Soviy (satr 44-45) jumlani «لفظا خبرية، معنى إنشائية» deb izohlaydi (Futuhot: `خبرية اي لفظأ وإنشائية معنى لحصول الحمد بالتكلم بها`; Soviy: `خبرية أي لفظا وهي إنشائية معنى بدليل قوله: (قصد الثناء)`); bu raqib qavl sifatida emas, Jaloloyn so'zini shunday tushuntirish sifatida berilgan; Jaloloyn bir qavlni tanlagani haqida alohida gap topilmadi.
+Biz topgan o'qishlar:
 
-Jaloloyn misoli (Fotiha 2, satr 46-47): «ال» jinsiya (Jaloloyn iborasi shunga ishora qiladi, Soviy bo'yicha)
-> { الحمد لله } جملة خبرية قصد بها الثناء على الله بمضمونها على أنه تعالى مالك لجميع الحمد من الخلق
+- **lafzan xabariya** — jumlaning shakli xabar, ya'ni bir narsani bildiradi;
+- **ma'nan insha'iya** — maqsad xabar berish emas, balki shu gapni aytish bilan Allohga hamd aytishdir.
 
-Sharhlar: Soviy (satr 46-51): `وفي ذلك إشارة إلى أن أل في الحمد جنسية، وهو الأولى من جعلها استغراقية أو عهدية`; Jaloloyn qaysi qavlni tanlagani sharhda ko'rsatilgan; Futuhot (satr 147129): `وأل في الحمد للجنس`.
+**Muallif holati:** bu yerda tanlov yo'q. Jaloloyn «خبرية» deydi va darhol «قصد بها الثناء» deb qo'shadi. Sharhlar bu ikki jihatni bir-biriga raqib qavl sifatida emas, Jaloloyn so'zining izohi sifatida beradi: shakli xabar, maqsadi hamd.
 
-Jaloloyn misoli (Fotiha 2, satr 49-50): taghlib
+Sharhlar: Soviy (satr 44-45): «(خبرية) أي لفظا وهي إنشائية معنى بدليل قوله: (قصد الثناء)». Futuhot (satr 147126, OCR): «خبرية اي لفظأ وإنشائية معنى لحصول الحمد بالتكلم بها».
+
+**5.2. «الحمد» dagi «ال»** (Jaloloyn, Fotiha 2, satr 46-47)
+
+> على أنه تعالى مالك لجميع الحمد من الخلق
+
+Biz topgan o'qishlar (Soviy, satr 46-50):
+
+- **jinsiya** — hamd degan narsaning o'zi Allohga tegishli;
+- **istighroqiya** — hamdning barcha donalari Allohga tegishli;
+- **ahdiyya** — ma'lum bir hamd nazarda tutilgan;
+- Soviy so'fiylarning qarashini ham keltiradi: «واختار الصوفية أنها للعدد قائلين: إنه تعالى لما علم عجز خلقه عن كنه حمده، حمد نفسه بنفسه». Ular nazdida bu — Allohning o'zi o'ziga aytgan hamdi.
+
+**Muallif holati:** (a) Jaloloyn «ال» haqida ochiq gapirmaydi. Lekin uning «مالك لجميع الحمد» iborasi jinsiyaga ishora qiladi va shu qavl afzal. Bu Soviyning so'zi: «وفي ذلك إشارة إلى أن أل في الحمد جنسية، وهو الأولى من جعلها استغراقية أو عهدية».
+
+Sharhlar: Soviy istighroqiya va ahdiyya nega afzal emasligini ham aytadi: «أما الأول فلأنه ليس في طاقة العبيد حصر أفراد الحمد، وأما الثاني فلقصوره». Futuhot (satr 147129, OCR) Karxiydan: «وأل في الحمد للجنس».
+
+**5.3. «لله» dagi «ل»** (Jaloloyn, Fotiha 2, satr 46-47)
+
+> على أنه تعالى مالك لجميع الحمد من الخلق أو مستحق لأن يحمدوه
+
+Biz topgan o'qishlar:
+
+- **milk (egalik)** — Alloh barcha hamdning egasi. Maxluqlardan chiqqan har bir hamd unga tegishli.
+- **istihqoq (haqdorlik)** — Alloh hamd qilinishga loyiq zot. Unga hamd aytish uning haqqidir.
+- **ixtisos (xoslik)** — hamd faqat Allohga xos (Futuhot).
+
+Talaba uchun farq: milk ma'nosida hamd bor narsa, Alloh uning egasi. Istihqoq ma'nosida esa hamd Allohning haqqi, bandalar uni ado etishlari kerak.
+
+**Muallif holati:** (b) Jaloloyn ikkalasini «أو» bilan qoldirgan.
+
+Sharhlar: Soviy (satr 51-52) ikkalasini tarjihsiz aytadi: «أشار بذلك إلى أن اللام في { لله } للملك أو للاستحقاق». Futuhot (satr 147128-147129, OCR) Karxiydan uchinchisini afzal ko'radi: «وأولى منهما كونها للاختصاص».
+
+**5.4. «العالمين» dagi taghlib** (Jaloloyn, Fotiha 2, satr 50)
+
 > وغلب في جمعه بالياء والنون أولى العلم على غيرهم
 
-Sharhlar: Soviy (satr 70-71) qarama-qarshi qavlni keltiradi: `وقيل: لا تغليب، بل هو اسم وضع لذوي العلم من الملائكة والثقلين، وتناوله لغيرهم بطريق التبع`.
+Biz topgan o'qishlar:
 
-### 6. Ikki ma'noni ham qoldirish (taqrir)
+- **taghlib bor** — «عالم» hamma maxluqni o'z ichiga oladi, jam' esa ilm egalariga qarab yasalgan (Jaloloyn).
+- **taghlib yo'q** — so'zning asli ilm egalari, ya'ni farishtalar, insonlar va jinlar uchun qo'yilgan, boshqalar ularga ergashib kiradi. Soviy (satr 70-71): «وقيل: لا تغليب، بل هو اسم وضع لذوي العلم من الملائكة والثقلين، وتناوله لغيرهم بطريق التبع».
+- **bu yerda murod odamlar** — Futuhot (satr 147193, OCR) Boyzoviydan: «وقيل: عتى به الناس ههنا» (OCR yozuvi shunday).
 
-Ta'rif: «yoki» bilan ikki ma'noni keltirib, ikkalasini ham to'g'ri deb qoldirish.
+**Muallif holati:** (a) Jaloloyn taghlibni tanlagan, boshqa qavlni aytmagan.
 
-Jaloloyn misoli (Fotiha 2, satr 46-47):
-> مالك لجميع الحمد من الخلق أو مستحق لأن يحمدوه
+Sharhlar: Soviy ikkinchi qavlni «وقيل» bilan keltiradi. Futuhot (satr 147192-147193, OCR) Boyzoviydan ikkinchi qavlni ham keltiradi: «وقيل: اسم وضيع لذوي العلم من الملانكة والتقلين وتناوله لغيرهم على بيل الاسباع».
 
-Sharhlar: Soviy (satr 52) ikki ma'noni tarjihsiz beradi: `أشار بذلك إلى أن اللام في { لله } للملك أو للاستحقاق`; Futuhot (satr 147128-147129) ixtisosni afzal ko'radi: `وأولى منهما كونها للاختصاص`.
+**5.5. «الله» ismi: jomidmi yoki mushtaqmi** (Jaloloyn, Fotiha 2, satr 47-48)
 
-### 7. Lafzning ta'rifi
-
-Ta'rif: tafsir davomida bir lafzning ma'nosi yoki mohiyatini ta'riflash.
-
-Jaloloyn misoli (Fotiha 2, satr 47-48):
 > والله علم على المعبود بحق
 
-Sharhlar: Soviy (satr 52-55) to'g'ri qavl: `علم شخص عربي مرتجل جامد وهو الصحيح`, Zamaxshariy: `إنه اسم جنس صار علما بالغلبة مشتق من أله`; Futuhot (satr 147132-147141) shuni takrorlaydi (`عربي مرتجل جامد اي غير مشتق وهو الصحيح، وعند الزمخشري ...`).
+Biz topgan o'qishlar:
 
-### 8. Ishtiqoq (so'zning asli)
+- **jomid** — «الله» boshqa so'zdan olinmagan atoqli ism. Soviy (satr 53): «علم شخص عربي مرتجل جامد وهو الصحيح».
+- **mushtaq** — asli jins ismi bo'lgan, ko'p ishlatilib atoqli ismga aylangan va bir o'zakdan olingan. Soviy Zamaxshariydan naql qiladi (satr 54-55): «إنه اسم جنس صار علما بالغلبة مشتق من أله». Soviy o'zakning boshqa variantlarini ham sanaydi: «أله», «وله», «لاه».
 
-Ta'rif: so'zning kelib chiqishini (qaysi o'zakdan ekanini) ko'rsatish.
+**Muallif holati:** (c) Jaloloyn jim. U «علم على المعبود بحق» deydi, lekin jomid yoki mushtaq ekanini aytmaydi.
 
-Jaloloyn misoli (Fotiha 2, satr 50-51):
-> وهو من العلامة لأنه علامة على موجده
+Sharhlar: Soviy jomid qavlni «وهو الصحيح» deb tarjih qiladi. Futuhot (satr 147140, OCR) ham shunday: «جامد اي غير مشتق وهو الصحيح، وعند الزمخشري».
 
-Sharhlar: Futuhot (satr 147189-147191) Boyzoviydan: `وقوله: وهو من العلامة الخ عبارة البيضاوي، والعالم اسم لما يعلم به كالخاتم والقالب`; Soviy (satr 72-73) «علامة» ma'nosini izohlaydi; boshqa ishtiqoq topilmadi.
+> **Talabaga eslatma:** Bu masalada ixtilof bor. Jaloloyn tarjih qilmagan. Soviy va Futuhot jomid qavlni tarjih qilgan. Boshqa kitoblardan ham tekshirib ko'ring.
 
-### 9. Sinonim (muqobil so'z)
+---
 
-Ta'rif: qiyin yoki ko'p ma'noli so'zni boshqa, aniqroq so'z bilan almashtirib izohlash.
+## 6. Lafzni izohlash
 
-Jaloloyn misoli (Fotiha 2, satr 48):
+**Ta'rif.** Muallif oyatdagi so'zning ma'nosini ochib beradi. Buni uch yo'l bilan qiladi: a) sinonim bilan; b) ta'rif bilan; c) so'zning asli bilan.
+
+**Nimaga kerak.** Talaba so'zning aynan shu oyatdagi ma'nosini aniq biladi.
+
+**Misollar**
+
+**6.1. Sinonim bilan: «رب»** (Jaloloyn, Fotiha 2, satr 48)
+
 > { رب العالمين } أي مالك جميع الخلق
 
-Sharhlar: Soviy (satr 64-65): `الرب يطلق على السيد والمالك والمعبود والثابت والمصلح، اقتصر المفسر على المالك لكونه المناسب للمقام`; Futuhot (satr 147167-147168, OCR): `الرب لغة السيد والمالك والثابت والمود والمصلح، والظاهر أنه هثا الالك اعسين`.
+«رب» so'zi «مالك», ya'ni «ega» so'zi bilan izohlangan. «العالمين» esa «جميع الخلق», ya'ni «barcha maxluqlar» deb ochilgan.
+
+Sharhlar: Soviy (satr 64-65) «رب» so'zining bir necha ma'nosini sanab, muallif shulardan birini tanlaganini aytadi: «الرب يطلق على السيد والمالك والمعبود والثابت والمصلح، اقتصر المفسر على المالك لكونه المناسب للمقام». Futuhot (satr 147167-147168, OCR): «والظاهر أنه هثا الالك». Bir necha ma'nodan birini tanlash 5-usulga ham kiradi.
+
+**6.2. Ta'rif bilan: «الله»** (Jaloloyn, Fotiha 2, satr 47-48)
+
+> والله علم على المعبود بحق
+
+«الله» — haq bilan ibodat qilinadigan zotning atoqli ismi.
+
+Sharhlar: Soviy (satr 53-54) «atoqli ism» degani nima ekanini ochadi: «ومعنى كونه علم شخص، أنه علم على ذات معينة مستجمعة لصفات الكمال». Bu ismning jomid yoki mushtaqligi haqidagi ixtilof 5.5-misolda.
+
+**6.3. Ta'rif bilan: «الرحمن الرحيم»** (Jaloloyn, Fotiha 3, satr 54)
+
+> { الرحمن الرحيم } أي ذي الرحمة وهي إرادة الخير لأهله
+
+Jaloloyn avval ikki ismni «ذي الرحمة», ya'ni «rahmat sohibi» deb izohlaydi. So'ng rahmatning o'zini ta'riflaydi: «إرادة الخير لأهله» — yaxshilikni uning ahliga iroda qilish.
+
+Sharhlar: Soviy (satr 77-79) nega shunday ta'riflanganini aytadi. Rahmat aslida «رقة في القلب», ya'ni qalb yumshoqligi. Bu ma'no Alloh haqida muhol, shuning uchun uning natijasi nazarda tutiladi: «فتحمل على غايتها». Soviy (satr 80-81) yana qo'shadi: «أشار بذلك إلى أنهما صفتا ذات، ويصح أن يكونا صفتي فعل». Futuhot (satr 147197-147198, OCR) ham shu ma'noni aytadi: «تستحيل في حقه تعالى فتحمل على غايتها».
+
+**6.4. So'zning asli bilan: «عالم»** (Jaloloyn, Fotiha 2, satr 50-51)
+
+> وهو من العلامة لأنه علامة على موجده
+
+«عالم» so'zi «علامة», ya'ni «belgi» so'zidan olingan. Chunki olam o'zini yaratgan zotga belgi bo'lib turadi.
+
+Sharhlar: Futuhot (satr 147189, OCR) bu ibora Boyzoviyniki ekanini aytadi: «وقوله: وهو من العلامة الخ عبارة البيضاوي، والعالم اسم لما يعلم به كالخاتم والقالب». Soviy (satr 72-73) olam nega belgi ekanini tushuntiradi: «علامة على موجده لأنه حادث، وكل حادث يحتاج إلى محدث».
+
+---
+
+## Hali misol topilmagan kuzatuvlar
+
+Bu kuzatuvlar oldingi ro'yxatda bor edi, lekin Fotihada ularga misol topilmadi. Keyingi suralarda misol topilsa, shu faylga qo'shiladi.
+
+- **Maf'ul bih keltirish.** Muallif fe'lning maf'ul bihini keltirib, fe'l muta'addiy yoki lozim ekanini ko'rsatadi.
+- **«Maf'ul yo'q — maqsad fe'lning o'zi».** Muta'addiy fe'lning maf'uli aytilmagan, chunki maqsad fe'lning o'zi.
+- **Sababi nuzul.** Oyatning nozil bo'lish sababi keltiriladi.
