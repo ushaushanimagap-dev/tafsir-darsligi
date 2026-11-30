@@ -32,7 +32,7 @@ Ta'rif: ixtilofni keltirish; bu yerda ikki ehtimol shart bilan berilgan, birorta
 Jaloloyn misoli (Fotiha, sura taqdimi, satr 40-41):
 > مكية سبع آيات بالبسملة إن كانت منها والسابعة صراط الذين إلى آخرها وإن لم تكن منها فالسابعة غير المغضوب إلى آخرها
 
-Sharhlar: Futuhot (satr 146994-147012, xatib Sharbiniydan) basmala Fotihaning oyati ekanini (Makka, Kufa, Shofe'iy) va oyat emasligini (Madina, Basra, Sham, Molik, Avzo'iy) keltiradi; Futuhot (satr 146975-146977) Jaloloyn iborasi noaniq, boshqacha aytilsa ravshanroq bo'lardi deydi, Jaloloyn qaysi qavlni afzal ko'rganini aytmaydi; Soviyda bu ixtilof haqida gap topilmadi.
+Sharhlar: Futuhot (satr 146994-147012, «الخطيب» nomli manbadan) basmala Fotihaning oyati ekanini (Makka, Kufa, Shofe'iy) va oyat emasligini (Madina, Basra, Sham, Molik, Avzo'iy) keltiradi; Futuhot (satr 146975-146977) Jaloloyn iborasi noaniq, boshqacha aytilsa ravshanroq bo'lardi deydi, Jaloloyn qaysi qavlni afzal ko'rganini aytmaydi; Soviyda bu ixtilof haqida gap topilmadi.
 
 ### 3. Mahzufni taqdir qilish
 
