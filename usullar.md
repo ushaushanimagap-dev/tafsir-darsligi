@@ -81,12 +81,12 @@ Jaloloyn misoli (Fotiha 2, satr 46):
 
 Sharhlar: Futuhot (satr 147126-147127) va Soviy (satr 44-45) jumlani «لفظا خبرية، معنى إنشائية» deb izohlaydi (Futuhot: `خبرية اي لفظأ وإنشائية معنى لحصول الحمد بالتكلم بها`; Soviy: `خبرية أي لفظا وهي إنشائية معنى بدليل قوله: (قصد الثناء)`); bu raqib qavl sifatida emas, Jaloloyn so'zini shunday tushuntirish sifatida berilgan; Jaloloyn bir qavlni tanlagani haqida alohida gap topilmadi.
 
-Jaloloyn misoli (Fotiha 2, satr 46-51):
-> { الحمد } ... «ال» jinsiya: Jaloloyn iborasi shunga ishora qiladi
+Jaloloyn misoli (Fotiha 2, satr 46-47): «ال» jinsiya (Jaloloyn iborasi shunga ishora qiladi, Soviy bo'yicha)
+> { الحمد لله } جملة خبرية قصد بها الثناء على الله بمضمونها على أنه تعالى مالك لجميع الحمد من الخلق
 
 Sharhlar: Soviy (satr 46-51): `وفي ذلك إشارة إلى أن أل في الحمد جنسية، وهو الأولى من جعلها استغراقية أو عهدية`; Jaloloyn qaysi qavlni tanlagani sharhda ko'rsatilgan; Futuhot (satr 147129): `وأل في الحمد للجنس`.
 
-Jaloloyn misoli (Fotiha 2, satr 48-50): taghlib
+Jaloloyn misoli (Fotiha 2, satr 49-50): taghlib
 > وغلب في جمعه بالياء والنون أولى العلم على غيرهم
 
 Sharhlar: Soviy (satr 70-71) qarama-qarshi qavlni keltiradi: `وقيل: لا تغليب، بل هو اسم وضع لذوي العلم من الملائكة والثقلين، وتناوله لغيرهم بطريق التبع`.
