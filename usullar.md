@@ -15,17 +15,19 @@ Manbalar (satr raqamlari shu fayllarga tegishli):
 | 1 | Sura taqdimi | Tafsirdan oldin sura haqida ma'lumot beriladi | Fotiha taqdimi |
 | 2 | Ixtilof bayoni | Muallifning o'zi ixtilofni ochiq aytadi | Fotiha taqdimi |
 | 3 | Mahzufni taqdir qilish | Aytilmagan so'z o'rniga qo'yiladi | Fotiha taqdimi |
-| 4 | Muqaddar savolga javob | Yozilmagan savolga javob beriladi | Fotiha taqdimi, Fotiha 2 |
-| 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2, Fotiha 3 |
-| 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi | Fotiha 2, Fotiha 3 |
+| 4 | Muqaddar savolga javob | Yozilmagan savolga javob beriladi | Fotiha taqdimi, Fotiha 2, Fotiha 4 |
+| 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2, Fotiha 3, Fotiha 4 |
+| 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi | Fotiha 2, Fotiha 3, Fotiha 4 |
 | 7 | Aqidaviy tanzih | Alloh sifatining lug'aviy ma'nosi Unga munosib emas bo'lsa, Allohga yarasha ma'noda izohlanadi | Fotiha 3 |
 | 8 | Qiroat bayoni | Muallif qiroatni eslatib, boshqa o'qishni va uning ma'nosini yoki nahviy natijasini aytadi | Fotiha 4 |
+| 9 | Qur'ondan shohid keltirish | Muallif izohini boshqa oyat bilan tasdiqlaydi yoki Qur'ondagi o'xshash holga qiyoslaydi | Fotiha 4 |
+| 10 | Murodni ta'yin qilish | Muallif umumiy ibora nimani anglatishini aniq aytadi | Fotiha 4 |
 
 *Bir izohda bir necha usul jamlanishi mumkin.*
 
 ## Usullar jamlanishi
 
-Jaloloyn bitta izohda bir necha usulni birga ishlatadi. Shuning uchun izohni bitta usulga solib qo'ymasdan, undagi hamma usulni birga ko'rish kerak. Talaba shunga o'rgansa, biz hali yoritmagan usullarni o'zi payqaydi va ularni chiqarib oladi (istixroj). Quyida uchta birlashgan misol.
+Jaloloyn bitta izohda bir necha usulni birga ishlatadi. Shuning uchun izohni bitta usulga solib qo'ymasdan, undagi hamma usulni birga ko'rish kerak. Talaba shunga o'rgansa, biz hali yoritmagan usullarni o'zi payqaydi va ularni chiqarib oladi (istixroj). Quyida to'rtta birlashgan misol.
 
 **1. Fotiha taqdimi: «ويقدر في أولها قولوا ...»** — usullar: **3 + 4**.
 «قولوا» so'zi tushirib qoldirilgan so'z sifatida taqdir qilinadi (3). Shu bilan yozilmagan savolga javob beriladi (4).
@@ -40,6 +42,16 @@ Jaloloyn bitta izohda bir necha usulni birga ishlatadi. Shuning uchun izohni bit
 - **7 (tanzih):** rahmatning lug'aviy ma'nosi o'rniga uning natijasi olingan;
 - **5.6:** sifati zot tanlangan, sifati fe'l emas;
 - **5.7 (jim):** «الرحمن» bilan «الرحيم» orasidagi farq aytilmagan.
+
+**4. Fotiha 4: «{ مالك يوم الدين } أي الجزاء وهو يوم القيامة وخص بالذكر ...»** — usullar: **6, 5, 10, 4, 9, 8, 4 (nahviy)**.
+
+- **6 (sinonim):** «الدين» — «الجزاء» (6.5);
+- **5:** «الدين» ning ma'nolaridan «الجزاء» tanlangan (5.8), va ikki javob «أو» bilan qoldirilgan (5.9);
+- **10:** «يوم الدين» — «يوم القيامة»;
+- **4:** nega aynan shu kun xos qilingan (4.3);
+- **9:** «لمن الملك اليوم لله» oyati shohid sifatida, «غافر الذنب» o'xshash holat sifatida;
+- **8:** «مالك» qiroati;
+- **4 (nahviy):** ism fo'ilning idofasi va ma'rifaga sifat bo'lishi (4.4).
 
 
 ---
@@ -142,6 +154,26 @@ Sharhlar: Futuhot (satr 147033-147036, OCR) javobni shunday xulosa qiladi: «ف�
 **Javob bo'lgan so'zlar:** «وغلب ... أولى العلم على غيرهم».
 
 Sharhlar: Soviy (satr 71-72) ilm egalari nega ustun qo'yilganini aytadi: «أي لشرفهم». Futuhot (satr 147191-147192, OCR) Boyzoviy iborasini keltiradi: «وغلب العقلاء منهم نجع بالياء والنون كاتر أوصافهم». Soviy va Futuhot bu yerda boshqa qavllarni ham keltiradi (5-usul, 5.4-misolga qarang).
+
+**4.3. «وخص بالذكر لأنه لا ملك ظاهرا فيه لأحد إلا لله تعالى»** (Jaloloyn, Fotiha 4, satr 57-58)
+
+> وخص بالذكر لأنه لا ملك ظاهرا فيه لأحد إلا لله تعالى
+
+**Savol:** Alloh barcha kunlarning egasi. Nega aynan shu kun xos qilib aytildi?
+
+**Javob:** o'sha kuni hech kimning zohiriy mulki yo'q.
+
+Sharhlar: Futuhot (satr 147267-147268, Qurtubiydan, OCR) savolni ochiq yozadi: «ووجه ثالث يقال لم خصص يوم الدين وهو مالك يوم الدين وغيره4 قيل له : لأن في الدنيا كانوا منازعين في الملك مثل فرعون ونمرود وغيرهما». Soviy (satr 94-96): «فتحصل أن الوصف بالملكية ثابت أزلا، وظهوره يكون يوم القيامة، لإقرار جميع الخلق به».
+
+**4.4. «فصح وقوعه صفة لمعرفة»: nahviy savol** (Jaloloyn, Fotiha 4, satr 59-60)
+
+> أو هو موصوف بذلك دائما كغافر الذنب فصح وقوعه صفة لمعرفة
+
+**Savol:** ism fo'ilning idofasi lafziy, shuning uchun u nakira bo'lib qoladi. U ma'rifaga qanday sifat bo'ladi?
+
+**Javob:** Allohning sifatlari doimiy, shuning uchun idofa haqiqiy bo'ladi.
+
+Sharhlar: Soviy (satr 100-102) savolni ochiq yozadi: «وفيها إشكال، وهو أن (مالك) اسم فاعل، وإضافته لفظية لا تفيدة التعريف، فكيف توصف المعرفة بالنكرة؟ وأجاب المفسر». Futuhot (satr 147238-147240, Karxiy, OCR): «وهذا جواب ما يقال إفسافة اسم الفاعل اضاقة غير حقيقية فلا تكون معطية معتى التعريف، فكيف ماغ وقوعه وصفا للمعرفة».
 
 ---
 
@@ -256,6 +288,30 @@ Sharhlar: Soviy (satr 20-22, basmala qismida): «والرحمن المنعم ب�
 
 > **Talabaga eslatma:** Bu masalada farq bor. Jaloloyn aytmagan. Soviy aytgan. Boshqa kitoblardan ham tekshirib ko'ring.
 
+**5.8. «أي الجزاء»: «الدين» ning ma'nolari** (Jaloloyn, Fotiha 4, satr 57)
+
+> { مالك يوم الدين } أي الجزاء
+
+Biz topgan o'qishlar: «الدين» so'zining bir necha ma'nosi bor (din, toat, jazo). Jaloloyn «الجزاء» ni tanlagan.
+
+**Muallif holati:** (a) Jaloloyn bittasini tanlagan.
+
+Sharhlar: Soviy (satr 93-94): «قوله: (أي الجزاء) أي بالثواب للمؤمنين والعقاب للكفار». Futuhot (satr 147225): «قوله : (أي الجزاء) أي بالثواب للمؤمنين والعقاب للكفار». Ular faqat «الجزاء» ni (savob va azob) ochadi, boshqa ma'nolarni aytmaydi.
+
+> Bu xulosa sharhlarda topilmadi — tadqiqotchi xulosasi.
+
+**5.9. «مالك الأمر كله في يوم القيامة أو هو موصوف بذلك دائما»** (Jaloloyn, Fotiha 4, satr 59)
+
+> فمعناه مالك الأمر كله في يوم القيامة أو هو موصوف بذلك دائما
+
+Biz topgan o'qishlar: ikki javob «أو» bilan birlashgan: 1) «مالك الأمر كله في يوم القيامة»; 2) «موصوف بذلك دائما».
+
+**Muallif holati:** (b) ikkala javob qoldirilgan.
+
+Sharhlar: Soviy (satr 102-105) bir fikr sifatida o'qiydi: «إن قصد به المضي أو الدوام، كما هو شأن أوصاف الله تعالى، فإضافته حقيقة، والتعويل على القرائن». Futuhot (satr 147256-147257, Karxiy, OCR): «والتعويل على القرائن والسقامات اهكرخى». Qurtubi ro'yxatida Zajjoj birinchi yo'lni afzal ko'radi, Futuhot (satr 147266-147267, OCR): «والوجه الأول أم بالعربية وأقعد في طريقها قاله أبو القاسم الزجاجي».
+
+> Bu xulosa sharhlarda topilmadi — tadqiqotchi xulosasi.
+
 ---
 
 ## 6. Lafzni izohlash
@@ -297,6 +353,14 @@ Sharhlar: Soviy (satr 77-79) nega shunday ta'riflanganini aytadi. Rahmat aslida 
 «عالم» so'zi «علامة», ya'ni «belgi» so'zidan olingan. Chunki olam o'zini yaratgan zotga belgi bo'lib turadi.
 
 Sharhlar: Futuhot (satr 147189, OCR) bu ibora Boyzoviyniki ekanini aytadi: «وقوله: وهو من العلامة الخ عبارة البيضاوي، والعالم اسم لما يعلم به كالخاتم والقالب». Soviy (satr 72-73) olam nega belgi ekanini tushuntiradi: «علامة على موجده لأنه حادث، وكل حادث يحتاج إلى محدث».
+
+**6.5. Sinonim bilan: «الدين»** (Jaloloyn, Fotiha 4, satr 57)
+
+> { مالك يوم الدين } أي الجزاء
+
+«الدين» so'zi «الجزاء», ya'ni «jazo» so'zi bilan izohlangan. Ma'no tanlovi haqida 5.8 ga qarang.
+
+Sharhlar: Soviy (satr 93-94): «أي بالثواب للمؤمنين والعقاب للكفار». Futuhot (satr 147225): xuddi shu so'zlar.
 
 ---
 
@@ -343,6 +407,13 @@ Biz topgan o'qishlar:
 
 **Muallif holati:** asosiy o'qish «ملك». «مالك» ni Jaloloyn «ومن قرأ» bilan ikkinchi o'qish sifatida keltiradi.
 
+**Ma'no farqi.** «ملك» va «مالك» ma'nosi bir xil emas.
+
+- **ملك:** buyruq va qaytarish bilan tasarruf qilish. **مالك:** o'zi egalik qilgan narsada tasarruf qilish. Futuhot (satr 147223-147224, Boyzoviydan, OCR): «والمالك بالألف هو المصرف في الأعيان المملوكة كيف شاء من الملك بكسر الميم الملك بحلف الألف هو المتصرف بالأمر والنهي ms5408 في المأمورين من الملك بضم الميم».
+- **Qaysi biri balandroq?** Soviy (satr 106-109) ikkala qavlni tarjihsiz beradi: «فقيل: { ملك } أعم وأبلغ من (مالك) إذ كل ملك مالك، ولا عكس ... وقيل: (مالك) أبلغ لما فيه من زيادة البناء».
+- Karxiy (Futuhot, satr 147230-147231, OCR): «وكلتا القراء تين متواترة فلا ترجيح بينهما».
+- **Zot sifati va fe'l sifati.** Qurtubiy (Futuhot, satr 147272-147273, OCR): «إن وصف الله مبحانه وتعالى بأنه ملك كان ذلك من صفات ذاته … وان وصف بأنه مالك كان ذلك من صفات قعله». Ya'ni «ملك» zot sifati, «مالك» fe'l sifati.
+
 > **Matn haqida ogohlantirish.** OpenITI JK000818 nusxasi lemmani «مالك» (Hafs) deb yozgan, ya'ni oyat matni Hafsga o'zgartirilgan. Soviy esa Jaloloyn asosiy matnini «ملك» deb keltiradi. Lemma Jaloloynning «ومن قرأ» / «وفي قراءة» so'zlariga zid kelgan joyda Soviyning lemmasiga ergashamiz.
 
 **Qiroat mazhabini aniqlash uchun ma'lumotlar**
@@ -354,6 +425,50 @@ Biz topgan o'qishlar:
 | 3:146 | «قاتل» | «قتل» | Soviy satr 10515-10517: «وجملة قتل خبرها ... وعلى القراءة الثانية يكون الضمير فاعل قاتل» |
 
 Qorilar nomi faqat sharhlarda topilganicha yoziladi. Yangi misollar shu jadvalga qo'shib boriladi.
+
+---
+
+## 9. Qur'ondan shohid keltirish
+
+**Ta'rif.** Muallif izohini boshqa oyat bilan tasdiqlaydi yoki Qur'ondagi o'xshash holga (nazir) qiyoslaydi.
+
+**Nimaga kerak.** Talaba izohning Qur'ondan dalili borligini ko'radi va oyatlarni bir-biri bilan bog'lashni o'rganadi.
+
+**Misollar**
+
+**9.1. «بدليل لمن الملك اليوم لله»** (Jaloloyn, Fotiha 4, satr 58)
+
+> بدليل لمن الملك اليوم لله
+
+Jaloloyn «لا ملك ظاهرا فيه لأحد» so'zining dalili sifatida G'ofir surasidagi oyatni keltiradi.
+
+Sharhlar: Futuhot (satr 147217-147219, Abu Su'uddan, OCR): «وهو الأنسب بمقام الإضافة إلى يوم الدين، كما في قوله تعالى: ولمن الملك اليوم لله الواحد القهار) ([غافر: 16] اهابو السود». Futuhot (satr 147222, Boyzoviydan): «ويعضدها قوله تعالى: (لمن الملك اليوم لله الواحد القهار)». Soviy (satr 96-98) oyatni savol-javob sifatida tahlil qiladi: «قوله: (لله) جواب منه تعالى عن السؤال».
+
+**9.2. «كغافر الذنب»: Qur'ondagi o'xshash holat** (Jaloloyn, Fotiha 4, satr 59)
+
+> كغافر الذنب
+
+«غافر الذنب» Qur'onda (G'ofir, 3) vaqt bilan bog'lanmagan sifat sifatida kelgan. Jaloloyn «مالك» ni shunga o'xshatadi.
+
+Sharhlar: Futuhot (satr 147242-147243, OCR) uni vaqt bilan bog'lanmagan idofa uchun misol qiladi: «وهذا هر المش في مالك يوم الدين أي أنه غير مقيد بزمان كفافر الدنب، فإن المراد به العموم». Sharhlar uni aniq «nazir» deb atamaydi. Soviyda «غافر» haqida gap topilmadi.
+
+---
+
+## 10. Murodni ta'yin qilish
+
+**Ta'rif.** Muallif umumiy iborada aynan nima nazarda tutilganini aniq aytadi.
+
+**Nimaga kerak.** Talaba umumiy so'zdan aynan nima murod ekanini biladi.
+
+**Misollar**
+
+**10.1. «وهو يوم القيامة»** (Jaloloyn, Fotiha 4, satr 57)
+
+> { مالك يوم الدين } أي الجزاء وهو يوم القيامة
+
+«يوم الدين» — Qiyomat kuni.
+
+Sharhlar: bu haqda alohida izoh topilmadi.
 
 ---
 
