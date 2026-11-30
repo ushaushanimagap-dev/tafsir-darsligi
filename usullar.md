@@ -51,3 +51,19 @@ Jaloloyn misoli (Fotiha, sura taqdimi, satr 41-42):
 > ويقدر في أولها قولوا ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد
 
 Sharhlar: Futuhot (satr 147033-147037) sababini tushuntiradi: «قولوا» taqdir qilinmasa «الحمد لله» va undan keyingisi Allohning o'z so'zi bo'lib qolishi mumkin edi, endi hammasi bandalar gapi (e'tiroz savol ko'rinishida aniq aytilmagan, shu ma'noda ishora); Soviyda topilmadi.
+
+Jaloloyn misoli (Fotiha 2, satr 46-51):
+> وغلب في جمعه بالياء والنون أولى العلم على غيرهم
+
+Bu misolda e'tiroz: «العالم» rasmiy ravishda aqlli zotlar uchun bo'lgan «ين/ون» jam'i bilan nega jam' qilingan? Javob: taghlib (aqlli zotlar ustun qilingan).
+
+Sharhlar: Futuhot (satr 147189-147193, Boyzoviydan) javobni taghlib bilan beradi: `وإنسا جمعه لقل ما تحته من الأجناس المخلفة وغلب العقلاء منهم نجع بالياء والنون كاتر أوصافهم`; Soviy (satr 70-71) taghlibni aytib, boshqa qavlni ham keltiradi: `وقيل: لا تغليب، بل هو اسم وضع لذوي العلم من الملائكة والثقلين، وتناوله لغيرهم بطريق التبع`; Futuhot (satr 147192-147193) shu qavlni va yana «الناس» ma'nosini ham keltiradi; savol «nega ين/ون» deb ochiq yozilmagan, javob ma'nosi bor.
+
+### 5. Bir necha tarkibdan birini tanlash
+
+Ta'rif: gapning bir necha tarkibi/ma'nosi bo'lishi mumkin bo'lganda, bittasini tanlab keltirish.
+
+Jaloloyn misoli (Fotiha 2, satr 46):
+> { الحمد لله } جملة خبرية قصد بها الثناء على الله بمضمونها
+
+Sharhlar: Futuhot (satr 147126-147127) va Soviy (satr 44-45) jumlani «لفظا خبرية، معنى إنشائية» deb izohlaydi (Futuhot: `خبرية اي لفظأ وإنشائية معنى لحصول الحمد بالتكلم بها`; Soviy: `خبرية أي لفظا وهي إنشائية معنى بدليل قوله: (قصد الثناء)`); bu raqib qavl sifatida emas, Jaloloyn so'zini shunday tushuntirish sifatida berilgan; Jaloloyn bir qavlni tanlagani haqida alohida gap topilmadi.
