@@ -13,3 +13,5 @@ Bu faylda kelajakdagi muqaddima uchun qaydlar yig'iladi.
 5. Muallifning qiroat mazhabi butun kitobdan keyin aniqlanadi.
 
 6. Matn ogohlantirishi: OpenITI nusxasida ba'zi oyat lemmalari Hafsga o'zgartirilgan; Soviy lemmasi asos qilinadi.
+
+7. Maqsad — oyat tafsiri emas, Jaloloyn sohibining tafsir uslubi. Yangi usul chiqqanda to'liq tushuntiriladi; takrorlangan usulning faqat nomi aytiladi.

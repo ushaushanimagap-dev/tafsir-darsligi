@@ -28,8 +28,9 @@ OpenITI nusxasidagi (JK000818) Jaloloyn matnida ba'zi xatolar bor. Bunday joyda 
 | 7 | Aqidaviy tanzih | Alloh sifatining lug'aviy ma'nosi Unga munosib emas bo'lsa, Allohga yarasha ma'noda izohlanadi | Fotiha 3 |
 | 8 | Qiroat bayoni | Muallif qiroatni eslatib, boshqa o'qishni va uning ma'nosini yoki nahviy natijasini aytadi | Fotiha 4 |
 | 9 | Qur'ondan shohid keltirish | Muallif izohini boshqa oyat bilan tasdiqlaydi yoki Qur'ondagi o'xshash holga qiyoslaydi | Fotiha 4 |
-| 10 | Murodni ta'yin qilish | Muallif umumiy ibora nimani anglatishini aniq aytadi | Fotiha 4, Fotiha 5 |
+| 10 | Murodni ta'yin qilish | Muallif umumiy ibora nimani anglatishini aniq aytadi | Fotiha 4 |
 | 11 | Balog'iy nuktani bayon qilish | Muallif so'z tartibi kabi balog'iy nozik ma'noni izohida ochib beradi | Fotiha 5 |
+| 12 | Umumiylikni bayon qilish | Muallif «وغيره» kabi qo'shimcha bilan so'z bir turga cheklanmaganini ko'rsatadi | Fotiha 5 |
 
 *Bir izohda bir necha usul jamlanishi mumkin.*
 
@@ -61,14 +62,14 @@ Jaloloyn bitta izohda bir necha usulni birga ishlatadi. Shuning uchun izohni bit
 - **8:** «مالك» qiroati;
 - **4 (nahviy):** ism fo'ilning idofasi va ma'rifaga sifat bo'lishi (4.4).
 
-**5. Fotiha 5: «أي نخصك بالعبادة من توحيد وغيره وبطلب المعونة على العبادة وغيرها»** (to'g'ri matn) — usullar: **11, 10, 6, 3, 5 (a), 5 (c)**. <!-- tuzatilgan-matn -->
+**5. Fotiha 5: «أي نخصك بالعبادة من توحيد وغيره وبطلب المعونة على العبادة وغيرها»** (to'g'ri matn) — usullar: **11, 6, 12, 3, 5 (a), 5 (c)**. <!-- tuzatilgan-matn -->
 
 - **11:** «نخصك» — «إياك» ning oldinga surilishidan chiqqan xoslash ma'nosi (11.1);
-- **10:** «من توحيد وغيره» — ibodatdan murod (10.2);
-- **6:** «وبطلب المعونة» — «نستعين» ning izohi (6.6);
-- **3:** «على العبادة وغيرها» — yordam nimaga so'ralishi (3.2);
+- **6:** «بالعبادة ... وبطلب المعونة» — «نخصك» ning ikki maf'uli va «نستعين» ning izohi (6.6);
+- **12:** «من توحيد وغيره», «على العبادة وغيرها» — so'z bir turga cheklanmagan (12.1, 12.2);
+- **3:** «على العبادة وغيرها» — «نستعين» ning muta'allaqi (3.2);
 - **5 (a):** maf'ul nega aytilmagan — ikki qavl (5.10);
-- **5 (c):** iltifot, «إياك» takrori, ibodatning oldin kelishi (5.11).
+- **5 (c):** «U» dan «Sen» ga o'tish, «إياك» takrori, ibodatning oldin kelishi (5.11).
 
 Batafsil dars: `ish/05-oyat-dars.md`.
 
@@ -142,11 +143,11 @@ Demak, «قولوا» siz o'qish xato emas, lekin sura ikki xil so'zlovchiga bo'
 
 > المعونه على العبادة وغيرها
 
-Oyatda faqat «نستعين» — «yordam so'raymiz» deyilgan, nimaga yordam so'ralishi aytilmagan. Jaloloyn shu muta'allaqni o'rniga qo'yadi: ibodatga va boshqa ishlarga.
+Oyatda faqat «نستعين» — «yordam so'raymiz» deyilgan, nimaga yordam so'ralishi aytilmagan. Jaloloyn «نستعين» ning muta'allaqini o'rniga qo'yadi, ya'ni yordam nimaga so'ralishini: «على العبادة وغيرها» — ibodatga va boshqa ishlarga.
 
 **Nega kerak:** taqdirsiz «yordam so'raymiz» degan gap ochiq qoladi: nimaga yordam? Taqdir javob beradi: ibodatga ham, boshqa ishlarga ham.
 
-Sharhlar: Soviy (satr 170): «(وغيرها) أي من مهمات الدنيا والآخرة» — «"Va boshqa ishlarga" — dunyo va oxiratning muhim ishlariga». Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, d).
+Sharhlar: Soviy (satr 170): «(وغيرها) أي من مهمات الدنيا والآخرة» — «"Va boshqa ishlarga" — dunyo va oxiratning muhim ishlariga». Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, d). «وغيرها» ning umumiylik ma'nosi: 12.2 ga qarang.
 
 ---
 
@@ -354,13 +355,13 @@ Biz topgan o'qishlar:
 
 Eslatma: bu dastlabki kuzatuvdagi «maf'ul yo'q — maqsad fe'lning o'zi» holatiga birinchi misol. Lekin bu qavlni Jaloloyn emas, Samin aytgan. Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, e).
 
-**5.11. Fotiha 5: muallif jim qolgan uch masala** (Jaloloyn, Fotiha 5, satr 63-64)
+**5.11. Fotiha 5: muallif jim qolgan masalalar** (Jaloloyn, Fotiha 5, satr 63-64)
 
 **Muallif holati:** (c) Jaloloyn quyidagilar haqida hech narsa demagan, sharhlar esa gapiradi:
 
-- **Iltifot** — «U» dan «Sen» ga o'tish. Soviy (satr 117): «فهذا ترق من البرهان إلى العيان، والغيبة إلى الحضور» — «Bu dalildan ko'rishga, g'oyiblikdan huzurga ko'tarilishdir». Futuhot (satr 147292-147293, Boyzoviydan, OCR): «ومن عادة العرب التفنن في الكلام والعدول من أملوب إلى اخر تطرية له وتتشيطا للسامع» — «Arablar so'zni yangilash va tinglovchini hushyor qilish uchun bir uslubdan boshqasiga o'tadilar».
-- **«إياك» takrori.** Soviy (satr 154-155): «كرر الضمير للدلالة على تخصيصه تعالى بكل من العبادة والاستعانة» — «Zamir Alloh ibodatda ham, yordam so'rashda ham xoslanishini bildirish uchun takrorlandi».
-- **Ibodatning oldin kelishi.** Soviy (satr 155-156): «وقدم العبادة على الاستعانة لأنها وصلة لطلب الحاجة» — «Ibodat oldin keldi, chunki u hojat so'rashga vosita».
+- **«U» dan «Sen» ga o'tish (iltifot).** Sababi: g'oyiblikdan huzurga ko'tarilish va tinglovchini hushyor qilish. Soviy (satr 117): «فهذا ترق من البرهان إلى العيان، والغيبة إلى الحضور» — «Bu dalildan ko'rishga, g'oyiblikdan huzurga ko'tarilishdir». Futuhot (satr 147292-147293, Boyzoviydan, OCR): «ومن عادة العرب التفنن في الكلام والعدول من أملوب إلى اخر تطرية له وتتشيطا للسامع» — «Arablar so'zni yangilash va tinglovchini hushyor qilish uchun bir uslubdan boshqasiga o'tadilar».
+- **«إياك» ning takrori.** Sababi: Alloh ikkala ishda ham alohida xoslanadi. Soviy (satr 154-155): «كرر الضمير للدلالة على تخصيصه تعالى بكل من العبادة والاستعانة» — «Zamir Alloh ibodatda ham, yordam so'rashda ham xoslanishini bildirish uchun takrorlandi».
+- **Ibodat yordamdan oldin.** Sababi: ibodat hojat so'rashga vosita. Soviy (satr 155-156): «وقدم العبادة على الاستعانة لأنها وصلة لطلب الحاجة» — «Ibodat oldin keldi, chunki u hojat so'rashga vosita».
 
 Ko'plik shakli («نعبد», «نستعين») haqida ham Jaloloyn jim; Soviy (satr 142-146) uni jamoat namozining asosi deydi. Batafsil: `ish/05-oyat-dars.md`, 3-bo'lim.
 
@@ -416,9 +417,11 @@ Sharhlar: Futuhot (satr 147189, OCR) bu ibora Boyzoviyniki ekanini aytadi: «و�
 
 Sharhlar: Soviy (satr 93-94): «أي بالثواب للمؤمنين والعقاب للكافرين». Futuhot (satr 147225): deyarli shu so'zlar, faqat «للكفار» bilan.
 
-**6.6. Ta'rif bilan: «نستعين»** (Fotiha 5, satr 63-64; to'g'ri matn Soviy, satr 168)
+**6.6. Ta'rif bilan: «بالعبادة من توحيد وغيره وبطلب المعونة»** (Fotiha 5, satr 63-64; to'g'ri matn Soviy, satr 168)
 
-To'g'ri matn: «وبطلب المعونة» — «yordam so'rash bilan». Jaloloyn «نستعين» fe'lini «yordam so'rash» deb ochadi.
+To'g'ri matn: «بالعبادة من توحيد وغيره وبطلب المعونة» — «ibodat bilan va yordam so'rash bilan». Jaloloyn «نخصك» ning ikki maf'ulini ochadi: ibodat va yordam so'rash. «نستعين» fe'li «yordam so'rash» deb izohlanadi. «وبطلب» «بالعبادة» ga atf qilingani uchun xoslash ikkalasiga ham tegadi.
+
+**Atf bilan qisqartirish (nomzod).** Muallif «إياك» ning takrorini va ikkinchi «نخصك» ni yozmaydi, atf bilan bitta jumlaga siqadi. Bu hali usul emas: yana misol topilguncha nomzod.
 
 Sharhlar: Futuhot (satr 147328, Samindan, OCR): «والاستعانة في طلب العون وهو المظاهرة والنصرة» — «Isti'ona — yordam so'rash; yordam esa qo'llab-quvvatlash va madad». Sharhlar «استفعل» vaznining «so'rash» ma'nosini nomlamaydi. Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, c).
 
@@ -530,14 +533,6 @@ Sharhlar: Futuhot (satr 147242-147243, OCR) uni vaqt bilan bog'lanmagan idofa uc
 
 Sharhlar: bu haqda alohida izoh topilmadi.
 
-**10.2. «من توحيد وغيره»** (Jaloloyn, Fotiha 5, satr 63)
-
-> أي نخصك بالعبادة من توحيد وغيره
-
-Oyatdagi «ibodat» umumiy so'z. Jaloloyn undan murodni aniq aytadi: tavhid (e'tiqodiy ibodat) va boshqa ibodatlar.
-
-Sharhlar: Soviy (satr 166-168): «وهو إشارة إلى العبادات الأصلية الاعتقادية، وقوله: (وغيره) إشارة إلى العبادات العملية، من صلاة وصوم وزكاة ونحو ذلك» — «Bu asl, e'tiqodiy ibodatlarga ishora; "va boshqasi" esa amaliy ibodatlarga ishora: namoz, ro'za, zakot va shunga o'xshashlar». Futuhot (satr 147342, OCR): «أي: اعتقاد وحدانيته تعالى» — «Ya'ni Allohning yagonaligiga e'tiqod qilish». Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, b).
-
 ---
 
 ## 11. Balog'iy nuktani bayon qilish
@@ -558,10 +553,37 @@ Sharhlar: Soviy (satr 113-114): «{ إياك } مفعول مقدم ل { نعبد
 
 ---
 
+## 12. Umumiylikni bayon qilish
+
+**Ta'rif.** Muallif «وغيره» kabi qo'shimcha bilan so'z faqat bir turga cheklanmaganini ko'rsatadi.
+
+**Nimaga kerak.** Talaba so'zni juda tor tushunmasligi uchun.
+
+**Misollar**
+
+**12.1. «بالعبادة من توحيد وغيره»** (Jaloloyn, Fotiha 5, satr 63)
+
+> أي نخصك بالعبادة من توحيد وغيره
+
+«Ibodat» faqat bir tur emas. Jaloloyn tavhidni aytadi, so'ng «وغيره» bilan boshqa ibodatlarni ham qo'shadi.
+
+Sharhlar: Soviy (satr 166-168): «وهو إشارة إلى العبادات الأصلية الاعتقادية، وقوله: (وغيره) إشارة إلى العبادات العملية، من صلاة وصوم وزكاة ونحو ذلك» — «Bu asl, e'tiqodiy ibodatlarga ishora; "va boshqasi" esa amaliy ibodatlarga ishora: namoz, ro'za, zakot va shunga o'xshashlar». Futuhot (satr 147342-147343, OCR): «أي: اعتقاد وحدانيته تعالى» va «وقوله: وغيره إشارة إلى العبادات العملية أي : المتعلقة بالأعضاء والجوارح» — «"Va boshqasi" — amaliy ibodatlarga, ya'ni a'zolar bilan bog'liq ibodatlarga ishora». Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, b).
+
+**12.2. «على العبادة وغيرها»** (Jaloloyn, Fotiha 5, satr 64)
+
+> المعونه على العبادة وغيرها
+
+Yordam faqat ibodatga so'ralmaydi. «وغيرها» bilan boshqa ishlar ham qo'shiladi.
+
+Sharhlar: Soviy (satr 170): «(وغيرها) أي من مهمات الدنيا والآخرة» — «"Va boshqalar" — dunyo va oxiratning muhim ishlari». Soviy (satr 157): «وحذف المعمول من كل ليؤذن بالعموم» — «Ikkala fe'lning ma'muli umumiylikni bildirish uchun tushirildi». 3.2 va 5.10 ga ham qarang.
+
+---
+
 ## Hali misol topilmagan kuzatuvlar
 
 Bu kuzatuvlar oldingi ro'yxatda bor edi, lekin Fotihada ularga misol topilmadi. Keyingi suralarda misol topilsa, shu faylga qo'shiladi.
 
 - **Maf'ul bih keltirish.** Muallif fe'lning maf'ul bihini keltirib, fe'l muta'addiy yoki lozim ekanini ko'rsatadi.
 - **Sababi nuzul.** Oyatning nozil bo'lish sababi keltiriladi.
+- **Atf bilan qisqartirish (nomzod).** Muallif ikki narsani atf bilan bitta jumlaga siqadi. Misol: «بالعبادة ... وبطلب المعونة» (Fotiha 5, 6.6). Yana misol topilmaguncha usul qilinmaydi.
 - **Qayd bilan cheklash (nomzod).** Muallif so'zni qayd bilan toraytiradi. Misol: «لأهله» (Fotiha 3). Futuhot uni «المؤمنين» deb izohlaydi (satr 147198, OCR: «لأمله المؤمنين»). Yana misol topilmaguncha usul qilinmaydi.
