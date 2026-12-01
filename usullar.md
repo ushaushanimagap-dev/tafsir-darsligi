@@ -115,7 +115,7 @@ Fotiha yetti oyat ekanida ixtilof yo'q. Ixtilof basmalada: u Fotihaning oyatimi 
 
 **Tarjih:** Jaloloyn tarjih qilmagan. U ikki qavlni «إن كانت» va «وإن لم تكن» shartlari bilan beradi, qaysi biri kuchli ekanini aytmaydi.
 
-Sharhlar: Futuhot (satr 146994-146995, OCR) al-Xatibdan har qavlning egalarini keltiradi. 1-qavl: «آية من الفاتحة وعليه قراء مكة والكوفة ونقهاؤهما وابن المبارك والشافعي», ya'ni Makka va Kufa qorilari va faqihlari, Ibn al-Muborak, Shofe'iy. 2-qavl: «وقيل: ليست متها وعليه قراء المدينة والبصرة والشام ونقهاؤها والأوزاعي ومالك», ya'ni Madina, Basra va Sham qorilari va faqihlari, Avzo'iy, Molik. Futuhot (satr 146975-146977, OCR) bu iborani noaniq deydi: «هذا التعبير يوهم أنها ان لم تكن منها فليست سبعا». Ya'ni ibora «basmala Fotihadan bo'lmasa, sura yetti oyat bo'lmaydi» degan xayolni berishi mumkin. Futuhot boshqacha tartib taklif qilib, shunday aytilsa «لكان أوضح» deydi. Soviy bu ixtilofni muhokama qilmagan.
+Sharhlar: Futuhot (satr 146994-146996, OCR) al-Xatibdan har qavlning egalarini keltiradi. 1-qavl: «آية من الفاتحة وعليه قراء مكة والكوفة ونقهاؤهما وابن المبارك والشافعي», ya'ni Makka va Kufa qorilari va faqihlari, Ibn al-Muborak, Shofe'iy. 2-qavl: «وقيل: ليست متها وعليه قراء المدينة والبصرة والشام ونقهاؤها والأوزاعي ومالك», ya'ni Madina, Basra va Sham qorilari va faqihlari, Avzo'iy, Molik. Futuhot (satr 146975-146977, OCR) bu iborani noaniq deydi: «هذا التعبير يوهم أنها ان لم تكن منها فليست سبعا». Ya'ni ibora «basmala Fotihadan bo'lmasa, sura yetti oyat bo'lmaydi» degan xayolni berishi mumkin. Futuhot boshqacha tartib taklif qilib, shunday aytilsa «لكان أوضح» deydi. Soviy bu ixtilofni muhokama qilmagan.
 
 ---
 
@@ -135,7 +135,7 @@ Sharhlar: Futuhot (satr 146994-146995, OCR) al-Xatibdan har qavlning egalarini k
 
 **Nega kerak:** «إياك نعبد» — «Senga ibodat qilamiz» — aniq bandalarning so'zi. Undan oldingi qism esa, ya'ni «الحمد لله» va undan keyingi oyatlar, Allohning o'zini o'zi maqtashi deb o'qilishi mumkin. Unda Fotihaning bir qismi Allohning so'zi, qolgani bandalarning so'zi bo'lib qoladi. «قولوا» taqdir qilinsa, butun Fotiha bandalarning so'zi bo'ladi. Shunda sura boshi «إياك نعبد» ga mos keladi. Jaloloyn bu sababni o'zi aytadi: «ليكون ما قبل إياك نعبد مناسبا له».
 
-Sharhlar: Futuhot (satr 147033-147037, OCR) buni ochiq yozadi: «ولو ترك هذا التقدير لاحتمل أن قوله الحمد لله رب العالمين إلى آخرها ثناء من الله على نفسه». Lekin Futuhot bu o'qishni xato demaydi: «وهو صحيح في حد ذاته». Taqdirning foydasi shundaki, suraning ikki qismi bir xil bo'ladi: «والتوافق أبلغ من التخالف». Futuhot (satr 147021-147022, OCR) «قولوا» qayerga qo'yilishini ham aytadi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «الحمد لله» dan oldin. Soviyda bu taqdirga sharh topilmadi.
+Sharhlar: Futuhot (satr 147034-147038, OCR) buni ochiq yozadi: «ولو ترك هذا التقدير لاحتمل أن قوله الحمد لله رب العالمين إلى آخرها ثناء من الله على نفسه». Lekin Futuhot bu o'qishni xato demaydi: «وهو صحيح في حد ذاته». Taqdirning foydasi shundaki, suraning ikki qismi bir xil bo'ladi: «والتوافق أبلغ من التخالف». Futuhot (satr 147021-147022, OCR) «ويقدر في أولها» izohida «قولوا» qayerga qo'yilishini ham aytadi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «الحمد لله» dan oldin. Soviyda bu taqdirga sharh topilmadi.
 
 Demak, «قولوا» siz o'qish xato emas, lekin sura ikki xil so'zlovchiga bo'linib qoladi; taqdir uni bir butun qiladi.
 
@@ -228,7 +228,7 @@ Biz topgan o'qishlar:
 
 **Muallif holati:** bu yerda tanlov yo'q. Jaloloyn «خبرية» deydi va darhol «قصد بها الثناء» deb qo'shadi. Sharhlar bu ikki jihatni bir-biriga raqib qavl sifatida emas, Jaloloyn so'zining izohi sifatida beradi: shakli xabar, maqsadi hamd.
 
-Sharhlar: Soviy (satr 44-45): «(خبرية) أي لفظا وهي إنشائية معنى بدليل قوله: (قصد الثناء)». Futuhot (satr 147126, OCR): «خبرية اي لفظأ وإنشائية معنى لحصول الحمد بالتكلم بها».
+Sharhlar: Soviy (satr 44-45): «(خبرية) أي لفظا وهي إنشائية معنى بدليل قوله: (قصد الثناء)». Futuhot (satr 147126-147127, OCR): «خبرية اي لفظأ وإنشائية معنى لحصول الحمد بالتكلم بها».
 
 **5.2. «الحمد» dagi «ال»** (Jaloloyn, Fotiha 2, satr 46-47)
 
@@ -282,7 +282,7 @@ Sharhlar: Soviy ikkinchi qavlni «وقيل» bilan keltiradi. Futuhot (satr 1471
 Biz topgan o'qishlar:
 
 - **jomid** — «الله» boshqa so'zdan olinmagan atoqli ism. Soviy (satr 53): «علم شخص عربي مرتجل جامد وهو الصحيح».
-- **mushtaq** — asli jins ismi bo'lgan, ko'p ishlatilib atoqli ismga aylangan va bir o'zakdan olingan. Soviy Zamaxshariydan naql qiladi (satr 54-55): «إنه اسم جنس صار علما بالغلبة مشتق من أله». Soviy o'zakning boshqa variantlarini ham sanaydi: «أله», «وله», «لاه».
+- **mushtaq** — asli jins ismi bo'lgan, ko'p ishlatilib atoqli ismga aylangan va bir o'zakdan olingan. Soviy Zamaxshariydan naql qiladi (satr 54-56): «إنه اسم جنس صار علما بالغلبة مشتق من أله». Soviy o'zakning boshqa variantlarini ham sanaydi: «أله», «وله», «لاه».
 
 **Muallif holati:** (c) Jaloloyn jim. U «علم على المعبود بحق» deydi, lekin jomid yoki mushtaq ekanini aytmaydi.
 
@@ -348,7 +348,7 @@ Sharhlar: Soviy (satr 102-105) bir fikr sifatida o'qiydi: «إن قصد به ا�
 
 Biz topgan o'qishlar:
 
-- **umumiylik uchun** — maf'ul tushirilsa, so'z hamma narsani qamraydi. Soviy (satr 157): «وحذف المعمول من كل ليؤذن بالعموم، فيتناول كل معبود به، وكل مستعان عليه» — «Ikkala fe'lning ma'muli umumiylikni bildirish uchun tushirildi: u ibodat qilinadigan har narsani va yordam so'raladigan har ishni qamraydi».
+- **umumiylik uchun** — maf'ul tushirilsa, so'z hamma narsani qamraydi. Soviy (satr 157-158): «وحذف المعمول من كل ليؤذن بالعموم، فيتناول كل معبود به، وكل مستعان عليه» — «Ikkala fe'lning ma'muli umumiylikni bildirish uchun tushirildi: u ibodat qilinadigan har narsani va yordam so'raladigan har ishni qamraydi».
 - **maqsad fe'lning o'zi** — aniq maf'ul nazarda tutilmagan, «كلوا واشربوا» dagidek. Futuhot (satr 147330-147331, Samindan, OCR): «أو يكون المراد وقوع الفمل من غيير نظر الى متعلق مخصوص» — «Yoki maqsad biror aniq muta'allaqqa qaramay, fe'lning o'zi yuzaga chiqishi».
 
 **Muallif holati:** (a) Jaloloyn «وغيرها» deb yordam so'raladigan ishni keng qiladi. Bu umumiylik qavliga mos keladi.
@@ -399,7 +399,7 @@ Sharhlar: Soviy (satr 53-54) «atoqli ism» degani nima ekanini ochadi: «ومع
 
 Jaloloyn avval ikki ismni «ذي الرحمة», ya'ni «rahmat sohibi» deb izohlaydi. So'ng rahmatning o'zini ta'riflaydi: «إرادة الخير لأهله» — yaxshilikni uning ahliga iroda qilish.
 
-Sharhlar: Soviy (satr 77-79) nega shunday ta'riflanganini aytadi. Rahmat aslida «رقة في القلب», ya'ni qalb yumshoqligi. Bu ma'no Alloh haqida muhol, shuning uchun uning natijasi nazarda tutiladi: «فتحمل على غايتها». Soviy (satr 80-81) yana qo'shadi: «أشار بذلك إلى أنهما صفتا ذات، ويصح أن يكونا صفتي فعل». Futuhot (satr 147197-147198, OCR) ham shu ma'noni aytadi: «تستحيل في حقه تعالى فتحمل على غايتها».
+Sharhlar: Soviy (satr 78-80) nega shunday ta'riflanganini aytadi. Rahmat aslida «رقة في القلب», ya'ni qalb yumshoqligi. Bu ma'no Alloh haqida muhol, shuning uchun uning natijasi nazarda tutiladi: «فتحمل على غايتها». Soviy (satr 81-82) yana qo'shadi: «أشار بذلك إلى أنهما صفتا ذات، ويصح أن يكونا صفتي فعل». Futuhot (satr 147197-147198, OCR) ham shu ma'noni aytadi: «تستحيل في حقه تعالى فتحمل على غايتها».
 
 **6.4. So'zning asli bilan: «عالم»** (Jaloloyn, Fotiha 2, satr 50-51)
 
@@ -417,9 +417,9 @@ Sharhlar: Futuhot (satr 147189, OCR) bu ibora Boyzoviyniki ekanini aytadi: «و�
 
 Sharhlar: Soviy (satr 93-94): «أي بالثواب للمؤمنين والعقاب للكافرين». Futuhot (satr 147225): deyarli shu so'zlar, faqat «للكفار» bilan.
 
-**6.6. Ta'rif bilan: «بالعبادة من توحيد وغيره وبطلب المعونة»** (Fotiha 5, satr 63-64; to'g'ri matn Soviy, satr 168)
+**6.6. Ta'rif bilan: «بالعبادة من توحيد وغيره وبطلب المعونة»** (Fotiha 5, satr 63-64; to'g'ri matn Soviy, satr 168) <!-- tuzatilgan-matn -->
 
-To'g'ri matn: «بالعبادة من توحيد وغيره وبطلب المعونة» — «ibodat bilan va yordam so'rash bilan». Jaloloyn «نخصك» ning ikki maf'ulini ochadi: ibodat va yordam so'rash. «نستعين» fe'li «yordam so'rash» deb izohlanadi. «وبطلب» «بالعبادة» ga atf qilingani uchun xoslash ikkalasiga ham tegadi.
+To'g'ri matn: «بالعبادة من توحيد وغيره وبطلب المعونة» — «ibodat bilan va yordam so'rash bilan». Jaloloyn «نخصك» ning ikki maf'ulini ochadi: ibodat va yordam so'rash. «نستعين» fe'li «yordam so'rash» deb izohlanadi. «وبطلب» «بالعبادة» ga atf qilingani uchun xoslash ikkalasiga ham tegadi. <!-- tuzatilgan-matn -->
 
 **Atf bilan qisqartirish (nomzod).** Muallif «إياك» ning takrorini va ikkinchi «نخصك» ni yozmaydi, atf bilan bitta jumlaga siqadi. Bu hali usul emas: yana misol topilguncha nomzod.
 

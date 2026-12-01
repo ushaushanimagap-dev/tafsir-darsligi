@@ -135,7 +135,7 @@ Futuhot «ibodat» so'zining o'zini ham ta'riflaydi:
 
 **1-qavl: umumiylik uchun.** Maf'ul aytilmasa, so'z hamma narsani qamraydi. Shunda oyat ibodat qilinadigan har bir narsani va yordam so'raladigan har bir ishni o'z ichiga oladi.
 
-- Soviy (satr 157): «وحذف المعمول من كل ليؤذن بالعموم، فيتناول كل معبود به، وكل مستعان عليه» — «Ikkala fe'lning ham ma'muli tushirildi. Bu umumiylikni bildirish uchun. Shunda u ibodat qilinadigan har bir narsani va yordam so'raladigan har bir ishni qamraydi».
+- Soviy (satr 157-158): «وحذف المعمول من كل ليؤذن بالعموم، فيتناول كل معبود به، وكل مستعان عليه» — «Ikkala fe'lning ham ma'muli tushirildi. Bu umumiylikni bildirish uchun. Shunda u ibodat qilinadigan har bir narsani va yordam so'raladigan har bir ishni qamraydi».
 - Taftazoniy (Futuhot, satr 147304-147305, OCR): «وعرم المهمات فاد من حذف مفعول نستمين» — «Muhim ishlarning hammasi nazarda tutilgani "نستعين" ning maf'uli tushirilganidan olingan».
 
 **2-qavl: maqsad fe'lning o'zi.** Bu yerda biror aniq maf'ul nazarda tutilmagan. Maqsad — ishning o'zi bo'lishi. Xuddi «كلوا واشربوا» («yenglar, ichinglar») oyatidagidek: u yerda ham nima yeyish aytilmagan, maqsad yeyish va ichishning o'zi.
@@ -168,7 +168,7 @@ Quyidagi masalalarda Jaloloyn hech narsa demagan. Sharhlar esa ularni muhokama q
 - Soviy (satr 118-120): «فإن العبد إذا ذكر الحقيق بالحمد، وهو رب الأرباب، عن قلب حاضر، يجد ذلك العبد من نفسه محركا للإقبال عليه» — «Chunki banda hamdga loyiq Zotni, ya'ni Robblarning Robbini hozir qalb bilan zikr qilsa, o'zida unga yuzlanishga undovchi bir turtki sezadi».
 - Soviy (satr 120-121): «وكلما أجرى على قلبه ولسانه صفة من تلك الصفات العظام، قوي ذلك المحرك» — «Qalbi va tilidan o'sha ulug' sifatlardan birini o'tkazgan sari bu turtki kuchayadi».
 - Soviy (satr 123): «فانتقل من الغيبة لخطابه والتلذذ بمناجاته» — «Shunda banda g'oyiblikdan unga xitob qilishga va u bilan munojot qilish lazzatiga o'tdi».
-- Soviy (satr 123-124): «فأول الكلام مبني على ما هو مبادي حال العارف من الذكر والفكر والتأمل في أسمائه العظام» — «Suraning boshi orif bandaning ilk holatlariga qurilgan: zikr, fikr va Allohning ulug' ismlari haqida tafakkur».
+- Soviy (satr 123-125): «فأول الكلام مبني على ما هو مبادي حال العارف من الذكر والفكر والتأمل في أسمائه العظام» — «Suraning boshi orif bandaning ilk holatlariga qurilgan: zikr, fikr va Allohning ulug' ismlari haqida tafakkur».
 - Soviy (satr 126): «ثم بعد ذلك أتى بمنتهاه، وهو الخطاب والحضور» — «Keyin uning oxirgi holati keldi: bu xitob va huzur».
 - Futuhot (satr 147279-147280, OCR): «لما ذكر الحقيق بالحمد ووصفه بصفات عظام تميز بها عن سائر الذوات خوطب باياك نعبد» — «Hamdga loyiq Zot zikr qilinib, uni boshqa barcha zotlardan ajratib turadigan ulug' sifatlar bilan vasf qilingach, unga "إياك نعبد" deb xitob qilindi».
 - Futuhot (satr 147281, OCR): «والترقي من البرهان إلى العيان والانتقال من الغيية إلى الشهود» — «Va dalildan ko'rishga ko'tarilish, g'oyiblikdan mushohadaga o'tish».
