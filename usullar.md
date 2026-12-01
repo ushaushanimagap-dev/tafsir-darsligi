@@ -21,9 +21,9 @@ OpenITI nusxasidagi (JK000818) Jaloloyn matnida ba'zi xatolar bor. Bunday joyda 
 |---|------|--------------|---------------|
 | 1 | Sura taqdimi | Tafsirdan oldin sura haqida ma'lumot beriladi | Fotiha taqdimi |
 | 2 | Ixtilof bayoni | Muallifning o'zi ixtilofni ochiq aytadi | Fotiha taqdimi |
-| 3 | Mahzufni taqdir qilish | Aytilmagan so'z o'rniga qo'yiladi | Fotiha taqdimi, Fotiha 5 |
+| 3 | Mahzufni taqdir qilish | Aytilmagan so'z o'rniga qo'yiladi | Fotiha taqdimi |
 | 4 | Muqaddar savolga javob | Yozilmagan savolga javob beriladi | Fotiha taqdimi, Fotiha 2, Fotiha 4 |
-| 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2, Fotiha 3, Fotiha 4, Fotiha 5 |
+| 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2, Fotiha 3, Fotiha 4 |
 | 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi | Fotiha 2, Fotiha 3, Fotiha 4, Fotiha 5 |
 | 7 | Aqidaviy tanzih | Alloh sifatining lug'aviy ma'nosi Unga munosib emas bo'lsa, Allohga yarasha ma'noda izohlanadi | Fotiha 3 |
 | 8 | Qiroat bayoni | Muallif qiroatni eslatib, boshqa o'qishni va uning ma'nosini yoki nahviy natijasini aytadi | Fotiha 4 |
@@ -62,14 +62,11 @@ Jaloloyn bitta izohda bir necha usulni birga ishlatadi. Shuning uchun izohni bit
 - **8:** «مالك» qiroati;
 - **4 (nahviy):** ism fo'ilning idofasi va ma'rifaga sifat bo'lishi (4.4).
 
-**5. Fotiha 5: «أي نخصك بالعبادة من توحيد وغيره وبطلب المعونة على العبادة وغيرها»** (to'g'ri matn) — usullar: **11, 6, 12, 3, 5 (a), 5 (c)**. <!-- tuzatilgan-matn -->
+**5. Fotiha 5: «أي نخصك بالعبادة من توحيد وغيره وبطلب المعونة على العبادة وغيرها»** (to'g'ri matn) — usullar: **11, 6, 12**. <!-- tuzatilgan-matn -->
 
 - **11:** «نخصك» — «إياك» ning oldinga surilishidan chiqqan xoslash ma'nosi (11.1);
 - **6:** «بالعبادة ... وبطلب المعونة» — «نخصك» ning ikki maf'uli va «نستعين» ning izohi (6.6);
 - **12:** «من توحيد وغيره», «على العبادة وغيرها» — so'z bir turga cheklanmagan (12.1, 12.2);
-- **3:** «على العبادة وغيرها» — «نستعين» ning muta'allaqi (3.2);
-- **5 (a):** maf'ul nega aytilmagan — ikki qavl (5.10);
-- **5 (c):** «U» dan «Sen» ga o'tish, «إياك» takrori, ibodatning oldin kelishi (5.11).
 
 Batafsil dars: `ish/05-oyat-dars.md`.
 
@@ -138,16 +135,6 @@ Sharhlar: Futuhot (satr 146994-146996, OCR) al-Xatibdan har qavlning egalarini k
 Sharhlar: Futuhot (satr 147034-147038, OCR) buni ochiq yozadi: «ولو ترك هذا التقدير لاحتمل أن قوله الحمد لله رب العالمين إلى آخرها ثناء من الله على نفسه». Lekin Futuhot bu o'qishni xato demaydi: «وهو صحيح في حد ذاته». Taqdirning foydasi shundaki, suraning ikki qismi bir xil bo'ladi: «والتوافق أبلغ من التخالف». Futuhot (satr 147021-147022, OCR) «ويقدر في أولها» izohida «قولوا» qayerga qo'yilishini ham aytadi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «الحمد لله» dan oldin. Soviyda bu taqdirga sharh topilmadi.
 
 Demak, «قولوا» siz o'qish xato emas, lekin sura ikki xil so'zlovchiga bo'linib qoladi; taqdir uni bir butun qiladi.
-
-**3.2. «على العبادة وغيرها»** (Jaloloyn, Fotiha 5, satr 64)
-
-> المعونه على العبادة وغيرها
-
-Oyatda faqat «نستعين» — «yordam so'raymiz» deyilgan, nimaga yordam so'ralishi aytilmagan. Jaloloyn «نستعين» ning muta'allaqini o'rniga qo'yadi, ya'ni yordam nimaga so'ralishini: «على العبادة وغيرها» — ibodatga va boshqa ishlarga.
-
-**Nega kerak:** taqdirsiz «yordam so'raymiz» degan gap ochiq qoladi: nimaga yordam? Taqdir javob beradi: ibodatga ham, boshqa ishlarga ham.
-
-Sharhlar: Soviy (satr 170): «(وغيرها) أي من مهمات الدنيا والآخرة» — «"Va boshqa ishlarga" — dunyo va oxiratning muhim ishlariga». Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, d). «وغيرها» ning umumiylik ma'nosi: 12.2 ga qarang.
 
 ---
 
@@ -341,31 +328,6 @@ Biz topgan o'qishlar: ikki javob «أو» bilan birlashgan: 1) «مالك الأ
 Sharhlar: Soviy (satr 102-105) bir fikr sifatida o'qiydi: «إن قصد به المضي أو الدوام، كما هو شأن أوصاف الله تعالى، فإضافته حقيقة، والتعويل على القرائن». Futuhot (satr 147256-147257, Karxiy, OCR): «والتعويل على القرائن والسقامات اهكرخى». Qurtubi ro'yxatida Zajjoj birinchi yo'lni afzal ko'radi, Futuhot (satr 147266-147267, OCR): «والوجه الأول أم بالعربية وأقعد في طريقها قاله أبو القاسم الزجاجي».
 
 > Bu xulosa sharhlarda topilmadi — tadqiqotchi xulosasi.
-
-**5.10. Fotiha 5: maf'ul nega aytilmagan** (Jaloloyn, Fotiha 5, satr 63-64)
-
-> على العبادة وغيرها
-
-Biz topgan o'qishlar:
-
-- **umumiylik uchun** — maf'ul tushirilsa, so'z hamma narsani qamraydi. Soviy (satr 157-158): «وحذف المعمول من كل ليؤذن بالعموم، فيتناول كل معبود به، وكل مستعان عليه» — «Ikkala fe'lning ma'muli umumiylikni bildirish uchun tushirildi: u ibodat qilinadigan har narsani va yordam so'raladigan har ishni qamraydi».
-- **maqsad fe'lning o'zi** — aniq maf'ul nazarda tutilmagan, «كلوا واشربوا» dagidek. Futuhot (satr 147330-147331, Samindan, OCR): «أو يكون المراد وقوع الفمل من غيير نظر الى متعلق مخصوص» — «Yoki maqsad biror aniq muta'allaqqa qaramay, fe'lning o'zi yuzaga chiqishi».
-
-**Muallif holati:** (a) Jaloloyn «وغيرها» deb yordam so'raladigan ishni keng qiladi. Bu umumiylik qavliga mos keladi.
-
-Eslatma: bu dastlabki kuzatuvdagi «maf'ul yo'q — maqsad fe'lning o'zi» holatiga birinchi misol. Lekin bu qavlni Jaloloyn emas, Samin aytgan. Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, e).
-
-**5.11. Fotiha 5: muallif jim qolgan masalalar** (Jaloloyn, Fotiha 5, satr 63-64)
-
-**Muallif holati:** (c) Jaloloyn quyidagilar haqida hech narsa demagan, sharhlar esa gapiradi:
-
-- **«U» dan «Sen» ga o'tish (iltifot).** Sababi: g'oyiblikdan huzurga ko'tarilish va tinglovchini hushyor qilish. Soviy (satr 117): «فهذا ترق من البرهان إلى العيان، والغيبة إلى الحضور» — «Bu dalildan ko'rishga, g'oyiblikdan huzurga ko'tarilishdir». Futuhot (satr 147292-147293, Boyzoviydan, OCR): «ومن عادة العرب التفنن في الكلام والعدول من أملوب إلى اخر تطرية له وتتشيطا للسامع» — «Arablar so'zni yangilash va tinglovchini hushyor qilish uchun bir uslubdan boshqasiga o'tadilar».
-- **«إياك» ning takrori.** Sababi: Alloh ikkala ishda ham alohida xoslanadi. Soviy (satr 154-155): «كرر الضمير للدلالة على تخصيصه تعالى بكل من العبادة والاستعانة» — «Zamir Alloh ibodatda ham, yordam so'rashda ham xoslanishini bildirish uchun takrorlandi».
-- **Ibodat yordamdan oldin.** Sababi: ibodat hojat so'rashga vosita. Soviy (satr 155-156): «وقدم العبادة على الاستعانة لأنها وصلة لطلب الحاجة» — «Ibodat oldin keldi, chunki u hojat so'rashga vosita».
-
-Ko'plik shakli («نعبد», «نستعين») haqida ham Jaloloyn jim; Soviy (satr 142-146) uni jamoat namozining asosi deydi. Batafsil: `ish/05-oyat-dars.md`, 3-bo'lim.
-
-> **Talabaga eslatma:** Bu masalalarni Jaloloyn aytmagan. Soviy va Futuhot aytgan. Boshqa kitoblardan ham tekshirib ko'ring.
 
 ---
 
@@ -573,9 +535,9 @@ Sharhlar: Soviy (satr 166-168): «وهو إشارة إلى العبادات ال
 
 > المعونه على العبادة وغيرها
 
-Yordam faqat ibodatga so'ralmaydi. «وغيرها» bilan boshqa ishlar ham qo'shiladi.
+Oyatda «نستعين» ning maf'uli aytilmagan. Bu taqdir qilinadigan so'z emas. Maf'ul umumiylik uchun tushirilgan, Jaloloyn esa «وغيرها» bilan shu umumiylikni ko'rsatadi: yordam faqat ibodatga emas, boshqa ishlarga ham so'raladi.
 
-Sharhlar: Soviy (satr 170): «(وغيرها) أي من مهمات الدنيا والآخرة» — «"Va boshqalar" — dunyo va oxiratning muhim ishlari». Soviy (satr 157): «وحذف المعمول من كل ليؤذن بالعموم» — «Ikkala fe'lning ma'muli umumiylikni bildirish uchun tushirildi». 3.2 va 5.10 ga ham qarang.
+Sharhlar: Soviy (satr 170): «(وغيرها) أي من مهمات الدنيا والآخرة» — «"Va boshqalar" — dunyo va oxiratning muhim ishlari». Soviy (satr 157): «وحذف المعمول من كل ليؤذن بالعموم» — «Ikkala fe'lning ma'muli umumiylikni bildirish uchun tushirildi».
 
 ---
 

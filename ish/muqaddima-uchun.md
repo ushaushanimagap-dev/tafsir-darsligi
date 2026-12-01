@@ -15,3 +15,5 @@ Bu faylda kelajakdagi muqaddima uchun qaydlar yig'iladi.
 6. Matn ogohlantirishi: OpenITI nusxasida ba'zi oyat lemmalari Hafsga o'zgartirilgan; Soviy lemmasi asos qilinadi.
 
 7. Maqsad — oyat tafsiri emas, Jaloloyn sohibining tafsir uslubi. Yangi usul chiqqanda to'liq tushuntiriladi; takrorlangan usulning faqat nomi aytiladi.
+
+8. Qoida: Jaloloyn sohibi aytmagan narsani bayon qilmaymiz. Sharhlar faqat muallif aytgan narsani tushuntirish va tasdiqlash uchun keltiriladi.
