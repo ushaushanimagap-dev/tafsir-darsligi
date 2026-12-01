@@ -23,14 +23,15 @@ OpenITI nusxasidagi (JK000818) Jaloloyn matnida ba'zi xatolar bor. Bunday joyda 
 | 2 | Ixtilof bayoni | Muallifning o'zi ixtilofni ochiq aytadi | Fotiha taqdimi |
 | 3 | Mahzufni taqdir qilish | Aytilmagan so'z o'rniga qo'yiladi | Fotiha taqdimi |
 | 4 | Muqaddar savolga javob | Yozilmagan savolga javob beriladi | Fotiha taqdimi, Fotiha 2, Fotiha 4 |
-| 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2, Fotiha 3, Fotiha 4 |
-| 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi | Fotiha 2, Fotiha 3, Fotiha 4, Fotiha 5 |
+| 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2, Fotiha 3, Fotiha 4, Fotiha 6, Fotiha 7 |
+| 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi | Fotiha 2, Fotiha 3, Fotiha 4, Fotiha 5, Fotiha 6 |
 | 7 | Aqidaviy tanzih | Alloh sifatining lug'aviy ma'nosi Unga munosib emas bo'lsa, Allohga yarasha ma'noda izohlanadi | Fotiha 3 |
 | 8 | Qiroat bayoni | Muallif qiroatni eslatib, boshqa o'qishni va uning ma'nosini yoki nahviy natijasini aytadi | Fotiha 4 |
 | 9 | Qur'ondan shohid keltirish | Muallif izohini boshqa oyat bilan tasdiqlaydi yoki Qur'ondagi o'xshash holga qiyoslaydi | Fotiha 4 |
 | 10 | Murodni ta'yin qilish | Muallif umumiy ibora nimani anglatishini aniq aytadi | Fotiha 4 |
 | 11 | Balog'iy nuktani bayon qilish | Muallif so'z tartibi kabi balog'iy nozik ma'noni izohida ochib beradi | Fotiha 5 |
 | 12 | Umumiylikni bayon qilish | Muallif «وغيره» kabi qo'shimcha bilan so'z bir turga cheklanmaganini ko'rsatadi | Fotiha 5 |
+| 13 | I'robni bayon qilish | Muallif so'zning gapdagi nahviy vazifasini (badal, sifat) aytadi | Fotiha 6, Fotiha 7 |
 
 *Bir izohda bir necha usul jamlanishi mumkin.*
 
@@ -69,6 +70,12 @@ Jaloloyn bitta izohda bir necha usulni birga ishlatadi. Shuning uchun izohni bit
 - **12:** «من توحيد وغيره», «على العبادة وغيرها» — so'z bir turga cheklanmagan (12.1, 12.2);
 
 Batafsil dars: `ish/05-oyat-dars.md`.
+
+**6. Fotiha 6: «{ اهدنا الصراط المستقيم } أي أرشدنا إليه ويبدل منه»** — usullar: **6, 5 (a), 13**.
+
+- **6:** «اهدنا» — «أرشدنا» (6.7);
+- **5 (a):** hidoyatning ikki ma'nosidan biri tanlangan (5.10);
+- **13:** «ويبدل منه» — «الصراط المستقيم» ga badal (13.1).
 
 
 ---
@@ -329,6 +336,30 @@ Sharhlar: Soviy (satr 102-105) bir fikr sifatida o'qiydi: «إن قصد به ا�
 
 > Bu xulosa sharhlarda topilmadi — tadqiqotchi xulosasi.
 
+**5.10. «أرشدنا»: hidoyatning ikki ma'nosi** (Jaloloyn, Fotiha 6, satr 67)
+
+> { اهدنا الصراط المستقيم } أي أرشدنا إليه
+
+Biz topgan o'qishlar: «الهداية» ikki ma'noda keladi: 1) yo'l ko'rsatish va bayon qilish, yetib borish bo'lmasa ham; 2) yo'l ko'rsatish va yetkazish. Jaloloynning «أرشدنا» («yo'l ko'rsat») so'zi birinchi ma'noga yaqinroq.
+
+**Muallif holati:** (a) Jaloloyn bittasini tanlagan.
+
+Sharhlar: Soviy (satr 174-175): «والهداية تطلق على الدلالة والتبيين وإن لم يحصل وصول» — «Hidoya yo'l ko'rsatish va bayon qilishga ham aytiladi, yetish hosil bo'lmasa ham». Soviy (satr 179): «وتطلق عليهما مع الوصول للخير وهو المراد هنا» — «Va ikkalasiga yetish bilan birga ham aytiladi; bu yerda shu nazarda tutilgan». Futuhot (satr 147352, Samindan, OCR): «والهداية الإرشاد والدلالة والتبيين» — «Hidoya — irshod, dalolat va bayon». Soviy bu yerda ikkinchi ma'noni tanlagan, ya'ni Jaloloynning «أرشدنا» siga yaqin ma'noni emas.
+
+> Bu xulosa sharhlarda topilmadi — tadqiqotchi xulosasi.
+
+**5.11. «ويبدل من الذين بصلته»: badalmi, nat'mi** (Jaloloyn, Fotiha 7, satr 70)
+
+> { صراط الذين أنعمت عليهم } بالهداية ويبدل من الذين بصلته { غير المغضوب عليهم }
+
+Biz topgan o'qishlar: «غير المغضوب» — «الذين» ga badal yoki nat'. Jaloloyn badalni yozgan.
+
+**Muallif holati:** (a) Jaloloyn bittasini tanlagan.
+
+Sharhlar: Soviy (satr 232-233): «قوله: (ويبدل من الذين بصلته) أي بدل كل من كل، ولا يضر إبدال النكرة من المعرفة، وقيل: نعت ل { الذين }» — «Badal kull min kull; nakirani ma'rifadan badal qilish zarar qilmaydi; yana "nat'" deyilgan». Futuhot (satr 147417-147418, OCR): «قوله: (ويدل من الدين بصلته الخ) أي: بدل كل من كل، وعارة المين: وغير بدل من التين» va «بدل نكرة من معرفة، وقيل: نعت للذين وهو مشكل». Batafsil: 13.2.
+
+> Bu xulosa sharhlarda topilmadi — tadqiqotchi xulosasi.
+
 ---
 
 ## 6. Lafzni izohlash
@@ -386,6 +417,14 @@ To'g'ri matn: «بالعبادة من توحيد وغيره وبطلب المع�
 **Atf bilan qisqartirish (nomzod).** Muallif «إياك» ning takrorini va ikkinchi «نخصك» ni yozmaydi, atf bilan bitta jumlaga siqadi. Bu hali usul emas: yana misol topilguncha nomzod.
 
 Sharhlar: Futuhot (satr 147328, Samindan, OCR): «والاستعانة في طلب العون وهو المظاهرة والنصرة» — «Isti'ona — yordam so'rash; yordam esa qo'llab-quvvatlash va madad». Sharhlar «استفعل» vaznining «so'rash» ma'nosini nomlamaydi. Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, c).
+
+**6.7. Sinonim bilan: «اهدنا»** (Jaloloyn, Fotiha 6, satr 67)
+
+> { اهدنا الصراط المستقيم } أي أرشدنا إليه
+
+«اهدنا» — «أرشدنا», ya'ni «bizga yo'l ko'rsat».
+
+Sharhlar: sharhlar «أرشدنا» so'zining o'zini izohlamaydi. Soviy (satr 174): «قوله: { اهدنا } أي زدنا هداية وأدمنا عليها» — «"اهدنا" — hidoyatni ko'paytir va doimiy qil». Futuhot (satr 147346, OCR): «أي: زدنا هداية إليه أو دمنا مهديين إليه». Hidoyatning ma'nolari 5.10 da.
 
 ---
 
@@ -538,6 +577,32 @@ Sharhlar: Soviy (satr 166-168): «وهو إشارة إلى العبادات ال
 Oyatda «نستعين» ning maf'uli aytilmagan. Bu taqdir qilinadigan so'z emas. Maf'ul umumiylik uchun tushirilgan, Jaloloyn esa «وغيرها» bilan shu umumiylikni ko'rsatadi: yordam faqat ibodatga emas, boshqa ishlarga ham so'raladi.
 
 Sharhlar: Soviy (satr 170): «(وغيرها) أي من مهمات الدنيا والآخرة» — «"Va boshqalar" — dunyo va oxiratning muhim ishlari». Soviy (satr 157): «وحذف المعمول من كل ليؤذن بالعموم» — «Ikkala fe'lning ma'muli umumiylikni bildirish uchun tushirildi».
+
+---
+
+## 13. I'robni bayon qilish
+
+**Ta'rif.** Muallif so'zning gapdagi nahviy vazifasini aytadi, masalan badal yoki sifat.
+
+**Nimaga kerak.** I'rob ma'noni belgilaydi. Masalan, badal bo'lgani uchun «to'g'ri yo'l» — ne'mat berilganlarning yo'li.
+
+**Misollar**
+
+**13.1. «ويبدل منه»** (Jaloloyn, Fotiha 6, satr 67)
+
+> { اهدنا الصراط المستقيم } أي أرشدنا إليه ويبدل منه
+
+«صراط الذين أنعمت عليهم» — «الصراط المستقيم» ga badal.
+
+Sharhlar: Soviy (satr 199-200): «قوله: (ويبدل منه) أي بدل كل من كل، أتى به زيادة في مدح الصراط» — «Badal kull min kull; sirotni maqtashni ziyoda qilish uchun keltirilgan». Futuhot (satr 147383-147385, Boyzoviydan, OCR): «وفائدته التوكيد والتنصيص على أن صراط المسلمين هو المشهود عليه بالاستقامة» — «Foydasi tasdiq va musulmonlar yo'li to'g'riligiga guvohlik berilganini ta'kidlash».
+
+**13.2. «ويبدل من الذين بصلته»** (Jaloloyn, Fotiha 7, satr 70)
+
+> { صراط الذين أنعمت عليهم } بالهداية ويبدل من الذين بصلته { غير المغضوب عليهم }
+
+«غير المغضوب عليهم» — «الذين» ga badal. Jaloloyn badalni tanlagan, nat' qavli ham bor; shuning uchun bu 5.11 ga ham kiradi.
+
+Sharhlar: Soviy (satr 232-233): «قوله: (ويبدل من الذين بصلته) أي بدل كل من كل، ولا يضر إبدال النكرة من المعرفة، وقيل: نعت ل { الذين }». Futuhot (satr 147417-147418, OCR): «أي: بدل كل من كل، وعارة المين: وغير بدل من التين». Jaloloynning «ونكته البدل» (Fotiha 7, satr 71-72) so'zi Fotiha 7 bilan birga ko'riladi.
 
 ---
 
