@@ -24,12 +24,12 @@ OpenITI nusxasidagi (JK000818) Jaloloyn matnida ba'zi xatolar bor. Bunday joyda 
 | 3 | Mahzufni taqdir qilish | Aytilmagan so'z o'rniga qo'yiladi | Fotiha taqdimi |
 | 4 | Muqaddar savolga javob | Yozilmagan savolga javob beriladi | Fotiha taqdimi, Fotiha 2, Fotiha 4 |
 | 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2, Fotiha 3, Fotiha 4, Fotiha 6, Fotiha 7 |
-| 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi | Fotiha 2, Fotiha 3, Fotiha 4, Fotiha 5, Fotiha 6 |
-| 7 | Aqidaviy tanzih | Alloh sifatining lug'aviy ma'nosi Unga munosib emas bo'lsa, Allohga yarasha ma'noda izohlanadi | Fotiha 3 |
+| 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi | Fotiha 2, Fotiha 3, Fotiha 4, Fotiha 5, Fotiha 6, Fotiha 7 |
+| 7 | Aqidaviy tanzih | Alloh sifatining lug'aviy ma'nosi unga munosib emas bo'lsa, Allohga yarasha ma'noda izohlanadi | Fotiha 3 |
 | 8 | Qiroat bayoni | Muallif qiroatni eslatib, boshqa o'qishni va uning ma'nosini yoki nahviy natijasini aytadi | Fotiha 4 |
 | 9 | Qur'ondan shohid keltirish | Muallif izohini boshqa oyat bilan tasdiqlaydi yoki Qur'ondagi o'xshash holga qiyoslaydi | Fotiha 4 |
-| 10 | Murodni ta'yin qilish | Muallif umumiy ibora nimani anglatishini aniq aytadi | Fotiha 4 |
-| 11 | Balog'iy nuktani bayon qilish | Muallif so'z tartibi kabi balog'iy nozik ma'noni izohida ochib beradi | Fotiha 5 |
+| 10 | Murodni ta'yin qilish | Muallif umumiy ibora nimani anglatishini aniq aytadi | Fotiha 4, Fotiha 7 |
+| 11 | Balog'iy nuktani bayon qilish | Muallif so'z tartibi kabi balog'iy nozik ma'noni izohida ochib beradi | Fotiha 5, Fotiha 7 |
 | 12 | Umumiylikni bayon qilish | Muallif «وغيره» kabi qo'shimcha bilan so'z bir turga cheklanmaganini ko'rsatadi | Fotiha 5 |
 | 13 | I'robni bayon qilish | Muallif so'zning gapdagi nahviy vazifasini (badal, sifat) aytadi | Fotiha 6, Fotiha 7 |
 
@@ -37,7 +37,7 @@ OpenITI nusxasidagi (JK000818) Jaloloyn matnida ba'zi xatolar bor. Bunday joyda 
 
 ## Usullar jamlanishi
 
-Jaloloyn bitta izohda bir necha usulni birga ishlatadi. Shuning uchun izohni bitta usulga solib qo'ymasdan, undagi hamma usulni birga ko'rish kerak. Talaba shunga o'rgansa, biz hali yoritmagan usullarni o'zi payqaydi va ularni chiqarib oladi (istixroj). Quyida beshta birlashgan misol.
+Jaloloyn bitta izohda bir necha usulni birga ishlatadi. Shuning uchun izohni bitta usulga solib qo'ymasdan, undagi hamma usulni birga ko'rish kerak. Talaba shunga o'rgansa, biz hali yoritmagan usullarni o'zi payqaydi va ularni chiqarib oladi (istixroj). Quyida har oyat bo'yicha birlashgan misollar.
 
 **1. Fotiha taqdimi: «ويقدر في أولها قولوا ...»** — usullar: **3 + 4**.
 «قولوا» so'zi tushirib qoldirilgan so'z sifatida taqdir qilinadi (3). Shu bilan yozilmagan savolga javob beriladi (4).
@@ -51,12 +51,11 @@ Jaloloyn bitta izohda bir necha usulni birga ishlatadi. Shuning uchun izohni bit
 - **6 (ta'rif):** «إرادة الخير»;
 - **7 (tanzih):** rahmatning lug'aviy ma'nosi o'rniga uning natijasi olingan;
 - **5.6:** sifati zot tanlangan, sifati fe'l emas;
-- **5.7 (jim):** «الرحمن» bilan «الرحيم» orasidagi farq aytilmagan.
 
 **4. Fotiha 4: «{ مالك يوم الدين } أي الجزاء وهو يوم القيامة وخص بالذكر ...»** — usullar: **6, 5, 10, 4, 9, 8, 4 (nahviy)**.
 
 - **6 (sinonim):** «الدين» — «الجزاء» (6.5);
-- **5:** «الدين» ning ma'nolaridan «الجزاء» tanlangan (5.8), va ikki javob «أو» bilan qoldirilgan (5.9);
+- **5:** «الدين» ning ma'nolaridan «الجزاء» tanlangan (5.7), va ikki javob «أو» bilan qoldirilgan (5.8);
 - **10:** «يوم الدين» — «يوم القيامة»;
 - **4:** nega aynan shu kun xos qilingan (4.3);
 - **9:** «لمن الملك اليوم لله» oyati shohid sifatida, «غافر الذنب» o'xshash holat sifatida;
@@ -74,8 +73,16 @@ Batafsil dars: `ish/05-oyat-dars.md`.
 **6. Fotiha 6: «{ اهدنا الصراط المستقيم } أي أرشدنا إليه ويبدل منه»** — usullar: **6, 5 (a), 13**.
 
 - **6:** «اهدنا» — «أرشدنا» (6.7);
-- **5 (a):** hidoyatning ikki ma'nosidan biri tanlangan (5.10);
+- **5 (a):** hidoyatning ikki ma'nosidan biri tanlangan (5.9);
 - **13:** «ويبدل منه» — «الصراط المستقيم» ga badal (13.1).
+
+**7. Fotiha 7: «{ صراط الذين أنعمت عليهم } بالهداية ويبدل من الذين بصلته ...»** — usullar: **10, 13, 6, 11, 5 (a)**.
+
+- **10 + 5 (a):** «بالهداية» — ne'mat hidoyat, ne'mat berilganlar barcha mo'minlar (10.2, 5.11);
+- **13 + 5 (a):** «ويبدل من الذين بصلته» — badal, na't emas (13.2, 5.10);
+- **10 + 5 (a):** «وهم اليهود» / «وهم النصارى» (10.3, 5.12);
+- **6 + 5 (a):** «{ ولا } وغير» — «لا» «غير» ma'nosida (6.8, 5.13);
+- **11:** «ونكته البدل» — badalning nuktasi (11.2).
 
 
 ---
@@ -139,7 +146,7 @@ Sharhlar: Futuhot (satr 146994-146996, OCR) al-Xatibdan har qavlning egalarini k
 
 **Nega kerak:** «إياك نعبد» — «Senga ibodat qilamiz» — aniq bandalarning so'zi. Undan oldingi qism esa, ya'ni «الحمد لله» va undan keyingi oyatlar, Allohning o'zini o'zi maqtashi deb o'qilishi mumkin. Unda Fotihaning bir qismi Allohning so'zi, qolgani bandalarning so'zi bo'lib qoladi. «قولوا» taqdir qilinsa, butun Fotiha bandalarning so'zi bo'ladi. Shunda sura boshi «إياك نعبد» ga mos keladi. Jaloloyn bu sababni o'zi aytadi: «ليكون ما قبل إياك نعبد مناسبا له».
 
-Sharhlar: Futuhot (satr 147034-147038, OCR) buni ochiq yozadi: «ولو ترك هذا التقدير لاحتمل أن قوله الحمد لله رب العالمين إلى آخرها ثناء من الله على نفسه». Lekin Futuhot bu o'qishni xato demaydi: «وهو صحيح في حد ذاته». Taqdirning foydasi shundaki, suraning ikki qismi bir xil bo'ladi: «والتوافق أبلغ من التخالف». Futuhot (satr 147021-147022, OCR) «ويقدر في أولها» izohida «قولوا» qayerga qo'yilishini ham aytadi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «الحمد لله» dan oldin. Soviyda bu taqdirga sharh topilmadi.
+Sharhlar: Futuhot (satr 147034-147038, OCR) buni ochiq yozadi: «ولو ترك هذا التقدير لاحتمل أن قوله الحمد لله رب العالمين إلى آخرها ثناء من الله على نفسه». Lekin Futuhot bu o'qishni xato demaydi: «وهو صحيح في حد ذاته». Taqdirning foydasi shundaki, suraning ikki qismi bir xil bo'ladi: «والتوافق أبلغ من التخالف». Taqdir qilingan so'z qayerga qo'yilishini Futuhot (satr 147021-147022, OCR) «ويقدر في أولها» izohida aytadi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «الحمد لله» dan oldin. Soviyda bu taqdirga sharh topilmadi.
 
 Demak, «قولوا» siz o'qish xato emas, lekin sura ikki xil so'zlovchiga bo'linib qoladi; taqdir uni bir butun qiladi.
 
@@ -203,7 +210,7 @@ Sharhlar: Soviy (satr 100-102) savolni ochiq yozadi: «وفيها إشكال، �
 
 ## 5. Bir necha tarkib yoki qavl
 
-**Ta'rif.** Bir jumlani bir necha xil tarkib qilish yoki bir necha xil tushunish mumkin. Muallif ulardan bittasini yozadi. Boshqa o'qishlar borligini sharhlardan bilamiz. So'ng qaraymiz: muallif (a) bittasini tanlaganmi, (b) hammasini qoldirganmi yoki (c) jim turganmi.
+**Ta'rif.** Bir jumlani bir necha xil tarkib qilish yoki bir necha xil tushunish mumkin. Muallif ulardan bittasini yozadi. Boshqa o'qishlar borligini sharhlardan bilamiz. So'ng muallifning holatini aniqlaymiz: (a) bittasini tanlagan; (b) ikkalasini yoki hammasini qoldirgan; (c) tanlamagan, masalani ochiq qoldirgan.
 
 **Nimaga kerak.** Talaba Jaloloyn yozgan narsa yagona qavl emasligini biladi va muallifning tanlovini boshqa qavllardan ajrata oladi.
 
@@ -220,7 +227,7 @@ Biz topgan o'qishlar:
 - **lafzan xabariya** — jumlaning shakli xabar, ya'ni bir narsani bildiradi;
 - **ma'nan insha'iya** — maqsad xabar berish emas, balki shu gapni aytish bilan Allohga hamd aytishdir.
 
-**Muallif holati:** bu yerda tanlov yo'q. Jaloloyn «خبرية» deydi va darhol «قصد بها الثناء» deb qo'shadi. Sharhlar bu ikki jihatni bir-biriga raqib qavl sifatida emas, Jaloloyn so'zining izohi sifatida beradi: shakli xabar, maqsadi hamd.
+**Muallif holati:** (b) ikkala jihat birga qoldirilgan. Jaloloyn «خبرية» deydi va darhol «قصد بها الثناء» deb qo'shadi. Sharhlar bu ikki jihatni bir-biriga raqib qavl sifatida emas, Jaloloyn so'zining izohi sifatida beradi: shakli xabar, maqsadi hamd.
 
 Sharhlar: Soviy (satr 44-45): «(خبرية) أي لفظا وهي إنشائية معنى بدليل قوله: (قصد الثناء)». Futuhot (satr 147126-147127, OCR): «خبرية اي لفظأ وإنشائية معنى لحصول الحمد بالتكلم بها».
 
@@ -278,11 +285,11 @@ Biz topgan o'qishlar:
 - **jomid** — «الله» boshqa so'zdan olinmagan atoqli ism. Soviy (satr 53): «علم شخص عربي مرتجل جامد وهو الصحيح».
 - **mushtaq** — asli jins ismi bo'lgan, ko'p ishlatilib atoqli ismga aylangan va bir o'zakdan olingan. Soviy Zamaxshariydan naql qiladi (satr 54-56): «إنه اسم جنس صار علما بالغلبة مشتق من أله». Soviy o'zakning boshqa variantlarini ham sanaydi: «أله», «وله», «لاه».
 
-**Muallif holati:** (c) Jaloloyn jim. U «علم على المعبود بحق» deydi, lekin jomid yoki mushtaq ekanini aytmaydi.
+**Muallif holati:** (c) tanlamagan, ochiq qoldirgan. U «علم على المعبود بحق» deydi, lekin jomid yoki mushtaq ekanini aytmaydi.
 
 Sharhlar: Soviy jomid qavlni «وهو الصحيح» deb tarjih qiladi. Futuhot (satr 147140, OCR) ham shunday: «جامد اي غير مشتق وهو الصحيح، وعند الزمخشري».
 
-> **Talabaga eslatma:** Bu masalada ixtilof bor. Jaloloyn tarjih qilmagan. Soviy va Futuhot jomid qavlni tarjih qilgan. Boshqa kitoblardan ham tekshirib ko'ring.
+> **Talabaga eslatma:** Jaloloyn tarjih qilmagan; Soviy va Futuhot tarjih qilgan; boshqa kitoblardan ham tekshirib ko'ring.
 
 **5.6. «الرحمة»: zot sifatimi yoki fe'l sifatimi** (Jaloloyn, Fotiha 3, satr 54)
 
@@ -297,22 +304,7 @@ Biz topgan o'qishlar:
 
 Sharhlar: Soviy (satr 81-82): «أشار بذلك إلى أنهما صفتا ذات، ويصح أن يكونا صفتي فعل، أي المتفضل المحسن». Futuhotda sifati fe'l haqida gap topilmadi.
 
-**5.7. «الرحمن» va «الرحيم» farqi** (Jaloloyn, Fotiha 3, satr 54)
-
-> { الرحمن الرحيم } أي ذي الرحمة وهي إرادة الخير لأهله
-
-Biz topgan o'qishlar:
-
-- **Rahmon katta ne'matlar beruvchi, Rahim mayda ne'matlar beruvchi** (Soviy);
-- **Rahmon barcha mo'minga madad, Rahim tavba qilganlarga** (Ali (r.a.)ga nisbat berilgan rivoyat, Futuhot).
-
-**Muallif holati:** (c) Jaloloyn jim. U ikkala ismni bitta ibora bilan izohlaydi va ular orasidagi farqni aytmaydi.
-
-Sharhlar: Soviy (satr 20-22, basmala qismida): «والرحمن المنعم بجلائل النعم، كما وكيفا دنيا وأخرى، والرحيم المنعم بدقائقها كذلك». Futuhot (satr 147104-147106, OCR): «روي عن هلي بن ابي طالب كرم الله وجهه أنه قال ... وأما الرحمن فهو عون لكل من آمن به وهو اسم لم يم به غيره، وأما الرحيم فهو لمن تاب وامن وعمل صالحا».
-
-> **Talabaga eslatma:** Bu masalada farq bor. Jaloloyn aytmagan. Soviy aytgan. Boshqa kitoblardan ham tekshirib ko'ring.
-
-**5.8. «أي الجزاء»: «الدين» ning ma'nolari** (Jaloloyn, Fotiha 4, satr 57)
+**5.7. «أي الجزاء»: «الدين» ning ma'nolari** (Jaloloyn, Fotiha 4, satr 57)
 
 > { مالك يوم الدين } أي الجزاء
 
@@ -324,7 +316,7 @@ Sharhlar: Soviy (satr 93-94): «قوله: (أي الجزاء) أي بالثوا�
 
 > Bu xulosa sharhlarda topilmadi — tadqiqotchi xulosasi.
 
-**5.9. «مالك الأمر كله في يوم القيامة أو هو موصوف بذلك دائما»** (Jaloloyn, Fotiha 4, satr 59)
+**5.8. «مالك الأمر كله في يوم القيامة أو هو موصوف بذلك دائما»** (Jaloloyn, Fotiha 4, satr 59)
 
 > فمعناه مالك الأمر كله في يوم القيامة أو هو موصوف بذلك دائما
 
@@ -336,7 +328,7 @@ Sharhlar: Soviy (satr 102-105) bir fikr sifatida o'qiydi: «إن قصد به ا�
 
 > Bu xulosa sharhlarda topilmadi — tadqiqotchi xulosasi.
 
-**5.10. «أرشدنا»: hidoyatning ikki ma'nosi** (Jaloloyn, Fotiha 6, satr 67)
+**5.9. «أرشدنا»: hidoyatning ikki ma'nosi** (Jaloloyn, Fotiha 6, satr 67)
 
 > { اهدنا الصراط المستقيم } أي أرشدنا إليه
 
@@ -344,21 +336,50 @@ Biz topgan o'qishlar: «الهداية» ikki ma'noda keladi: 1) yo'l ko'rsatish
 
 **Muallif holati:** (a) Jaloloyn bittasini tanlagan.
 
-Sharhlar: Soviy (satr 174-175): «والهداية تطلق على الدلالة والتبيين وإن لم يحصل وصول» — «Hidoya yo'l ko'rsatish va bayon qilishga ham aytiladi, yetish hosil bo'lmasa ham». Soviy (satr 179): «وتطلق عليهما مع الوصول للخير وهو المراد هنا» — «Va ikkalasiga yetish bilan birga ham aytiladi; bu yerda shu nazarda tutilgan». Futuhot (satr 147352, Samindan, OCR): «والهداية الإرشاد والدلالة والتبيين» — «Hidoya — irshod, dalolat va bayon». Soviy bu yerda ikkinchi ma'noni tanlagan, ya'ni Jaloloynning «أرشدنا» siga yaqin ma'noni emas.
+Sharhlar: Soviy (satr 174-175): «والهداية تطلق على الدلالة والتبيين وإن لم يحصل وصول» — «Hidoya yo'l ko'rsatish va bayon qilishga ham aytiladi, yetish hosil bo'lmasa ham». Soviy (satr 179): «وتطلق عليهما مع الوصول للخير وهو المراد هنا» — «Va ikkalasiga yetish bilan birga ham aytiladi; bu yerda shu nazarda tutilgan». Futuhot (satr 147352, Samindan, OCR): «والهداية الإرشاد والدلالة والتبيين» — «Hidoya — irshod, dalolat va bayon». Soviy bu yerda ikkinchi ma'noni tanlagan, ya'ni Jaloloyn so'ziga yaqin ma'noni emas.
 
 > Bu xulosa sharhlarda topilmadi — tadqiqotchi xulosasi.
 
-**5.11. «ويبدل من الذين بصلته»: badalmi, nat'mi** (Jaloloyn, Fotiha 7, satr 70)
+**5.10. «ويبدل من الذين بصلته»: badalmi, na'tmi** (Jaloloyn, Fotiha 7, satr 70)
 
 > { صراط الذين أنعمت عليهم } بالهداية ويبدل من الذين بصلته { غير المغضوب عليهم }
 
-Biz topgan o'qishlar: «غير المغضوب» — «الذين» ga badal yoki nat'. Jaloloyn badalni yozgan.
+Biz topgan o'qishlar: «غير المغضوب» — «الذين» ga badal yoki na't. Jaloloyn badalni yozgan.
 
 **Muallif holati:** (a) Jaloloyn bittasini tanlagan.
 
-Sharhlar: Soviy (satr 232-233): «قوله: (ويبدل من الذين بصلته) أي بدل كل من كل، ولا يضر إبدال النكرة من المعرفة، وقيل: نعت ل { الذين }» — «Badal kull min kull; nakirani ma'rifadan badal qilish zarar qilmaydi; yana "nat'" deyilgan». Futuhot (satr 147417-147418, OCR): «قوله: (ويدل من الدين بصلته الخ) أي: بدل كل من كل، وعارة المين: وغير بدل من التين» va «بدل نكرة من معرفة، وقيل: نعت للذين وهو مشكل». Batafsil: 13.2.
+Sharhlar: Soviy (satr 232-233): «قوله: (ويبدل من الذين بصلته) أي بدل كل من كل، ولا يضر إبدال النكرة من المعرفة، وقيل: نعت ل { الذين }» — «Badal kull min kull; nakirani ma'rifadan badal qilish zarar qilmaydi; yana "na't" deyilgan». Futuhot (satr 147417-147418, OCR): «قوله: (ويدل من الدين بصلته الخ) أي: بدل كل من كل، وعارة المين: وغير بدل من التين» va «بدل نكرة من معرفة، وقيل: نعت للذين وهو مشكل». Soviy (satr 242) muallifning tanlovini tasdiqlaydi: «قوله: { غير المغضوب } بكسر الراء بدل كما قال المفسر، أو نعت» — «"غير" ro kasrasi bilan; muallif aytganidek badal, yoki na't». Batafsil: 13.2.
 
-> Bu xulosa sharhlarda topilmadi — tadqiqotchi xulosasi.
+
+**5.11. «بالهداية»: ne'mat berilganlar kim** (Jaloloyn, Fotiha 7, satr 70)
+
+> { صراط الذين أنعمت عليهم } بالهداية
+
+Biz topgan o'qishlar: 1) Niso surasidagi to'rt toifa (payg'ambarlar, siddiqlar, shahidlar, solihlar); 2) faqat payg'ambarlar; 3) Muso va Isoning tahrifdan oldingi ummatlari; 4) barcha mo'minlar. Jaloloyn ne'matni «hidoyat» deb, to'rtinchisini tanlagan.
+
+**Muallif holati:** (a) bittasini tanlagan.
+
+Sharhlar: Soviy (satr 204-205): «قوله: (بالهداية) أشار بذلك إلى أن المراد بالمنعم عليها المؤمنون، وهو أحد أقوال للمفسرين». Soviy (satr 301-303): «والمخلص من هذا الإشكال، أن يفسر المنعم عليهم بجميع المؤمنين، كما درج عليه المفسر في قوله: { أنعمت عليهم } (الهداية)». Futuhot (satr 147402-147403, Qurtubiydan, OCR): «وقيل: الذين أنعمت عليهم هم الأنبياء خاصة» va «وقيل: المراد بهم أصحاب موسى وعيسى قبل التحريف والنسخ». Futuhot (satr 147404-147405, OCR): «وأثار الشارح إلى قول رابع، وهو أن المراد بهم مطلق المؤمنين حيث قال بالهداية يعني إلى الايسان».
+
+**5.12. «وهم اليهود» / «وهم النصارى»** (Jaloloyn, Fotiha 7, satr 70-71)
+
+> { غير المغضوب عليهم } وهم اليهود { ولا } وغير { الضالين } وهم النصارى
+
+Biz topgan o'qishlar: 1) yahudiylar va nasroniylar (Jaloloyn); 2) umuman kofirlar; 3) bid'atga ergashganlar va hidoyatdan adashganlar; 4) umuman kofirlar va munofiqlar.
+
+**Muallif holati:** (a) bittasini tanlagan.
+
+Sharhlar: muallifning qavlini Futuhot (satr 147441-147442, Xatibdan, OCR) hadis bilan quvvatlaydi: «إن المنضوب عليهم اليهود وإن الضالين النصارى" رواه ابن بان وصححه» (Ibn Hibbon). Soviy (satr 265-271) Moida 60-oyat va shu hadisni keltiradi. Boshqa qavllar: Soviy (satr 303-304): «ويراد من { المغضوب عليهم } و { الضآلين } عموم الكفار اعتبارا بعموم اللفظ لا بخصوص السبب». Futuhot (satr 147483, Qurtubiydan, OCR): «وقيل: المغضوب عليهم باتباع البدع والضالين عن سنن الهدى». Futuhot (satr 147486-147487, Xatibdan, OCR): «وهو آن المغضوب عليهم مطلق الكفار والضالين هم المنافقون».
+
+**5.13. «{ ولا } وغير»: «لا» ning ma'nosi** (Jaloloyn, Fotiha 7, satr 71)
+
+> { ولا } وغير { الضالين }
+
+Biz topgan o'qishlar: 1) «لا» — «غير» ma'nosida, sifat (Jaloloyn; Kufaliklar qavli); 2) «لا» — zoida, inkorni ta'kidlash uchun. Umar va Ubay ibn Ka'bning «وغير الضالين» qiroati birinchisini quvvatlaydi.
+
+**Muallif holati:** (a) bittasini tanlagan.
+
+Sharhlar: Soviy (satr 273-274): «أشار بذلك إلى أن { لا } بمعنى غير فهي صفة» va «ويؤيدها قراءة عمر بن الخطاب وإبي بن كعب». Futuhot (satr 147459, OCR) ham shunday. Boshqa qavl: Futuhot (satr 147460, Samindan, OCR): «لا زائدة لتاكيد معنى التفي المفهوم من غير». Futuhot (satr 147463, Qurtubiydan, OCR): «فقيل: هي زايدة قاله الطبري». Futuhot (satr 147465, OCR): «وقال الكوفيون: لا بعنى غير». Futuhot (satr 147426, OCR): «قرا عمر بن الخطاب، وأبي بن كمب غير المغضوب عليهم وغير الضالين».
 
 ---
 
@@ -406,7 +427,7 @@ Sharhlar: Futuhot (satr 147189, OCR) bu ibora Boyzoviyniki ekanini aytadi: «و�
 
 > { مالك يوم الدين } أي الجزاء
 
-«الدين» so'zi «الجزاء», ya'ni «jazo» so'zi bilan izohlangan. Ma'no tanlovi haqida 5.8 ga qarang.
+«الدين» so'zi «الجزاء», ya'ni «jazo» so'zi bilan izohlangan. Ma'no tanlovi haqida 5.7 ga qarang.
 
 Sharhlar: Soviy (satr 93-94): «أي بالثواب للمؤمنين والعقاب للكافرين». Futuhot (satr 147225): deyarli shu so'zlar, faqat «للكفار» bilan.
 
@@ -416,7 +437,7 @@ To'g'ri matn: «بالعبادة من توحيد وغيره وبطلب المع�
 
 **Atf bilan qisqartirish (nomzod).** Muallif «إياك» ning takrorini va ikkinchi «نخصك» ni yozmaydi, atf bilan bitta jumlaga siqadi. Bu hali usul emas: yana misol topilguncha nomzod.
 
-Sharhlar: Futuhot (satr 147328, Samindan, OCR): «والاستعانة في طلب العون وهو المظاهرة والنصرة» — «Isti'ona — yordam so'rash; yordam esa qo'llab-quvvatlash va madad». Sharhlar «استفعل» vaznining «so'rash» ma'nosini nomlamaydi. Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, c).
+Sharhlar: Futuhot (satr 147328, Samindan, OCR): «والاستعانة في طلب العون وهو المظاهرة والنصرة» — «Isti'ona — yordam so'rash; yordam esa qo'llab-quvvatlash va madad». Sharhlar istif'al vaznining «so'rash» ma'nosini nomlamaydi. Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, c).
 
 **6.7. Sinonim bilan: «اهدنا»** (Jaloloyn, Fotiha 6, satr 67)
 
@@ -424,7 +445,15 @@ Sharhlar: Futuhot (satr 147328, Samindan, OCR): «والاستعانة في طل
 
 «اهدنا» — «أرشدنا», ya'ni «bizga yo'l ko'rsat».
 
-Sharhlar: sharhlar «أرشدنا» so'zining o'zini izohlamaydi. Soviy (satr 174): «قوله: { اهدنا } أي زدنا هداية وأدمنا عليها» — «"اهدنا" — hidoyatni ko'paytir va doimiy qil». Futuhot (satr 147346, OCR): «أي: زدنا هداية إليه أو دمنا مهديين إليه». Hidoyatning ma'nolari 5.10 da.
+Sharhlar: sharhlar «أرشدنا» so'zining o'zini izohlamaydi. Soviy (satr 174): «قوله: { اهدنا } أي زدنا هداية وأدمنا عليها» — «"اهدنا" — hidoyatni ko'paytir va doimiy qil». Futuhot (satr 147346, OCR): «أي: زدنا هداية إليه أو دمنا مهديين إليه». Hidoyatning ma'nolari 5.9 da.
+
+**6.8. Harfning ma'nosi: «ولا»** (Jaloloyn, Fotiha 7, satr 71)
+
+> { ولا } وغير { الضالين }
+
+Jaloloyn «لا» harfini teng ma'noli «غير» so'zi bilan izohlaydi. Ma'no tanlovi haqida 5.13 ga qarang.
+
+Sharhlar: Futuhot (satr 147459, OCR): «أشار به إلى آن لا بمعنى غير فهي صفة».
 
 ---
 
@@ -444,7 +473,7 @@ Lug'atda «رحمة» qalb yumshoqligi (رقة القلب) demak. Bu ma'no Alloh
 
 «لأهله» so'zi: Futuhotda u «المؤمنين» deb ochiladi, ya'ni rahmat mo'minlarga yo'naltiriladi.
 
-Sharhlar: Soviy (satr 73-82): «والرحمة في الأصل رقة في القلب، تقتضي التفضل والإحسان، وهي بهذا المعنى مستحيلة في حقه تعالى، فتحمل على غايتها، لأن ما استحال على الله باعتبار مبدئة، وورد، يطلق ويراد منه لازمه وغايته». Futuhot (satr 147196-147198, OCR): «والرحمة في الأصل رقة في القلب تقتضي ms5407 التفضل والخير وهي يهذا الاعتبار تستحيل في حقه تعالى فتحمل على غايتها كما قال وهي ارادة الخير لأمله المؤمنين كنظائرها من الصفات». Futuhot «لأهله» o'rniga OCR'da «لأمله» yozilgan.
+Sharhlar: Soviy (satr 73-82): «والرحمة في الأصل رقة في القلب، تقتضي التفضل والإحسان، وهي بهذا المعنى مستحيلة في حقه تعالى، فتحمل على غايتها، لأن ما استحال على الله باعتبار مبدئة، وورد، يطلق ويراد منه لازمه وغايته». Futuhot (satr 147196-147198, OCR): «والرحمة في الأصل رقة في القلب تقتضي ms5407 التفضل والخير وهي يهذا الاعتبار تستحيل في حقه تعالى فتحمل على غايتها كما قال وهي ارادة الخير لأمله المؤمنين كنظائرها من الصفات». OCR'da bu so'z buzilib yozilgan.
 
 Bu misol 5-usulga ham kiradi: 5.6 ga qarang. Jaloloyn «إرادة الخير» deb sifati zotni tanlagan.
 
@@ -514,7 +543,7 @@ Sharhlar: Futuhot (satr 147217-147219, Abu Su'uddan, OCR): «وهو الأنسب
 
 «غافر الذنب» Qur'onda (G'ofir, 3) vaqt bilan bog'lanmagan sifat sifatida kelgan. Jaloloyn «مالك» ni shunga o'xshatadi.
 
-Sharhlar: Futuhot (satr 147242-147243, OCR) uni vaqt bilan bog'lanmagan idofa uchun misol qiladi: «وهذا هر المش في مالك يوم الدين أي أنه غير مقيد بزمان كفافر الدنب، فإن المراد به العموم». Sharhlar uni aniq «nazir» deb atamaydi. Soviyda «غافر» haqida gap topilmadi.
+Sharhlar: Futuhot (satr 147242-147243, OCR) uni vaqt bilan bog'lanmagan idofa uchun misol qiladi: «وهذا هر المش في مالك يوم الدين أي أنه غير مقيد بزمان كفافر الدنب، فإن المراد به العموم». Sharhlar uni aniq «nazir» deb atamaydi. Soviyda bu haqda gap topilmadi.
 
 ---
 
@@ -534,11 +563,27 @@ Sharhlar: Futuhot (satr 147242-147243, OCR) uni vaqt bilan bog'lanmagan idofa uc
 
 Sharhlar: bu haqda alohida izoh topilmadi.
 
+**10.2. «بالهداية»** (Jaloloyn, Fotiha 7, satr 70)
+
+> { صراط الذين أنعمت عليهم } بالهداية
+
+Oyatda qanday ne'mat berilgani aytilmagan. Jaloloyn uni «hidoyat» deb aniqlaydi. Ne'mat berilganlar kimligi haqida 5.11 ga qarang.
+
+Sharhlar: Futuhot (satr 147404-147405, OCR): «حيث قال بالهداية يعني إلى الايسان».
+
+**10.3. «وهم اليهود» / «وهم النصارى»** (Jaloloyn, Fotiha 7, satr 70-71)
+
+> { غير المغضوب عليهم } وهم اليهود { ولا } وغير { الضالين } وهم النصارى
+
+Oyatda «g'azabga uchraganlar» va «adashganlar» umumiy aytilgan. Jaloloyn ulardan murod yahudiylar va nasroniylar ekanini aytadi. Boshqa qavllar 5.12 da.
+
+Sharhlar: Soviy (satr 265): «قوله: (وهم اليهود) أي لقوله تعالى فيهم». Soviy (satr 289): «قوله: (وهم النصارى) أي لقوله تعالى».
+
 ---
 
 ## 11. Balog'iy nuktani bayon qilish
 
-**Ta'rif.** Muallif oyatdagi balog'iy nozik ma'noni o'z izohida ochib beradi. Bunday ma'no ko'pincha so'z tartibidan, so'zning tushirilishidan yoki shu kabi uslubdan chiqadi. Muallif uni nomlamaydi, faqat izohida ma'nosini beradi.
+**Ta'rif.** Muallif oyatdagi balog'iy nozik ma'noni o'z izohida ochib beradi. Bunday ma'no ko'pincha so'z tartibidan, so'zning tushirilishidan yoki shu kabi uslubdan chiqadi. Muallif ko'pincha uni nomlamay, faqat ma'nosini beradi; ba'zan esa «نكتة» deb ochiq aytadi (11.2).
 
 **Nimaga kerak.** Talaba oyat ma'nosi faqat so'zlardan emas, ularning tartibidan ham chiqishini ko'radi.
 
@@ -551,6 +596,14 @@ Sharhlar: bu haqda alohida izoh topilmadi.
 Oyatda «إياك» fe'ldan oldinga surilgan. Bu xoslash ma'nosini beradi: «faqat Senga ibodat qilamiz». Jaloloyn shu ma'noni «نخصك» («Seni xoslaymiz») so'zi bilan ochdi.
 
 Sharhlar: Soviy (satr 113-114): «{ إياك } مفعول مقدم ل { نعبد } قدم لإفادة الحصر والاختصاص» — «"إياك" — "نعبد" ning oldinga surilgan maf'uli; hasr va ixtisos uchun oldinga qo'yilgan». Futuhot (satr 147308, OCR): «واياك مضول مقدم على نعبد قدم للاختصاص». Bu yerda sharhlar savol ko'rinishiga keltirmay, sababni to'g'ridan-to'g'ri aytadi. Batafsil: `ish/05-oyat-dars.md`, 2-bo'lim, a).
+
+**11.2. «ونكته البدل»** (Jaloloyn, Fotiha 7, satr 71-72)
+
+> ونكته البدل إفادة أن المهتدين ليسوا يهودا ولا نصارى
+
+Jaloloyn badalning nozik ma'nosini ochiq aytadi: hidoyat topganlar yahudiy ham, nasroniy ham emas.
+
+Sharhlar: Soviy (satr 293-296): «قوله: (إفادة أن المهتدين) أي المذكورين بقوله: { الذين أنعمت عليهم } هو مصدوق { غير المغضوب عليهم } و(غير) { الضآلين } فمصدوق العبارات الثلاث هم المؤمنون». Soviy (satr 296-304) bunga bir mushkulni va uning yechimini keltiradi: ne'mat berilganlar — barcha mo'minlar (5.11). Futuhot (satr 147490, OCR) nuktani tanqid qiladi: «ولكن مدحهم بهذا المعن فيه قصور».
 
 ---
 
@@ -600,9 +653,9 @@ Sharhlar: Soviy (satr 199-200): «قوله: (ويبدل منه) أي بدل كل
 
 > { صراط الذين أنعمت عليهم } بالهداية ويبدل من الذين بصلته { غير المغضوب عليهم }
 
-«غير المغضوب عليهم» — «الذين» ga badal. Jaloloyn badalni tanlagan, nat' qavli ham bor; shuning uchun bu 5.11 ga ham kiradi.
+«غير المغضوب عليهم» — «الذين» ga badal. Jaloloyn badalni tanlagan, na't qavli ham bor; shuning uchun bu 5.10 ga ham kiradi.
 
-Sharhlar: Soviy (satr 232-233): «قوله: (ويبدل من الذين بصلته) أي بدل كل من كل، ولا يضر إبدال النكرة من المعرفة، وقيل: نعت ل { الذين }». Futuhot (satr 147417-147418, OCR): «أي: بدل كل من كل، وعارة المين: وغير بدل من التين». Jaloloynning «ونكته البدل» (Fotiha 7, satr 71-72) so'zi Fotiha 7 bilan birga ko'riladi.
+Sharhlar: Soviy (satr 232-233): «قوله: (ويبدل من الذين بصلته) أي بدل كل من كل، ولا يضر إبدال النكرة من المعرفة، وقيل: نعت ل { الذين }». Futuhot (satr 147417-147418, OCR): «أي: بدل كل من كل، وعارة المين: وغير بدل من التين». Badalning nuktasi 11.2 da.
 
 ---
 
