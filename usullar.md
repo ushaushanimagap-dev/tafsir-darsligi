@@ -459,7 +459,7 @@ Sharhlar: Futuhot (satr 147459, OCR): «أشار به إلى آن لا بمعن�
 
 ## 7. Aqidaviy tanzih
 
-**Ta'rif.** Muallif Allohning bir sifatini Unga munosib ma'noda izohlaydi. Bu o'sha sifatning lug'aviy ma'nosi Alloh haqida mumkin bo'lmaganda qilinadi. Lug'aviy ma'no o'rniga uning natijasi (غاية) olinadi.
+**Ta'rif.** Muallif Allohning bir sifatini unga munosib ma'noda izohlaydi. Bu o'sha sifatning lug'aviy ma'nosi Alloh haqida mumkin bo'lmaganda qilinadi. Lug'aviy ma'no o'rniga uning natijasi (غاية) olinadi.
 
 **Nimaga kerak.** Talaba Allohning sifatini yaratilganlar sifatiga o'xshatib qo'ymaydi. U Jaloloyn nega oddiy ma'noni emas, aynan shu ma'noni yozganini tushunadi.
 
