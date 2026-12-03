@@ -2,22 +2,20 @@
 
 Bismillahir Rohmanir Rohiym. Allohga hamd, Rasulullohga ﷺ salavotu salomlar bo'lsin.
 
-Qo'lingizdagi kitob yangi tafsir emas. Unda oyatlarning ma'nosini qaytadan sharhlamaymiz. Maqsadimiz boshqa: madrasalarda asrlar davomida o'qilib kelayotgan «Tafsiri Jaloloyn» qanday yozilganini, uning muallifi oyatni qanday yo'llar bilan tushuntirishini o'rganish. Bu yo'llarni kitobimizda «usul» deb ataymiz.
+Bu kitobda madrasalarda o'qitiladigan «Tafsiri Jaloloyn»ning muallifi oyatlarni qanday yo'llar bilan tushuntirganini o'rganamiz. Oyatlarning o'z ma'nosiga alohida to'xtalmaymiz, bu ishni tafsirning o'zi qilgan. Bizning ishimiz muallifning yo'llarini ko'rsatish. Ularni «usul» deb ataymiz.
 
-«Tafsiri Jaloloyn»ni Jaloliddin Mahalliy (hijriy 864-yilda vafot etganlar) boshlaganlar, Jaloliddin Suyutiy (hijriy 911-yilda vafot etganlar) esa nihoyasiga yetkazganlar. Ikki muallifning laqabi ham «Jaloliddin» bo'lgani uchun kitob «Jaloloyn», ya'ni «ikki Jalol» nomi bilan mashhur bo'ldi. Fotiha surasining izohi Mahalliy qalamiga mansub.
+Kitobni Jaloliddin Mahalliy (hijriy 864-yilda vafot etganlar) boshlab, Jaloliddin Suyutiy (hijriy 911-yilda vafot etganlar) nihoyasiga yetkazganlar. Ikki muallifning laqabi ham «Jaloliddin» bo'lgani uchun kitob «Jaloloyn», ya'ni «ikki Jalol» nomini olgan. Fotiha surasining izohini Mahalliy yozganlar.
 
-Bu tafsir juda qisqa yozilgan. Muallif ko'pincha bir-ikki so'z bilan kifoyalanadilar. Lekin diqqat bilan qaralsa, har bir qisqa ibora ortida aytilmagan bir savol turganini ko'ramiz. O'quvchining ko'nglida bir savol tug'iladi, muallif esa savolni yozmay, faqat uning javobini beradilar. O'sha davr talabalari bu savolni ochiq aytilmasa ham tushunganlar. Zamon o'tdi, bugungi talaba uchun esa bu savollarni ochib berish kerak bo'lib qoldi. Ushbu kitob shu ehtiyoj tufayli yozildi.
+Tafsir juda qisqa. Ko'p joyda bir-ikki so'z bilan kifoyalanilgan. Diqqat bilan o'qisangiz, shunday qisqa iboralar ortida aytilmagan bir savol turganini sezasiz: o'quvchining ko'nglida savol tug'iladi, muallif esa savolni yozmay, darhol javobini beradilar. O'sha davr talabalari bu savolni o'zlari tushunganlar. Bugungi talabaga esa uni ochib berish kerak, shu kitob ham ana shu ehtiyojdan tug'ildi.
 
-Shuning uchun kitob davomida talaba bitta savolni doim yodida tutadi: **«Muallif buni nega yozdi?»** Hamma biladigan so'zni nega izohladilar, nega aynan shu so'zni tanladilar, nega bir narsani qo'shib, boshqasini tushirib qoldirdilar? Shu savolga javob topilsa, muallif qaysi usulni ishlatgani ham o'z-o'zidan ochiladi.
+Kitob davomida talaba bitta savolni yodida tutadi: «Muallif buni nega yozdi?» Hamma biladigan so'zni nega izohladilar, nega bir narsani qo'shib, boshqasini tushirib qoldirdilar? Javob topilsa, muallif ishlatgan usul ham ochiladi.
 
-Kitobda bir qoidaga qat'iy amal qilamiz: muallif aytmagan narsani bayon qilmaymiz. Bizni muallifning o'z so'zi qiziqtiradi. «Jaloloyn»ga yozilgan ko'p hoshiyalardan ikkitasiga tayandik. Biri — Ahmad Soviy Molikiyning (hijriy 1241-yilda vafot etganlar) hoshiyasi. Ikkinchisi — Sulaymon Jamalning (hijriy 1204-yilda vafot etganlar) «al-Futuhot al-ilohiyya» nomli hoshiyasi. Bu ikki olimning so'zlarini faqat muallifning iborasini tushunish va uni tasdiqlash uchun keltiramiz.
+Muallif aytmagan narsani bayon qilmaymiz. «Jaloloyn»ga yozilgan hoshiyalardan ikkitasiga tayandik: Ahmad Soviy Molikiyning (hijriy 1241-yilda vafot etganlar) hoshiyasi va Sulaymon Jamalning (hijriy 1204-yilda vafot etganlar) «al-Futuhot al-ilohiyya» nomli hoshiyasi. Bu ikki olimning so'zlari muallifning iborasini tushunish va tasdiqlash uchungina keltiriladi.
 
-Yana bir muhim narsa bor. Muallif ko'pincha bitta qisqa iborada bir necha usulni birga ishlatadilar. Masalan, bir so'z ham tushirib qoldirilgan so'zni o'rniga qo'yadi, ham yashirin savolga javob beradi. Talaba bir iboradagi barcha usullarni birga ko'rishga o'rgansa, keyinchalik biz bu kitobda tilga olmagan usullarni ham o'zi topa oladi. Bu ko'nikma uni kitobni shunchaki o'quvchidan uni tahlil qila oladigan tolibga aylantiradi.
+Ko'pincha bitta qisqa iborada bir necha usul birga keladi. Masalan, bir so'z ham tushirib qoldirilgan so'zni o'rniga qo'yadi, ham yashirin savolga javob beradi. Bir iboradagi hamma usullarni ko'rishga o'rgangan talaba keyin bu kitobda tilga olinmagan usullarni ham o'zi topa boshlaydi.
 
-Kitob ikki qismdan iborat. Birinchi qismda usullar birma-bir o'rganiladi. Har bir usul ta'rifi bilan tanishtiriladi, so'ng Fotiha surasidan olingan misollar bilan tushuntiriladi. Ikkinchi qismda Fotiha surasini boshidan oxirigacha oyatma-oyat o'qib chiqamiz. Har bir iborada qaysi usullar borligini ko'ramiz, shu tariqa o'rganilganlar bir joyda jamlanadi.
+Kitob ikki qismdan iborat. Birinchi qismda usullar birma-bir, Fotiha surasidan olingan misollar bilan o'rganiladi. Ikkinchi qismda Fotihani boshidan oxirigacha oyatma-oyat o'qib, har bir iborada qaysi usullar borligini ko'ramiz.
 
-Muallifning qiroatlar borasidagi yo'li butun kitob ko'rib chiqilgandan keyingina to'liq ma'lum bo'ladi. Shuning uchun qiroatga oid har bir misolni alohida qayd qilib boramiz.
-
-Ba'zi bosma nusxalarda oyat matnida yoki izohda kichik xatolar uchraydi. Bunday joylarga yetganda ularni ko'rsatib, hoshiyalar asosida to'g'ri matnni beramiz.
+Muallifning qiroatlardagi yo'li butun kitob ko'rib chiqilgandan keyingina to'liq bilinadi. Shuning uchun qiroatga oid misollarni alohida qayd etib boramiz. Ba'zi bosma nusxalarda oyat matnida yoki izohda kichik xatolar uchraydi. Bunday joyga yetganda xatoni ko'rsatib, hoshiyalar asosida to'g'ri matnni beramiz.
 
 Alloh taolo bu mehnatni o'z roziligi uchun qabul qilsin va talabalarga foydali qilsin.
