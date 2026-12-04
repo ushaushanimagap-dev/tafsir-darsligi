@@ -392,7 +392,7 @@ Biz topgan o'qishlar (Futuhot, satr 146937-146949, OCR):
 - **ikki marta nozil bo'lgan** — bir marta Makkada, bir marta Madinada;
 - **yarmi Makkada, yarmi Madinada** — Abu-l-Lays Samarqandiydan.
 
-**Muallif holati:** (a) bittasini tanlagan. Jaloloyn faqat «مكية» deydi va boshqa qavllarni tilga olmaydi.
+**Muallif holati:** (a) bittasini tanlagan. Bu 5-usulning misoli: ixtilofni tarjih bilan keltirish. Jaloloyn faqat «مكية» deydi va boshqa qavllarni tilga olmaydi.
 
 Sharhlar: Futuhot (satr 146937-146939, OCR): «(مكية) أي في قول الاكثر، وقال مجاهد: مدنية، وقيل: نزلت مرتين مرة بمكة حين فرضت الصلاة، ومرة بالمدينة حين حولت القبلة، ولذلك سميت مثاني قال البغوي : والأول أصح». Dalil: «ولقد آتيناك سبعا من المثاني» (Hijr 87) va Hijr surasi makkiy ekani (satr 146939 va 146948-146949). Qurtubiydan (satr 146946-146948): «فقال ابن عباس، وقتادة، وأبو العالية ... هي مكية، وقال ابو هريرة، ومجاهد ... مدنية، ويقال نزل نصفها بمكة ونصفها بالمدينة ... والأول اصح». Soviyda Fotiha uchun «مكية» so'ziga sharh topilmadi.
 
