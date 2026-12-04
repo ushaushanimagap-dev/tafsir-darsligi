@@ -57,3 +57,27 @@ Dalil: muallifning o'z so'zlari:
 > ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد
 
 «„iyyaka na'budu"dan oldingi qism ham bandalarning so'zi bo'lib, unga mos kelishi uchun».
+
+---
+
+## 2-oyat
+
+> الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+
+> «جملة خبرية قصد بها الثناء»
+
+Muqaddar savolga javob.
+
+**Muqaddar savolga javob**
+
+Savol: «al-hamdu lillah» shaklan xabar. Xabar bo'lsa, unda hamd aytish qayerda?
+
+Javob: muallif «qusida biha-s-sano» («u bilan sano qasd qilingan») deydilar: jumla xabar shaklida, lekin maqsad Allohga sano aytish.
+
+Dalil: Jaloloynga hoshiya yozgan Ahmad Soviy shunday deydilar:
+
+> (خبرية) أي لفظا وهي إنشائية معنى بدليل قوله: (قصد الثناء)
+
+«„Xabariya", ya'ni lafzda; ma'noda esa inshoiya. Bunga dalil muallifning „sano qasd qilingan" degan so'zlari».
+
+Inshoiya jumla aytilgan paytda ishni yuzaga chiqaradi: bu yerda shu so'z bilan sano aytiladi.
