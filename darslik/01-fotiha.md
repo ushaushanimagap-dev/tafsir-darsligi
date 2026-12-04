@@ -1,8 +1,8 @@
 # Fotiha surasi
 
 ## Sura taqdimi
-- «مكية سبع آيات» — sura taqdimi; ixtilofni tarjih bilan keltirish: makkiy (aksar qavli) tanlangan; madaniy va ikki marta nozil bo'lgan qavllar ham bor.
-- «بالبسملة إن كانت منها ... وإن لم تكن منها ...» — ixtilof bayoni: ikki qavlni naql qilgan, tarjih qilmagan.
+- «مكية سبع آيات» — sura taqdimi; ixtilofni tarjih bilan keltirish: makkiy (aksar qovli) tanlangan; madaniy va ikki marta nozil bo'lgan qovllar ham bor.
+- «بالبسملة إن كانت منها ... وإن لم تكن منها ...» — ixtilof bayoni: ikki qovlni naql qilgan, tarjih qilmagan.
 - «ويقدر في أولها قولوا» — mahzuf: «قولوا» hazf qilingan, shunga ishora.
 - «ليكون ما قبل إياك نعبد مناسبا له» — muqaddar savolga javob: butun sura bandalar tilidan bo'lishi uchun.
 
@@ -14,7 +14,7 @@
 - «أي مالك جميع الخلق» — lafz izohi (sinonim); tarjih: «رب» ning ko'p ma'nosidan «ega»ni tanlagan.
 - «من الإنس والجن والملائكة والدواب وغيرهم» — umumiylik bayoni: «وغيرهم» sanalganlar bilan cheklanmaydi.
 - «وكل منها يطلق عليه عالم» — lafz izohi (ta'rif): har tur alohida «olam».
-- «وغلب في جمعه بالياء والنون أولى العلم على غيرهم» — muqaddar savolga javob; tarjih qilgan: taghlib qavli.
+- «وغلب في جمعه بالياء والنون أولى العلم على غيرهم» — muqaddar savolga javob; tarjih qilgan: taghlib qovli.
 - «وهو من العلامة» — lafz izohi (ishtiqoq): «olam» «belgi» so'zidan.
 
 ## 3-oyat: الرحمن الرحيم
@@ -42,7 +42,7 @@
 - «ويبدل منه» — i'rob bayoni: keyingi oyat badal.
 
 ## 7-oyat: صراط الذين أنعمت عليهم غير المغضوب عليهم ولا الضالين
-- «بالهداية» — murodni ta'yin: ne'mat hidoyat; barcha mo'minlar qavlini tanlagan.
+- «بالهداية» — murodni ta'yin: ne'mat hidoyat; barcha mo'minlar qovlini tanlagan.
 - «ويبدل من الذين بصلته» — i'rob bayoni: «غير» badal vazifasida.
 - «وهم اليهود» — murodni ta'yin: «mag'zub bo'lganlar» yahudiylar.
 - «ولا وغير» — lafz izohi: «لا» harfi «غير» ma'nosida.
