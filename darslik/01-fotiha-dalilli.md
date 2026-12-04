@@ -1,5 +1,22 @@
 # Fotiha surasi
 
 ## Sura taqdimi
-- «مكية سبع آيات» — sura taqdimi; ixtilofni tarjih bilan keltirish: makkiy (aksar qavli) tanlangan. Chunki muallif sura qayerda nozil bo'lgani haqidagi boshqa fikrlarni tilga olmay, faqat «makkiy» deb qo'ya qolgan. Jamal «al-Futuhot al-ilohiyya» hoshiyasida bu so'zni «أي في قول الاكثر», ya'ni «ko'pchilikning qavliga ko'ra» deb izohlaydi va qolganlarini ham sanaydi: Mujohidga ko'ra sura madaniy, yana bir fikrda u ikki marta nozil bo'lgan, Abu-l-Lays Samarqandiy esa yarmi Makkada, yarmi Madinada tushgani haqidagi so'zni naql qilgan. Bag'aviy va Qurtubiy birinchisini to'g'riroq sanaydi, Bayzoviy dalil qilib Hijr surasining 87-oyatini keltiradi: unda Fotiha «yetti masoniy» deb eslatilgan, Hijr surasi esa Makkada nozil bo'lgan.
-- «بالبسملة إن كانت منها ... وإن لم تكن منها ...» — ixtilof bayoni: ikki qavlni naql qilgan, tarjih qilmagan. Chunki muallif oyatlar sanog'ini ikki shart bilan bergan: basmala Fotihadan bo'lsa, yettinchi oyat «صراط الذين» dan boshlanadi, bo'lmasa «غير المغضوب» dan, qaysi biri kuchli ekanini esa aytmagan. «Futuhot»da al-Xatibdan har ikki fikrning egalari keltiriladi: basmalani oyat deganlar Makka va Kufa qori va faqihlari, Ibn al-Muborak va Shofe'iy, oyat emas deganlar Madina, Basra va Sham qori va faqihlari, Avzo'iy va Molik. Jamal muallifning iborasi o'quvchida noto'g'ri tasavvur uyg'otishi mumkinligini aytib, uni ochiqroq tartibda qayta tuzib beradi, lekin Jaloloyn uchun ikki fikrdan birini tanlab ko'rsatmaydi.
+
+- «مكية سبع آيات» — sura taqdimi; ixtilofni tarjih bilan keltirish: makkiy (aksar qavli) tanlangan.
+
+  **Ixtilof**
+  Bu borada to'rt qavl bor:
+  - Ibn Abbos, Qatoda, Abul Oliya va boshqalar — makkiy (aksar qavli).
+  - Mujohid, Abu Hurayra, Ato ibn Yasor, Zuhriy va boshqalar — madaniy.
+  - Ba'zilar — ikki marta nozil bo'lgan: Makkada va Madinada.
+  - Abul Lays Samarqandiy naqli — yarmi Makkada, yarmi Madinada.
+  Muallif makkiy qavlini tanlagan.
+  Dalil: Hijr surasi 87-oyati (وَلَقَدْ آتَيْنَاكَ سَبْعًا مِّنَ الْمَثَانِي) — bu sura Makkada nozil bo'lgan, demak Fotiha undan oldin bo'lgan. Bu muallif qavlini isbotlaydi. Bag'aviy va Qurtubiy ham «birinchisi to'g'riroq» deydi.
+
+- «بالبسملة إن كانت منها ... وإن لم تكن منها ...» — ixtilof bayoni: ikki qavlni naql qilgan, tarjih qilmagan.
+
+  **Ixtilof**
+  Bu borada ikki qavl bor:
+  - Makka va Kufa qori va faqihlari, Ibn Muborak, Shofe'iy — basmala Fotihaning oyati; unda yettinchi oyat «صراط الذين…».
+  - Madina, Basra, Sham qori va faqihlari, Avzo'iy, Molik — oyat emas; unda yettinchi oyat «غير المغضوب…».
+  Muallif tarjih qilmagan, ikkalasini shart bilan keltirgan.
