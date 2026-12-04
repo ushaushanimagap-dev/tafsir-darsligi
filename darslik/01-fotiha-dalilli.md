@@ -42,20 +42,22 @@ Muallif tarjih qilmagan, ikkalasini shart bilan keltirgan.
 
 > «ويقدر في أولها قولوا»
 
-Mahzuf: «qulu» hazf qilingan, shunga ishora.
+Mahzuf: «qulu» hazf qilingan, shunga ishora; muqaddar savolga javob.
 
 **Mahzufni taqdir qilish**
 
-«iyyaka na'budu» («Senga ibodat qilamiz») aniq bandalarning so'zi.
+Sura boshida «qulu» («aytinglar») so'zi taqdir qilingan. U qayerga qo'yiladi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «al-hamdu lillah» dan oldin.
 
-«qulu» («aytinglar») bo'lmasa, undan oldingi oyatlarni Allohning o'zini maqtashi deb o'qish mumkin edi. An'om va Kahf suralarining boshi shunday.
+**Muqaddar savolga javob**
 
-Bu o'qish o'z holicha to'g'ri. Lekin «qulu» taqdir qilinsa, butun sura bandalarning so'zi bo'ladi. Ikki qismning bir xil bo'lgani yaxshiroq:
+Savol: Qur'on Allohning kalomi. Unda «iyyaka na'budu» («Senga ibodat qilamiz») ham Allohning so'zi bo'lib qolmaydimi?
 
-> والتوافق أبلغ من التخالف
+Javob: sura boshiga «qulu» taqdir qilinadi. Shunda butun sura, «iyyaka na'budu» ham, bandalar tilidan aytilgan, Alloh o'rgatgan so'z bo'ladi.
 
-Ya'ni moslik farqlilikdan ko'ra ta'sirliroq.
+Dalil: muallifning o'z so'zi:
 
-«qulu» qayerga qo'yiladi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «al-hamdu lillah» dan oldin.
+> ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد
 
-Dalil: Jamal «Futuhot»da shunday izohlaydi. U keltirgan al-Xatib ham bu taqdirni Jaloliddin Mahalliydan naql qiladi. Soviyda bu haqda so'z yo'q.
+«„iyyaka na'budu"dan oldingi qism ham bandalarning so'zi bo'lib, unga mos kelishi uchun».
+
+Jamal «Futuhot»da ham Fotiha butunlay bandalar so'zi bo'lishini aytadi. U keltirgan al-Xatib esa bu taqdirni Jaloliddin Mahalliydan naql qiladi. Soviyda bu haqda so'z yo'q.
