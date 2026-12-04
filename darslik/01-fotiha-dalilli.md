@@ -83,3 +83,39 @@ Dalil: Jaloloynga hoshiya yozgan Ahmad Soviy shunday deydilar:
 «„Xabariya", ya'ni lafzda; ma'noda esa inshoiya. Bunga dalil muallifning „sano qasd qilingan" degan so'zlari».
 
 Inshoiya jumla aytilgan paytda ishni yuzaga chiqaradi: bu yerda shu so'z bilan sano aytiladi.
+
+---
+
+> «مالك لجميع الحمد»
+
+Ixtilofni tarjih bilan keltirish: «al-hamd»dagi «al» — jinsiya.
+
+**Ixtilofni tarjih bilan keltirish**
+
+Bu borada uch qovl bor:
+
+- jinsiya: hamd degan narsaning o'zi Allohga xos;
+- istig'roqiya: hamdning barcha donalari Allohga xos;
+- ahdiyya: ma'lum bir hamd nazarda tutilgan.
+
+So'fiylar esa bu yerda Allohning o'zi o'ziga aytgan hamdi nazarda tutilgan deydilar.
+
+Muallif «li-jami'i-l-hamd» («barcha hamdning») deb jinsiyaga ishora qilganlar.
+
+Dalil: Soviy shunday deydilar:
+
+> وفي ذلك إشارة إلى أن أل في الحمد جنسية، وهو الأولى من جعلها استغراقية أو عهدية
+
+«Bunda „al-hamd"dagi „al" jinsiya ekaniga ishora bor. Bu uni istig'roqiya yoki ahdiyya deyishdan afzalroq».
+
+Sababini ham aytadilar:
+
+> أما الأول فلأنه ليس في طاقة العبيد حصر أفراد الحمد، وأما الثاني فلقصوره
+
+«Birinchisi bo'lmaydi, chunki hamdning barcha donalarini sanab chiqish bandalarning qo'lidan kelmaydi. Ikkinchisi esa ma'noni toraytirib qo'yadi».
+
+Futuhotul ilohiya sohibi (Jaloloynga yozilgan hoshiya muallifi) ham Karxiydan shunday naql qiladilar:
+
+> وأل في الحمد للجنس
+
+«„Al-hamd"dagi „al" jinsiya uchun».
