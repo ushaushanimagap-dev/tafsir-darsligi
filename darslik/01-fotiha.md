@@ -7,9 +7,9 @@
 - «ليكون ما قبل إياك نعبد مناسبا له» — muqaddar savolga javob: butun sura bandalar tilidan bo'lishi uchun.
 
 ## 2-oyat: الحمد لله رب العالمين
-- «جملة خبرية قصد بها الثناء» — murodni ta'yin: shakli xabar, maqsadi hamd.
+- «جملة خبرية قصد بها الثناء» — muqaddar savolga javob: xabar bo'lsa, hamd qayerda? — maqsad sano aytish.
 - «مالك لجميع الحمد» — tarjih: «ال» jinsiya ekanini tanlagan.
-- «مالك ... أو مستحق لأن يحمدوه» — ixtilof bayoni: egalik va haqdorlikni naql qilgan, tarjih qilmagan.
+- «مالك ... أو مستحق لأن يحمدوه» — tarjih qilmagan: lom egalik yoki haqdorlik — ikkalasini qoldirgan.
 - «والله علم على المعبود بحق» — lafz izohi (ta'rif): ismni ta'riflagan (ixtilof bor; boshqa kitoblardan tekshiring).
 - «أي مالك جميع الخلق» — lafz izohi (sinonim); tarjih: «رب» ning ko'p ma'nosidan «ega»ni tanlagan.
 - «من الإنس والجن والملائكة والدواب وغيرهم» — umumiylik bayoni: «وغيرهم» sanalganlar bilan cheklanmaydi.
@@ -27,7 +27,7 @@
 - «وخص بالذكر لأنه لا ملك ظاهرا فيه لأحد إلا لله تعالى» — muqaddar savolga javob: nega aynan shu kun.
 - «بدليل لمن الملك اليوم لله» — Qur'ondan shohid: oldingi so'zga oyat dalil.
 - «ومن قرأ مالك» — qiroat bayoni: ikkinchi qiroat va uning ma'nosi.
-- «فمعناه مالك الأمر كله في يوم القيامة أو هو موصوف بذلك دائما» — ixtilof bayoni: ikki ma'noni naql qilgan, tarjih qilmagan.
+- «فمعناه مالك الأمر كله في يوم القيامة أو هو موصوف بذلك دائما» — tarjih qilmagan: ikki javob, ikkalasini qoldirgan.
 - «كغافر الذنب» — Qur'ondan shohid: shunga o'xshash sifat.
 - «فصح وقوعه صفة لمعرفة» — muqaddar savolga javob: ismi foil ma'rifaga sifat bo'lishi.
 
