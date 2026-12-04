@@ -2,7 +2,7 @@
 
 ## Sura taqdimi
 
-<p dir="rtl" align="right">«مكية سبع آيات»</p>
+> «مكية سبع آيات»
 
 Sura taqdimi; ixtilofni tarjih bilan keltirish: makkiy (aksar qavli) tanlangan.
 
@@ -25,7 +25,7 @@ Dalil: Hijr surasi 87-oyati (وَلَقَدْ آتَيْنَاكَ سَبْعً�
 
 ---
 
-<p dir="rtl" align="right">«بالبسملة إن كانت منها ... وإن لم تكن منها ...»</p>
+> «بالبسملة إن كانت منها ... وإن لم تكن منها ...»
 
 Ixtilof bayoni: ikki qavlni naql qilgan, tarjih qilmagan.
 
@@ -40,7 +40,7 @@ Muallif tarjih qilmagan, ikkalasini shart bilan keltirgan.
 
 ---
 
-<p dir="rtl" align="right">«ويقدر في أولها قولوا»</p>
+> «ويقدر في أولها قولوا»
 
 Mahzuf: «قولوا» hazf qilingan, shunga ishora.
 
