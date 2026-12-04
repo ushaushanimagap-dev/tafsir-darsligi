@@ -132,7 +132,7 @@ Sharhlar: Futuhot (satr 146994-146996, OCR) al-Xatibdan har qavlning egalarini k
 
 ## 3. Mahzufni taqdir qilish
 
-**Ta'rif.** Oyatda bir so'z aytilmagan, lekin ma'no uni talab qiladi. Muallif shu so'zni o'rniga qo'yib, gapni ochib beradi. Aytilmagan so'z «mahzuf», uni o'rniga qo'yish esa «taqdir» deyiladi.
+**Ta'rif.** Oyatda bir so'z aytilmagan, lekin ma'no uni talab qiladi. Muallif shu so'zni o'rniga qo'yib, gapni ochib beradi. Aytilmagan so'z «mahzuf», uni o'rniga qo'yish esa «taqdir» deyiladi. Mahzuf jumlani sahih qilish uchun taqdir qilinadi: u bo'lmasa, ma'no tushunarsiz bo'lib qoladi. Masalan, shaharning o'zidan so'rab bo'lmaydi, uning ahlidan so'raladi.
 
 **Nimaga kerak.** Taqdir qilingan so'zni bilmagan talaba gap kimning tilidan aytilganini yoki kimga qaratilganini noto'g'ri tushunishi mumkin.
 
@@ -150,6 +150,12 @@ Sharhlar: Futuhot (satr 147034-147038, OCR) buni ochiq yozadi: «ولو ترك �
 
 Demak, «قولوا» siz o'qish xato emas, lekin sura ikki xil so'zlovchiga bo'linib qoladi; taqdir uni bir butun qiladi.
 
+**3.2. Yusuf 82: «واسأل القرية»** (Jaloloyn, Yusuf 82, satr 10541)
+
+> { واسأل القرية التي كنا فيها } هي مصر أي أرسل إلى أهلها فاسألهم
+
+Oyatda «shahardan so'ra» deyilgan, lekin shaharning o'zidan so'rab bo'lmaydi. Jaloloyn «أهلها» («uning ahli») so'zini taqdir qiladi: shahar Misr, unga odam yuborib, ahlidan so'ra.
+
 ---
 
 ## 4. Muqaddar savolga javob (جواب سؤال مقدر)
@@ -157,6 +163,8 @@ Demak, «قولوا» siz o'qish xato emas, lekin sura ikki xil so'zlovchiga bo'
 **Ta'rif.** O'quvchining ko'nglida bir savol tug'ilishi mumkin. Muallif savolni yozmaydi, faqat javobini beradi. Talaba savolni o'zi topib olishi kerak.
 
 **Nimaga kerak.** Savolni topgan talaba muallif bu so'zni nega qo'shganini tushunadi.
+
+**Eslatma.** Savol mahzufdan kelib chiqsa, u 3-usul (Mahzufni taqdir qilish) ichida ko'riladi. Misol: Fotiha boshidagi «قولوا» (3.1).
 
 **Misollar**
 

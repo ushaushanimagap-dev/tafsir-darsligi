@@ -15,19 +15,19 @@ Bu borada to'rt qovl bor:
 - Ba'zilar — ikki marta nozil bo'lgan: Makkada va Madinada.
 - Abul Lays Samarqandiy naqli — yarmi Makkada, yarmi Madinada.
 
-Muallif makkiy qovlini tanlagan.
+Muallif makkiy qovlini tanlaganlar.
 
 Dalil: Hijr surasi 87-oyati:
 
 > وَلَقَدْ آتَيْنَاكَ سَبْعًا مِّنَ الْمَثَانِي
 
-«Darhaqiqat, Biz senga takrorlanuvchi yetti (oyat)ni berdik». Bu sura Makkada nozil bo'lgan, demak Fotiha undan oldin bo'lgan. Bu muallif qovlini isbotlaydi. Bag'aviy va Qurtubiy ham «birinchisi to'g'riroq» deydi.
+«Darhaqiqat, Biz senga takrorlanuvchi yetti (oyat)ni berdik». Bu sura Makkada nozil bo'lgan, demak Fotiha undan oldin bo'lgan. Bu muallif qovlini isbotlaydi. Bag'aviy va Qurtubiy ham «birinchisi to'g'riroq» deydilar.
 
 ---
 
 > «بالبسملة إن كانت منها ... وإن لم تكن منها ...»
 
-Ixtilof bayoni: ikki qovlni naql qilgan, tarjih qilmagan.
+Ixtilof bayoni: ikki qovlni naql qilganlar, tarjih qilmaganlar.
 
 **Ixtilof bayoni**
 
@@ -36,28 +36,24 @@ Bu borada ikki qovl bor:
 - Makka va Kufa qori va faqihlari, Ibn Muborak, Shofe'iy — basmala Fotihaning oyati; unda yettinchi oyat «sirota-llazina…».
 - Madina, Basra, Sham qori va faqihlari, Avzo'iy, Molik — oyat emas; unda yettinchi oyat «g'ayril-mag'zubi…».
 
-Muallif tarjih qilmagan, ikkalasini shart bilan keltirgan.
+Muallif tarjih qilmaganlar, ikkalasini shart bilan keltirganlar.
 
 ---
 
 > «ويقدر في أولها قولوا»
 
-Mahzuf: «qulu» hazf qilingan, shunga ishora; muqaddar savolga javob.
+Mahzuf: «qulu» hazf qilingan, shunga ishora.
 
 **Mahzufni taqdir qilish**
 
-Sura boshida «qulu» («aytinglar») so'zi taqdir qilingan. U qayerga qo'yiladi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «al-hamdu lillah» dan oldin.
+Mahzuf jumlani sahih qilish uchun keladi. Taqdir qilinmasa, jumlada tushunarsizlik bo'ladi.
 
-**Muqaddar savolga javob**
+Bu yerda sura boshida «qulu» («aytinglar») taqdir qilinmasa, «iyyaka na'budu» («Senga ibodat qilamiz») Allohning so'zi bo'lib qolar edi. «Qulu» bilan butun sura bandalar tilidan aytilgan, Alloh o'rgatgan so'z bo'ladi.
 
-Savol: Qur'on Allohning kalomi. Unda «iyyaka na'budu» («Senga ibodat qilamiz») ham Allohning so'zi bo'lib qolmaydimi?
+«Qulu» qayerga qo'yiladi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «al-hamdu lillah» dan oldin.
 
-Javob: sura boshiga «qulu» taqdir qilinadi. Shunda butun sura, «iyyaka na'budu» ham, bandalar tilidan aytilgan, Alloh o'rgatgan so'z bo'ladi.
-
-Dalil: muallifning o'z so'zi:
+Dalil: muallifning o'z so'zlari:
 
 > ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد
 
 «„iyyaka na'budu"dan oldingi qism ham bandalarning so'zi bo'lib, unga mos kelishi uchun».
-
-Jaloloynga yozilgan «al-Futuhot al-ilohiyya» hoshiyasining sohibi Sulaymon Jamal ham Fotiha butunlay bandalar so'zi bo'lishini aytadi. Futuhot sohibi keltirgan al-Xatib esa bu taqdirni Jaloliddin Mahalliydan naql qiladi. Jaloloynga hoshiya yozgan Ahmad Soviyda bu haqda so'z yo'q.
