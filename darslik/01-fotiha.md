@@ -7,7 +7,7 @@
 - «ليكون ما قبل إياك نعبد مناسبا له» — muqaddar savolga javob: butun sura bandalar tilidan bo'lishi uchun.
 
 ## 2-oyat: الحمد لله رب العالمين
-- «جملة خبرية قصد بها الثناء» — muqaddar savolga javob: xabar bo'lsa, hamd qayerda? — maqsad sano aytish.
+- «جملة خبرية قصد بها الثناء» — bir necha tarkib: lafzan xabariya, ma'nan inshoiya — ikkalasini birga olgan.
 - «مالك لجميع الحمد» — tarjih: «ال» jinsiya ekanini tanlagan.
 - «مالك ... أو مستحق لأن يحمدوه» — tarjih qilmagan: lom egalik yoki haqdorlik — ikkalasini qoldirgan.
 - «والله علم على المعبود بحق» — lafz izohi (ta'rif): ismni ta'riflagan (ixtilof bor; boshqa kitoblardan tekshiring).

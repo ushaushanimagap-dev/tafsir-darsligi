@@ -66,13 +66,15 @@ Dalil: muallifning o'z so'zlari:
 
 > «جملة خبرية قصد بها الثناء»
 
-Muqaddar savolga javob.
+Bir necha tarkib: lafzan xabariya, ma'nan inshoiya — ikkala jihatni birga olganlar.
 
-**Muqaddar savolga javob**
+**Bir necha tarkib**
 
-Savol: «al-hamdu lillah» shaklan xabar. Xabar bo'lsa, unda hamd aytish qayerda?
+Muallif jumlani «jumla xabariya» deydilar, ya'ni shakli xabar.
 
-Javob: muallif «qusida biha-s-sano» («u bilan sano qasd qilingan») deydilar: jumla xabar shaklida, lekin maqsad Allohga sano aytish.
+Shu zahoti «qusida biha-s-sano» («u bilan sano qasd qilingan») deb qo'shadilar: maqsad sano aytish.
+
+Demak, jumlada ikki jihat bor: lafzda xabar, ma'noda insho. Muallif ikkalasini birga olganlar.
 
 Dalil: Jaloloynga hoshiya yozgan Ahmad Soviy shunday deydilar:
 
