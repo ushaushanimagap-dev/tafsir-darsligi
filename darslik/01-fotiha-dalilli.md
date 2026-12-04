@@ -17,7 +17,11 @@ Bu borada to'rt qovl bor:
 
 Muallif makkiy qovlini tanlagan.
 
-Dalil: Hijr surasi 87-oyati (وَلَقَدْ آتَيْنَاكَ سَبْعًا مِّنَ الْمَثَانِي) — bu sura Makkada nozil bo'lgan, demak Fotiha undan oldin bo'lgan. Bu muallif qovlini isbotlaydi. Bag'aviy va Qurtubiy ham «birinchisi to'g'riroq» deydi.
+Dalil: Hijr surasi 87-oyati:
+
+> وَلَقَدْ آتَيْنَاكَ سَبْعًا مِّنَ الْمَثَانِي
+
+«Darhaqiqat, Biz senga takrorlanuvchi yetti (oyat)ni berdik». Bu sura Makkada nozil bo'lgan, demak Fotiha undan oldin bo'lgan. Bu muallif qovlini isbotlaydi. Bag'aviy va Qurtubiy ham «birinchisi to'g'riroq» deydi.
 
 ---
 
@@ -29,8 +33,8 @@ Ixtilof bayoni: ikki qovlni naql qilgan, tarjih qilmagan.
 
 Bu borada ikki qovl bor:
 
-- Makka va Kufa qori va faqihlari, Ibn Muborak, Shofe'iy — basmala Fotihaning oyati; unda yettinchi oyat «صراط الذين…».
-- Madina, Basra, Sham qori va faqihlari, Avzo'iy, Molik — oyat emas; unda yettinchi oyat «غير المغضوب…».
+- Makka va Kufa qori va faqihlari, Ibn Muborak, Shofe'iy — basmala Fotihaning oyati; unda yettinchi oyat «sirota-llazina…».
+- Madina, Basra, Sham qori va faqihlari, Avzo'iy, Molik — oyat emas; unda yettinchi oyat «g'ayril-mag'zubi…».
 
 Muallif tarjih qilmagan, ikkalasini shart bilan keltirgan.
 
@@ -38,16 +42,20 @@ Muallif tarjih qilmagan, ikkalasini shart bilan keltirgan.
 
 > «ويقدر في أولها قولوا»
 
-Mahzuf: «قولوا» hazf qilingan, shunga ishora.
+Mahzuf: «qulu» hazf qilingan, shunga ishora.
 
 **Mahzufni taqdir qilish**
 
-«إياك نعبد» («Senga ibodat qilamiz») aniq bandalarning so'zi.
+«iyyaka na'budu» («Senga ibodat qilamiz») aniq bandalarning so'zi.
 
-«قولوا» («aytinglar») bo'lmasa, undan oldingi oyatlarni Allohning o'zini maqtashi deb o'qish mumkin edi. An'om va Kahf suralarining boshi shunday.
+«qulu» («aytinglar») bo'lmasa, undan oldingi oyatlarni Allohning o'zini maqtashi deb o'qish mumkin edi. An'om va Kahf suralarining boshi shunday.
 
-Bu o'qish o'z holicha to'g'ri. Lekin «قولوا» taqdir qilinsa, butun sura bandalarning so'zi bo'ladi. Ikki qismning bir xil bo'lgani yaxshiroq: «والتوافق أبلغ من التخالف», ya'ni moslik farqlilikdan ko'ra ta'sirliroq.
+Bu o'qish o'z holicha to'g'ri. Lekin «qulu» taqdir qilinsa, butun sura bandalarning so'zi bo'ladi. Ikki qismning bir xil bo'lgani yaxshiroq:
 
-«قولوا» qayerga qo'yiladi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «الحمد لله» dan oldin.
+> والتوافق أبلغ من التخالف
+
+Ya'ni moslik farqlilikdan ko'ra ta'sirliroq.
+
+«qulu» qayerga qo'yiladi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «al-hamdu lillah» dan oldin.
 
 Dalil: Jamal «Futuhot»da shunday izohlaydi. U keltirgan al-Xatib ham bu taqdirni Jaloliddin Mahalliydan naql qiladi. Soviyda bu haqda so'z yo'q.
