@@ -4,7 +4,7 @@
 
 > «مكية سبع آيات»
 
-Ixtilofni tarjih bilan keltirish: makkiy.
+Ixtilofni tarjih bilan keltirish.
 
 **Ixtilofni tarjih bilan keltirish**
 
