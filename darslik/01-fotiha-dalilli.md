@@ -60,4 +60,4 @@ Dalil: muallifning o'z so'zi:
 
 «„iyyaka na'budu"dan oldingi qism ham bandalarning so'zi bo'lib, unga mos kelishi uchun».
 
-Jamal «Futuhot»da ham Fotiha butunlay bandalar so'zi bo'lishini aytadi. U keltirgan al-Xatib esa bu taqdirni Jaloliddin Mahalliydan naql qiladi. Soviyda bu haqda so'z yo'q.
+Jaloloynga yozilgan «al-Futuhot al-ilohiyya» hoshiyasining sohibi Sulaymon Jamal ham Fotiha butunlay bandalar so'zi bo'lishini aytadi. Futuhot sohibi keltirgan al-Xatib esa bu taqdirni Jaloliddin Mahalliydan naql qiladi. Jaloloynga hoshiya yozgan Ahmad Soviyda bu haqda so'z yo'q.
