@@ -1,7 +1,7 @@
 # Fotiha surasi
 
 ## Sura taqdimi
-- «مكية سبع آيات» — sura taqdimi: makkiy ekani va oyat soni aytilgan.
+- «مكية سبع آيات» — sura taqdimi; tarjih: makkiy (aksar qavli) tanlangan, madaniy va ikki marta nozil bo'lgan qavllar ham bor.
 - «بالبسملة إن كانت منها ... وإن لم تكن منها ...» — ixtilof bayoni: ikki qavlni naql qilgan, tarjih qilmagan.
 - «ويقدر في أولها قولوا» — mahzuf: «قولوا» hazf qilingan, shunga ishora.
 - «ليكون ما قبل إياك نعبد مناسبا له» — muqaddar savolga javob: butun sura bandalar tilidan bo'lishi uchun.

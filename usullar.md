@@ -381,6 +381,21 @@ Biz topgan o'qishlar: 1) «لا» — «غير» ma'nosida, sifat (Jaloloyn; Kuf
 
 Sharhlar: Soviy (satr 273-274): «أشار بذلك إلى أن { لا } بمعنى غير فهي صفة» va «ويؤيدها قراءة عمر بن الخطاب وإبي بن كعب». Futuhot (satr 147459, OCR) ham shunday. Boshqa qavl: Futuhot (satr 147460, Samindan, OCR): «لا زائدة لتاكيد معنى التفي المفهوم من غير». Futuhot (satr 147463, Qurtubiydan, OCR): «فقيل: هي زايدة قاله الطبري». Futuhot (satr 147465, OCR): «وقال الكوفيون: لا بعنى غير». Futuhot (satr 147426, OCR): «قرا عمر بن الخطاب، وأبي بن كمب غير المغضوب عليهم وغير الضالين».
 
+**5.14. «مكية»: Fotiha makkiymi yoki madaniymi** (Jaloloyn, Fotiha taqdimi, satr 40)
+
+> مكية سبع آيات
+
+Biz topgan o'qishlar (Futuhot, satr 146937-146949, OCR):
+
+- **makkiy** — Ibn Abbos, Qatoda, Abu-l-Oliya va boshqalar. Jamal buni «في قول الاكثر» deb izohlaydi;
+- **madaniy** — Mujohid; Qurtubiy Abu Hurayra, Ato ibn Yasor va Zuhriyni ham qo'shadi;
+- **ikki marta nozil bo'lgan** — bir marta Makkada, bir marta Madinada;
+- **yarmi Makkada, yarmi Madinada** — Abu-l-Lays Samarqandiydan.
+
+**Muallif holati:** (a) bittasini tanlagan. Jaloloyn faqat «مكية» deydi va boshqa qavllarni tilga olmaydi.
+
+Sharhlar: Futuhot (satr 146937-146939, OCR): «(مكية) أي في قول الاكثر، وقال مجاهد: مدنية، وقيل: نزلت مرتين مرة بمكة حين فرضت الصلاة، ومرة بالمدينة حين حولت القبلة، ولذلك سميت مثاني قال البغوي : والأول أصح». Dalil: «ولقد آتيناك سبعا من المثاني» (Hijr 87) va Hijr surasi makkiy ekani (satr 146939 va 146948-146949). Qurtubiydan (satr 146946-146948): «فقال ابن عباس، وقتادة، وأبو العالية ... هي مكية، وقال ابو هريرة، ومجاهد ... مدنية، ويقال نزل نصفها بمكة ونصفها بالمدينة ... والأول اصح». Soviyda Fotiha uchun «مكية» so'ziga sharh topilmadi.
+
 ---
 
 ## 6. Lafzni izohlash
