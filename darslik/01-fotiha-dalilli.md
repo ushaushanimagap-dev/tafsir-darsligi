@@ -10,9 +10,11 @@ Muallif bu yerda shunday yozganlar:
 
 Bu izohdan chiqadigan usullar:
 
-1. «مكية سبع آيات» — Ixtilofni tarjih bilan keltirish.
-2. «بالبسملة إن كانت منها والسابعة صراط الذين إلى آخرها وإن لم تكن منها فالسابعة غير المغضوب إلى آخرها» — Ixtilof bayoni.
-3. «ويقدر في أولها قولوا ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد» — Mahzufni taqdir qilish.
+| № | Usul | Ibora |
+|:-:|:--|--:|
+| 1 | Ixtilofni tarjih bilan keltirish | مكية سبع آيات |
+| 2 | Ixtilof bayoni | بالبسملة إن كانت منها والسابعة صراط الذين إلى آخرها وإن لم تكن منها فالسابعة غير المغضوب إلى آخرها |
+| 3 | Mahzufni taqdir qilish | ويقدر في أولها قولوا ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد |
 
 ---
 
@@ -76,15 +78,17 @@ Muallif bu yerda shunday yozganlar:
 
 Bu izohdan chiqadigan usullar:
 
-1. «جملة خبرية قصد بها الثناء على الله بمضمونها» — Bir necha tarkib.
-2. «على أنه تعالى مالك لجميع الحمد من الخلق» — Ixtilofni tarjih bilan keltirish.
-3. «أو مستحق لأن يحمدوه» — Ixtilof bayoni.
-4. «والله علم على المعبود بحق» — Lafzni izohlash.
-5. «رب العالمين أي مالك جميع الخلق» — Lafzni izohlash; Ixtilofni tarjih bilan keltirish.
-6. «من الإنس والجن والملائكة والدواب وغيرهم» — Umumiylikni bayon qilish.
-7. «وكل منها يطلق عليه عالم يقال عالم الإنس وعالم الجن إلى غير ذلك» — Lafzni izohlash.
-8. «وغلب في جمعه بالياء والنون أولى العلم على غيرهم» — Muqaddar savolga javob.
-9. «وهو من العلامة لأنه علامة على موجده» — Lafzni izohlash.
+| № | Usul | Ibora |
+|:-:|:--|--:|
+| 1 | Bir necha tarkib | جملة خبرية قصد بها الثناء على الله بمضمونها |
+| 2 | Ixtilofni tarjih bilan keltirish | على أنه تعالى مالك لجميع الحمد من الخلق |
+| 3 | Ixtilof bayoni | أو مستحق لأن يحمدوه |
+| 4 | Lafzni izohlash | والله علم على المعبود بحق |
+| 5 | Lafzni izohlash; Ixtilofni tarjih bilan keltirish | رب العالمين أي مالك جميع الخلق |
+| 6 | Umumiylikni bayon qilish | من الإنس والجن والملائكة والدواب وغيرهم |
+| 7 | Lafzni izohlash | وكل منها يطلق عليه عالم يقال عالم الإنس وعالم الجن إلى غير ذلك |
+| 8 | Muqaddar savolga javob | وغلب في جمعه بالياء والنون أولى العلم على غيرهم |
+| 9 | Lafzni izohlash | وهو من العلامة لأنه علامة على موجده |
 
 ---
 

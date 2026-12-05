@@ -59,7 +59,7 @@ Ikki shakl:
   1. Sarlavha (`## N-oyat`), ostida oyat iqtibosi.
   2. «Muallif bu yerda shunday yozganlar:» — Jaloloynning shu yerdagi izohi to'liq, arabcha iqtibos.
   3. Ostida butun izohning o'zbekcha ma'nosi, «» ichida.
-  4. «Bu izohdan chiqadigan usullar:» — raqamli ro'yxat. Har band: «arabcha ibora» — Usul nomi. Faqat arabcha, izoh yo'q. Iboralar ketma-ket va to'liq: butun izoh qoldiqsiz bo'linadi, «...» bilan qisqartirilmaydi.
+  4. «Bu izohdan chiqadigan usullar:» — jadval: | № | Usul | Ibora |, arabcha ibora o'ng ustunda (o'ngga tekislangan). Faqat arabcha, izoh yo'q. Iboralar ketma-ket va to'liq: butun izoh qoldiqsiz bo'linadi, «...» bilan qisqartirilmaydi.
   5. Har usul alohida blok, `---` bilan ajratiladi: ro'yxatdagi o'sha arabcha ibora aynan iqtibos → qalin usul nomi → tushuntirish → «Bu borada N qovl bor:» (bandlar «Kim — nima.») → «Muallif … tanlaganlar» → «Dalil: …». Blok oldida qisqa izoh satri yozilmaydi.
 - Arabcha ibora alohida iqtibos satrida.
 - Qisqa gap: arabchadan ko'rinib turgan narsa takrorlanmaydi.
