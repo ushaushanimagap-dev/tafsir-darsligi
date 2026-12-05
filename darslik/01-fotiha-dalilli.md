@@ -143,3 +143,90 @@ Futuhotul ilohiya sohibi (Jaloloynga yozilgan hoshiya muallifi) ham Karxiydan sh
 > وأل في الحمد للجنس
 
 «„Al-hamd"dagi „al" jinsiya uchun».
+
+---
+
+## 3-oyat
+
+> الرَّحْمَٰنِ الرَّحِيمِ
+
+Muallif bu yerda shunday yozganlar:
+
+> الرحمن الرحيم أي ذي الرحمة وهي إرادة الخير لأهله
+
+«„Ar-Rohmanir-Rohiym", ya'ni rahmat sohibi. Rahmat esa yaxshilikni uning ahliga iroda qilishdir».
+
+Bu izohdan chiqadigan usullar:
+
+| № | Usul | Ibora |
+|:-:|:--|--:|
+| 1 | Lafzni izohlash | الرحمن الرحيم أي ذي الرحمة |
+| 2 | Aqidaviy tanzih; Ixtilofni tarjih bilan keltirish | وهي إرادة الخير |
+| 3 | Qayd bilan cheklash | لأهله |
+
+---
+
+> «الرحمن الرحيم أي ذي الرحمة»
+
+**Lafzni izohlash**
+
+Muallif ikki ismni bitta so'z bilan izohlaganlar: «zi-r-rahma», ya'ni rahmat sohibi. Shu bilan ikkala ism ham «rahmat» so'zidan olinganini ko'rsatganlar.
+
+Dalil: Soviy shunday deydilar:
+
+> أشار بذلك إلى أن الرحمن الرحيم بنيا للمبالغة من رحم
+
+«Muallif bu bilan „ar-Rohman" va „ar-Rohiym" „rohima" fe'lidan mubolag'a uchun yasalganiga ishora qilganlar».
+
+Futuhotul ilohiya sohibi ham Karxiydan shu ma'noni naql qilib, «ko'p rahmat sohibi» deydilar:
+
+> أي ذي الرحمة الكثيرة
+
+---
+
+> «وهي إرادة الخير»
+
+**Aqidaviy tanzih**
+
+Lug'atda rahmat qalb yumshoqligidir. Bu ma'no Alloh haqida muhol. Shuning uchun muallif rahmatni uning natijasi bilan izohlaganlar: yaxshilikni iroda qilish.
+
+Dalil: Soviy shunday deydilar:
+
+> والرحمة في الأصل رقة في القلب، تقتضي التفضل والإحسان، وهي بهذا المعنى مستحيلة في حقه تعالى، فتحمل على غايتها
+
+«Rahmat aslida qalb yumshoqligi bo'lib, u fazl va ehson qilishni taqozo etadi. Bu ma'noda u Alloh taolo haqida muhol, shuning uchun uning natijasiga yo'yiladi».
+
+Sababini ham aytadilar:
+
+> لأن ما استحال على الله باعتبار مبدئه، وورد، يطلق ويراد منه لازمه وغايته
+
+«Chunki boshlanishi jihatidan Allohga muhol bo'lgan sifat nassda kelgan bo'lsa, u aytiladi-yu, undan lozimi va natijasi nazarda tutiladi».
+
+**Ixtilofni tarjih bilan keltirish**
+
+Bu borada ikki qovl bor:
+
+- Sifati zot — rahmat Allohning yaxshilikni iroda qilishi.
+- Sifati fe'l — rahmat Allohning ne'mat berib, yaxshilik qilishi.
+
+Muallif «irodatul-xayr» deb sifati zotni tanlaganlar.
+
+Dalil: Soviy shunday deydilar:
+
+> أشار بذلك إلى أنهما صفتا ذات، ويصح أن يكونا صفتي فعل، أي المتفضل المحسن
+
+«Muallif bu bilan ikkala ism zot sifati ekaniga ishora qilganlar. Ularni fe'l sifati, ya'ni fazl va ehson qiluvchi deb olish ham to'g'ri».
+
+---
+
+> «لأهله»
+
+**Qayd bilan cheklash**
+
+Muallif «li-ahlihi» («uning ahliga») qaydini qo'shganlar. Bu bilan bu yerda iroda qilingan yaxshilik har kimga emas, uning ahliga ekanini bildirganlar.
+
+Dalil: Futuhotul ilohiya sohibi Karxiydan naql qilib, «ahl»ni mo'minlar deb ochadilar:
+
+> وهي إرادة الخير لأهله المؤمنين
+
+«U yaxshilikni uning ahli bo'lgan mo'minlarga iroda qilishdir».
