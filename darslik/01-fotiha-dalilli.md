@@ -2,23 +2,21 @@
 
 ## Sura taqdimi
 
-Muallif sura boshida shunday yozganlar:
+Muallif bu yerda shunday yozganlar:
 
 > مكية سبع آيات بالبسملة إن كانت منها والسابعة صراط الذين إلى آخرها وإن لم تكن منها فالسابعة غير المغضوب إلى آخرها ويقدر في أولها قولوا ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد
 
 «Makkiy, yetti oyat. Basmala suradan bo'lsa, u bilan birga yetti oyat bo'ladi va yettinchisi „sirotal-lazina"dan oxirigacha. Basmala suradan bo'lmasa, yettinchisi „g'ayril-mag'zubi"dan oxirigacha. Sura boshida „qulu" („aytinglar") so'zi taqdir qilinadi: „iyyaka na'budu"dan oldingi qism ham bandalarning so'zi bo'lib, unga mos kelishi uchun».
 
-Bu izohda uch usul bor:
+Bu izohdan chiqadigan usullar:
 
-1. «Makkiy» — ixtilofni tarjih bilan keltirish.
-2. «Basmala suradan bo'lsa ... bo'lmasa ...» — ixtilof bayoni.
-3. «Sura boshida „qulu" taqdir qilinadi» — mahzufni taqdir qilish.
+1. «مكية سبع آيات» — Ixtilofni tarjih bilan keltirish.
+2. «بالبسملة إن كانت منها والسابعة صراط الذين إلى آخرها وإن لم تكن منها فالسابعة غير المغضوب إلى آخرها» — Ixtilof bayoni.
+3. «ويقدر في أولها قولوا ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد» — Mahzufni taqdir qilish.
 
 ---
 
 > «مكية سبع آيات»
-
-Ixtilofni tarjih bilan keltirish.
 
 **Ixtilofni tarjih bilan keltirish**
 
@@ -39,24 +37,20 @@ Dalil: Hijr surasi 87-oyati:
 
 ---
 
-> «بالبسملة إن كانت منها ... وإن لم تكن منها ...»
-
-Ixtilof bayoni: ikki qovlni naql qilganlar, tarjih qilmaganlar.
+> «بالبسملة إن كانت منها والسابعة صراط الذين إلى آخرها وإن لم تكن منها فالسابعة غير المغضوب إلى آخرها»
 
 **Ixtilof bayoni**
 
 Bu borada ikki qovl bor:
 
-- Makka va Kufa qori va faqihlari, Ibn Muborak, Shofe'iy — basmala Fotihaning oyati; unda yettinchi oyat «sirota-llazina…».
+- Makka va Kufa qori va faqihlari, Ibn Muborak, Shofe'iy — basmala Fotihaning oyati; unda yettinchi oyat «sirotal-lazina…».
 - Madina, Basra, Sham qori va faqihlari, Avzo'iy, Molik — oyat emas; unda yettinchi oyat «g'ayril-mag'zubi…».
 
 Muallif tarjih qilmaganlar, ikkalasini shart bilan keltirganlar.
 
 ---
 
-> «ويقدر في أولها قولوا»
-
-Mahzuf: «qulu» hazf qilingan, shunga ishora.
+> «ويقدر في أولها قولوا ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد»
 
 **Mahzufni taqdir qilish**
 
@@ -66,11 +60,7 @@ Bu yerda sura boshida «qulu» («aytinglar») taqdir qilinmasa, «iyyaka na'bud
 
 «Qulu» qayerga qo'yiladi: basmala Fotihadan bo'lsa, basmaladan oldin yoki keyin; bo'lmasa, «al-hamdu lillah» dan oldin.
 
-Dalil: muallifning o'z so'zlari:
-
-> ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد
-
-«„iyyaka na'budu"dan oldingi qism ham bandalarning so'zi bo'lib, unga mos kelishi uchun».
+Dalil: muallif sababini o'zlari aytganlar: «„iyyaka na'budu"dan oldingi qism ham bandalarning so'zi bo'lib, unga mos kelishi uchun».
 
 ---
 
@@ -78,27 +68,27 @@ Dalil: muallifning o'z so'zlari:
 
 > الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
 
-Muallif bu oyatga shunday izoh berganlar:
+Muallif bu yerda shunday yozganlar:
 
 > جملة خبرية قصد بها الثناء على الله بمضمونها على أنه تعالى مالك لجميع الحمد من الخلق أو مستحق لأن يحمدوه والله علم على المعبود بحق رب العالمين أي مالك جميع الخلق من الإنس والجن والملائكة والدواب وغيرهم وكل منها يطلق عليه عالم يقال عالم الإنس وعالم الجن إلى غير ذلك وغلب في جمعه بالياء والنون أولى العلم على غيرهم وهو من العلامة لأنه علامة على موجده
 
 «„Al-hamdu lillah" xabar jumlasidir, u bilan Allohga sano aytish qasd qilingan. Sano jumlaning mazmuni bilan aytiladi: Alloh taolo maxluqotdan keladigan barcha hamdning egasi yoki ular hamd aytishlariga haqli zotdir. „Alloh" haq ma'bud bo'lgan Zotning ismidir. „Robbil-'alamin", ya'ni barcha maxluqotning egasi: insonlar, jinlar, farishtalar, hayvonlar va boshqalarning. Ularning har biri „olam" deb ataladi: insonlar olami, jinlar olami va hokazo deyiladi. Bu so'z yo va nun bilan ko'plik qilinganda ilm egalari boshqalardan ustun qo'yilgan. „Olam" so'zi „alomat"dan olingan, chunki u o'zini yaratgan Zotga alomatdir».
 
-Bu izohda quyidagi usullar bor:
+Bu izohdan chiqadigan usullar:
 
-1. «Xabar jumlasi, u bilan sano qasd qilingan» — bir necha tarkib.
-2. «Barcha hamdning egasi» — ixtilofni tarjih bilan keltirish.
-3. «Egasi yoki hamd aytishlariga haqli» — ixtilof bayoni: lom egalik yoki haqdorlik ma'nosida, ikkalasi qoldirilgan.
-4. «„Alloh" haq ma'bud bo'lgan Zotning ismi» — lafzni izohlash (ta'rif).
-5. «Barcha maxluqotning egasi» — lafzni izohlash (sinonim) va ixtilofni tarjih bilan keltirish: «Robb»ning ko'p ma'nosidan «ega» tanlangan.
-6. «Insonlar, jinlar, farishtalar, hayvonlar va boshqalar» — umumiylikni bayon qilish.
-7. «Ularning har biri „olam" deb ataladi» — lafzni izohlash (ta'rif).
-8. «Ilm egalari boshqalardan ustun qo'yilgan» — muqaddar savolga javob.
-9. «„Olam" so'zi „alomat"dan olingan» — lafzni izohlash (asli).
+1. «جملة خبرية قصد بها الثناء على الله بمضمونها» — Bir necha tarkib.
+2. «على أنه تعالى مالك لجميع الحمد من الخلق» — Ixtilofni tarjih bilan keltirish.
+3. «أو مستحق لأن يحمدوه» — Ixtilof bayoni.
+4. «والله علم على المعبود بحق» — Lafzni izohlash.
+5. «رب العالمين أي مالك جميع الخلق» — Lafzni izohlash; Ixtilofni tarjih bilan keltirish.
+6. «من الإنس والجن والملائكة والدواب وغيرهم» — Umumiylikni bayon qilish.
+7. «وكل منها يطلق عليه عالم يقال عالم الإنس وعالم الجن إلى غير ذلك» — Lafzni izohlash.
+8. «وغلب في جمعه بالياء والنون أولى العلم على غيرهم» — Muqaddar savolga javob.
+9. «وهو من العلامة لأنه علامة على موجده» — Lafzni izohlash.
 
 ---
 
-> «جملة خبرية قصد بها الثناء»
+> «جملة خبرية قصد بها الثناء على الله بمضمونها»
 
 **Bir necha tarkib**
 
@@ -120,15 +110,13 @@ Inshoiya jumla aytilgan paytda ishni yuzaga chiqaradi: bu yerda shu so'z bilan s
 
 > «على أنه تعالى مالك لجميع الحمد من الخلق»
 
-«Alloh taolo maxluqotdan keladigan barcha hamdning egasi». Muallif shu so'z bilan «al-hamd»dagi «al» jinsiya ekaniga ishora qilganlar.
-
 **Ixtilofni tarjih bilan keltirish**
 
 Bu borada uch qovl bor:
 
-- jinsiya: hamd degan narsaning o'zi Allohga xos;
-- istig'roqiya: hamdning barcha donalari Allohga xos;
-- ahdiyya: ma'lum bir hamd nazarda tutilgan.
+- Jinsiya — hamd degan narsaning o'zi Allohga xos.
+- Istig'roqiya — hamdning barcha donalari Allohga xos.
+- Ahdiyya — ma'lum bir hamd nazarda tutilgan.
 
 So'fiylar esa bu yerda Allohning o'zi o'ziga aytgan hamdi nazarda tutilgan deydilar.
 
