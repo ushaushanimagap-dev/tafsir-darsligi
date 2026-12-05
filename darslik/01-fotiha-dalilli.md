@@ -2,6 +2,20 @@
 
 ## Sura taqdimi
 
+Muallif sura boshida shunday yozganlar:
+
+> مكية سبع آيات بالبسملة إن كانت منها والسابعة صراط الذين إلى آخرها وإن لم تكن منها فالسابعة غير المغضوب إلى آخرها ويقدر في أولها قولوا ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد
+
+«Makkiy, yetti oyat. Basmala suradan bo'lsa, u bilan birga yetti oyat bo'ladi va yettinchisi „sirotal-lazina"dan oxirigacha. Basmala suradan bo'lmasa, yettinchisi „g'ayril-mag'zubi"dan oxirigacha. Sura boshida „qulu" („aytinglar") so'zi taqdir qilinadi: „iyyaka na'budu"dan oldingi qism ham bandalarning so'zi bo'lib, unga mos kelishi uchun».
+
+Bu izohda uch usul bor:
+
+1. «Makkiy» — ixtilofni tarjih bilan keltirish.
+2. «Basmala suradan bo'lsa ... bo'lmasa ...» — ixtilof bayoni.
+3. «Sura boshida „qulu" taqdir qilinadi» — mahzufni taqdir qilish.
+
+---
+
 > «مكية سبع آيات»
 
 Ixtilofni tarjih bilan keltirish.
@@ -64,9 +78,27 @@ Dalil: muallifning o'z so'zlari:
 
 > الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
 
-> «جملة خبرية قصد بها الثناء»
+Muallif bu oyatga shunday izoh berganlar:
 
-Bir necha tarkib: lafzan xabariya, ma'nan inshoiya — ikkala jihatni birga olganlar.
+> جملة خبرية قصد بها الثناء على الله بمضمونها على أنه تعالى مالك لجميع الحمد من الخلق أو مستحق لأن يحمدوه والله علم على المعبود بحق رب العالمين أي مالك جميع الخلق من الإنس والجن والملائكة والدواب وغيرهم وكل منها يطلق عليه عالم يقال عالم الإنس وعالم الجن إلى غير ذلك وغلب في جمعه بالياء والنون أولى العلم على غيرهم وهو من العلامة لأنه علامة على موجده
+
+«„Al-hamdu lillah" xabar jumlasidir, u bilan Allohga sano aytish qasd qilingan. Sano jumlaning mazmuni bilan aytiladi: Alloh taolo maxluqotdan keladigan barcha hamdning egasi yoki ular hamd aytishlariga haqli zotdir. „Alloh" haq ma'bud bo'lgan Zotning ismidir. „Robbil-'alamin", ya'ni barcha maxluqotning egasi: insonlar, jinlar, farishtalar, hayvonlar va boshqalarning. Ularning har biri „olam" deb ataladi: insonlar olami, jinlar olami va hokazo deyiladi. Bu so'z yo va nun bilan ko'plik qilinganda ilm egalari boshqalardan ustun qo'yilgan. „Olam" so'zi „alomat"dan olingan, chunki u o'zini yaratgan Zotga alomatdir».
+
+Bu izohda quyidagi usullar bor:
+
+1. «Xabar jumlasi, u bilan sano qasd qilingan» — bir necha tarkib.
+2. «Barcha hamdning egasi» — ixtilofni tarjih bilan keltirish.
+3. «Egasi yoki hamd aytishlariga haqli» — ixtilof bayoni: lom egalik yoki haqdorlik ma'nosida, ikkalasi qoldirilgan.
+4. «„Alloh" haq ma'bud bo'lgan Zotning ismi» — lafzni izohlash (ta'rif).
+5. «Barcha maxluqotning egasi» — lafzni izohlash (sinonim) va ixtilofni tarjih bilan keltirish: «Robb»ning ko'p ma'nosidan «ega» tanlangan.
+6. «Insonlar, jinlar, farishtalar, hayvonlar va boshqalar» — umumiylikni bayon qilish.
+7. «Ularning har biri „olam" deb ataladi» — lafzni izohlash (ta'rif).
+8. «Ilm egalari boshqalardan ustun qo'yilgan» — muqaddar savolga javob.
+9. «„Olam" so'zi „alomat"dan olingan» — lafzni izohlash (asli).
+
+---
+
+> «جملة خبرية قصد بها الثناء»
 
 **Bir necha tarkib**
 
@@ -86,9 +118,9 @@ Inshoiya jumla aytilgan paytda ishni yuzaga chiqaradi: bu yerda shu so'z bilan s
 
 ---
 
-> «مالك لجميع الحمد»
+> «على أنه تعالى مالك لجميع الحمد من الخلق»
 
-Ixtilofni tarjih bilan keltirish: «al-hamd»dagi «al» — jinsiya.
+«Alloh taolo maxluqotdan keladigan barcha hamdning egasi». Muallif shu so'z bilan «al-hamd»dagi «al» jinsiya ekaniga ishora qilganlar.
 
 **Ixtilofni tarjih bilan keltirish**
 
