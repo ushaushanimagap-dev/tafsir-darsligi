@@ -55,6 +55,7 @@ Ikki shakl:
 **(a) Qisqa qo'llanma** (`darslik/01-fotiha.md`): Jaloloynning har bir iborasi uchun bir satr — usul.
 
 **(b) Dalilli kitob shakli** (`darslik/01-fotiha-dalilli.md`):
+- Har oyatda avval Jaloloynning shu oyatga yozgan izohi to'liq keltiriladi (arabcha + o'zbekcha ma'nosi), keyin undan chiqqan usullar raqamlab sanaladi, so'ng har usul dalili bilan alohida yoziladi (2026-12-05 kelishuvi). Iqtibos qilingan ibora ma'nosi uzilmaydigan qilib to'liq olinadi.
 - Arabcha ibora alohida iqtibos satrida.
 - Qisqa gap: arabchadan ko'rinib turgan narsa takrorlanmaydi.
 - Usul nomi alohida satrda qalin sarlavha bo'lib turadi.
