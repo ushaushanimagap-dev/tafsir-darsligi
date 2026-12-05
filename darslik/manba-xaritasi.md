@@ -64,7 +64,7 @@ Fayllar:
 - Jaloloyn, satr 40-41: «إن كانت منها» va «وإن لم تكن منها»
 - Jaloloyn, satr 41-42: «ليكون ما قبل إياك نعبد مناسبا له»
 - Futuhot, satr 146937: «أي في قول الاكثر»
-- Basmala qavllari egalari (o'zbekcha bayon, OCR): Futuhot, satr 146994-146996: «وعليه قراء مكة والكوفة»
+- Basmala qovllari egalari (o'zbekcha bayon, OCR): Futuhot, satr 146994-146996: «وعليه قراء مكة والكوفة»
 - Futuhot, satr 147034-147035: «ولو ترك هذا التقدير لاحتمل أن قوله الحمد لله رب العالمين إلى آخرها ثناء من الله على نفسه»
 - Futuhot, satr 147037: «وهو صحيح في حد ذاته»
 - Futuhot, satr 147038: «والتوافق أبلغ من التخالف»

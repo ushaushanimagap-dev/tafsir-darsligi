@@ -131,22 +131,22 @@ Futuhot «ibodat» so'zining o'zini ham ta'riflaydi:
 
 **Muallif nega yozdi?** Muallif «وغيره» va «وغيرها» deb, ibodatni ham, yordam so'raladigan ishni ham keng qilib qo'ydi. Yashirin savol: **«Oyatning o'zida nega "nimaga ibodat" va "nimaga yordam" aytilmagan?»**
 
-**Javob:** Sharhlarda ikki qavl bor.
+**Javob:** Sharhlarda ikki qovl bor.
 
-**1-qavl: umumiylik uchun.** Maf'ul aytilmasa, so'z hamma narsani qamraydi. Shunda oyat ibodat qilinadigan har bir narsani va yordam so'raladigan har bir ishni o'z ichiga oladi.
+**1-qovl: umumiylik uchun.** Maf'ul aytilmasa, so'z hamma narsani qamraydi. Shunda oyat ibodat qilinadigan har bir narsani va yordam so'raladigan har bir ishni o'z ichiga oladi.
 
 - Soviy (satr 157-158): «وحذف المعمول من كل ليؤذن بالعموم، فيتناول كل معبود به، وكل مستعان عليه» — «Ikkala fe'lning ham ma'muli tushirildi. Bu umumiylikni bildirish uchun. Shunda u ibodat qilinadigan har bir narsani va yordam so'raladigan har bir ishni qamraydi».
 - Taftazoniy (Futuhot, satr 147304-147305, OCR): «وعرم المهمات فاد من حذف مفعول نستمين» — «Muhim ishlarning hammasi nazarda tutilgani "نستعين" ning maf'uli tushirilganidan olingan».
 
-**2-qavl: maqsad fe'lning o'zi.** Bu yerda biror aniq maf'ul nazarda tutilmagan. Maqsad — ishning o'zi bo'lishi. Xuddi «كلوا واشربوا» («yenglar, ichinglar») oyatidagidek: u yerda ham nima yeyish aytilmagan, maqsad yeyish va ichishning o'zi.
+**2-qovl: maqsad fe'lning o'zi.** Bu yerda biror aniq maf'ul nazarda tutilmagan. Maqsad — ishning o'zi bo'lishi. Xuddi «كلوا واشربوا» («yenglar, ichinglar») oyatidagidek: u yerda ham nima yeyish aytilmagan, maqsad yeyish va ichishning o'zi.
 
-- Futuhot (satr 147329-147331, Samindan, OCR) ikkala qavlni birga keltiradi: «وأطلق كلا من فعلى العبادة والاستعانة فلم يذكر لهما متعلقا لتناول كل معبود به وكل مستمان عليه، أو يكون المراد وقوع الفمل من غيير نظر الى متعلق مخصوص نحو: (كلوا واشربوا} [القرة: 60) اي : أوقموا هذين الفعلين» — «Ibodat va yordam so'rash fe'llarining ikkalasi ham mutlaq qoldirildi, ularga muta'allaq zikr qilinmadi. Bu ibodat qilinadigan har bir narsani va yordam so'raladigan har bir ishni qamrashi uchun. Yoki maqsad biror aniq muta'allaqqa qaramay, fe'lning o'zi yuzaga chiqishi. Masalan, "yenglar, ichinglar" (Baqara, 60), ya'ni shu ikki ishni qilinglar».
+- Futuhot (satr 147329-147331, Samindan, OCR) ikkala qovlni birga keltiradi: «وأطلق كلا من فعلى العبادة والاستعانة فلم يذكر لهما متعلقا لتناول كل معبود به وكل مستمان عليه، أو يكون المراد وقوع الفمل من غيير نظر الى متعلق مخصوص نحو: (كلوا واشربوا} [القرة: 60) اي : أوقموا هذين الفعلين» — «Ibodat va yordam so'rash fe'llarining ikkalasi ham mutlaq qoldirildi, ularga muta'allaq zikr qilinmadi. Bu ibodat qilinadigan har bir narsani va yordam so'raladigan har bir ishni qamrashi uchun. Yoki maqsad biror aniq muta'allaqqa qaramay, fe'lning o'zi yuzaga chiqishi. Masalan, "yenglar, ichinglar" (Baqara, 60), ya'ni shu ikki ishni qilinglar».
 
-**Muallif holati:** (a) Muallif bittasiga moyil. U «وغيرها» deb, yordam so'raladigan ishni keng qildi. Bu 1-qavlga, ya'ni umumiylik qavliga mos keladi.
+**Muallif holati:** (a) Muallif bittasiga moyil. U «وغيرها» deb, yordam so'raladigan ishni keng qildi. Bu 1-qovlga, ya'ni umumiylik qovliga mos keladi.
 
-**Qaysi usul:** **5 — Bir necha tarkib yoki qavl**, holat (a). Sharhlarda ikki qavl bor, muallifning so'zi ulardan biriga ishora qiladi.
+**Qaysi usul:** **5 — Bir necha tarkib yoki qovl**, holat (a). Sharhlarda ikki qovl bor, muallifning so'zi ulardan biriga ishora qiladi.
 
-> **Muhim:** bu — dastlabki kuzatuvlarimizdagi «maf'ul yo'q — maqsad fe'lning o'zi» degan holatga birinchi misol. Lekin bu qavlni Jaloloyn emas, Samin aytgan (Futuhot orqali). Jaloloyn umumiylik qavliga moyil.
+> **Muhim:** bu — dastlabki kuzatuvlarimizdagi «maf'ul yo'q — maqsad fe'lning o'zi» degan holatga birinchi misol. Lekin bu qovlni Jaloloyn emas, Samin aytgan (Futuhot orqali). Jaloloyn umumiylik qovliga moyil.
 
 ---
 
@@ -240,7 +240,7 @@ Bu qisqa izohda oltita usul jamlangan:
 - **10 — Murodni ta'yin qilish:** «من توحيد وغيره» — «ibodat» dan murod e'tiqodiy va amaliy ibodat ekani aytildi.
 - **6 — Lafzni izohlash:** «وبطلب المعونة» — «نستعين» «yordam so'rash» deb ochildi.
 - **3 — Mahzufni taqdir qilish:** «على العبادة وغيرها» — nimaga yordam so'ralishi o'rniga qo'yildi.
-- **5, holat (a):** maf'ul tushirilishida ikki qavl bor; muallifning «وغيرها» so'zi umumiylik qavliga mos.
+- **5, holat (a):** maf'ul tushirilishida ikki qovl bor; muallifning «وغيرها» so'zi umumiylik qovliga mos.
 - **5, holat (c):** iltifot, «إياك» ning takrori, ibodatning oldin kelishi va ko'plik shakli haqida muallif jim, sharhlar gapiradi.
 
 ---

@@ -32,7 +32,7 @@
 | 2 | Ixtilof bayoni | Muallifning o'zi ixtilofni ochiq aytadi |
 | 3 | Mahzufni taqdir qilish | Aytilmagan so'z o'rniga qo'yiladi |
 | 4 | Muqaddar savolga javob | Yozilmagan savolga javob beriladi |
-| 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi |
+| 5 | Bir necha tarkib yoki qovl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi |
 | 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi |
 | 7 | Aqidaviy tanzih | Alloh sifati unga munosib ma'noda izohlanadi |
 | 8 | Qiroat bayoni | Boshqa qiroat va uning ma'nosi aytiladi |
@@ -56,13 +56,13 @@
 
 Muallif tafsirdan oldin ikki ma'lumot berdi: sura makkiy va yetti oyatdan iborat.
 
-Sharhlar: Futuhot (satr 146937, OCR) «makkiy» so'zini ko'pchilik qavli deb izohlaydi: «توله: (مكية) أي في قول الاكثر» — «"Makkiy", ya'ni ko'pchilikning qavlida».
+Sharhlar: Futuhot (satr 146937, OCR) «makkiy» so'zini ko'pchilik qovli deb izohlaydi: «توله: (مكية) أي في قول الاكثر» — «"Makkiy", ya'ni ko'pchilikning qovlida».
 
 ### 2-usul. Ixtilof bayoni
 
-**Ta'rif.** Muallifning o'zi masalada ixtilof borligini ochiq aytadi va har bir qavlni ko'rsatadi. Ba'zan bir qavlni tarjih qiladi, ya'ni kuchliroq deb tanlaydi, ba'zan tarjih qilmaydi.
+**Ta'rif.** Muallifning o'zi masalada ixtilof borligini ochiq aytadi va har bir qovlni ko'rsatadi. Ba'zan bir qovlni tarjih qiladi, ya'ni kuchliroq deb tanlaydi, ba'zan tarjih qilmaydi.
 
-**Nimaga kerak.** Talaba masalada bir necha qavl borligini biladi va muallif ulardan birini tanlagan-tanlamaganini ajrata oladi.
+**Nimaga kerak.** Talaba masalada bir necha qovl borligini biladi va muallif ulardan birini tanlagan-tanlamaganini ajrata oladi.
 
 **Fotiha misoli**
 
@@ -70,14 +70,14 @@ Sharhlar: Futuhot (satr 146937, OCR) «makkiy» so'zini ko'pchilik qavli deb izo
 
 > سبع آيات بالبسملة إن كانت منها والسابعة صراط الذين إلى آخرها وإن لم تكن منها فالسابعة غير المغضوب إلى آخرها
 
-Fotiha yetti oyat ekanida ixtilof yo'q, ixtilof basmalada. Muallif oyatlar sanog'i basmalaga bog'liq ekanini ko'rsatish uchun ikki qavlni shart bilan yozdi:
+Fotiha yetti oyat ekanida ixtilof yo'q, ixtilof basmalada. Muallif oyatlar sanog'i basmalaga bog'liq ekanini ko'rsatish uchun ikki qovlni shart bilan yozdi:
 
 - basmala Fotihadan bo'lsa, yettinchi oyat «صراط الذين» dan boshlanadi;
 - basmala Fotihadan bo'lmasa, yettinchi oyat «غير المغضوب» dan boshlanadi.
 
 **Tarjih:** muallif tarjih qilmagan.
 
-Sharhlar: Futuhot (satr 146994-146996, OCR) har qavlning egalarini keltiradi: «آية من الفاتحة وعليه قراء مكة والكوفة ونقهاؤهما وابن المبارك والشافعي، وقيل: ليست متها وعليه قراء المدينة والبصرة والشام ونقهاؤها والأوزاعي ومالك» — «Basmala Fotihaning oyati: Makka va Kufa qorilari va faqihlari, Ibn al-Muborak va Shofe'iy shu qavlda. Yana: Fotihadan emas, deyilgan: Madina, Basra va Sham qorilari va faqihlari, Avzo'iy va Molik shu qavlda».
+Sharhlar: Futuhot (satr 146994-146996, OCR) har qovlning egalarini keltiradi: «آية من الفاتحة وعليه قراء مكة والكوفة ونقهاؤهما وابن المبارك والشافعي، وقيل: ليست متها وعليه قراء المدينة والبصرة والشام ونقهاؤها والأوزاعي ومالك» — «Basmala Fotihaning oyati: Makka va Kufa qorilari va faqihlari, Ibn al-Muborak va Shofe'iy shu qovlda. Yana: Fotihadan emas, deyilgan: Madina, Basra va Sham qorilari va faqihlari, Avzo'iy va Molik shu qovlda».
 
 ### 3-usul. Mahzufni taqdir qilish
 
@@ -133,7 +133,7 @@ Sharhlar: Soviy (satr 95-96): «فتحصل أن الوصف بالملكية ثا
 
 Sharhlar: Soviy (satr 100-101) savolni ochiq yozadi: «وفيها إشكال، وهو أن (مالك) اسم فاعل، وإضافته لفظية لا تفيدة التعريف، فكيف توصف المعرفة بالنكرة؟» — «Unda bir mushkul bor: "مالك" ismi foil, izofasi lafziy, ma'rifa qilmaydi. Ma'rifa nakira bilan qanday sifatlanadi?»
 
-### 5-usul. Bir necha tarkib yoki qavl
+### 5-usul. Bir necha tarkib yoki qovl
 
 **Ta'rif.** Bir iborani bir necha xil tarkib qilish yoki bir necha xil tushunish mumkin. Muallif ulardan birini yozadi, boshqa o'qishlar borligini sharhlardan bilamiz. Muallifning holati uch xil bo'ladi:
 
@@ -141,7 +141,7 @@ Sharhlar: Soviy (satr 100-101) savolni ochiq yozadi: «وفيها إشكال، �
 - **(b) ikkalasini yoki hammasini qoldirgan;**
 - **(c) tanlamagan, masalani ochiq qoldirgan.**
 
-**Nimaga kerak.** Talaba Jaloloyn yozgan narsa yagona qavl emasligini biladi va muallifning tanlovini boshqa qavllardan ajrata oladi. Har misolda faqat biz topgan o'qishlar sanaladi; boshqa kitoblarda yana qavllar bo'lishi mumkin.
+**Nimaga kerak.** Talaba Jaloloyn yozgan narsa yagona qovl emasligini biladi va muallifning tanlovini boshqa qovllardan ajrata oladi. Har misolda faqat biz topgan o'qishlar sanaladi; boshqa kitoblarda yana qovllar bo'lishi mumkin.
 
 **Fotiha misollari**
 
@@ -149,7 +149,7 @@ Sharhlar: Soviy (satr 100-101) savolni ochiq yozadi: «وفيها إشكال، �
 
 > { الحمد لله } جملة خبرية قصد بها الثناء على الله بمضمونها
 
-Muallif jumlani «xabariya» dedi va darhol «قصد بها الثناء» deb qo'shdi. Shu bilan shakli xabar, maqsadi esa hamd aytish ekanini ikkalasini birga ko'rsatdi. Bu raqib qavllar emas, bitta jumlaning ikki jihati.
+Muallif jumlani «xabariya» dedi va darhol «قصد بها الثناء» deb qo'shdi. Shu bilan shakli xabar, maqsadi esa hamd aytish ekanini ikkalasini birga ko'rsatdi. Bu raqib qovllar emas, bitta jumlaning ikki jihati.
 
 Sharhlar: Soviy (satr 44-45): «(خبرية) أي لفظا وهي إنشائية معنى بدليل قوله: (قصد الثناء)» — «Lafzan xabariya, ma'nan esa insha'iya; dalili — muallifning "sanoni qasd qilgan" degan so'zi».
 
@@ -157,7 +157,7 @@ Sharhlar: Soviy (satr 44-45): «(خبرية) أي لفظا وهي إنشائية
 
 > على أنه تعالى مالك لجميع الحمد من الخلق
 
-Muallif «ال» haqida ochiq gapirmadi. Lekin «مالك لجميع الحمد» iborasi bilan jinsiya ma'nosiga ishora qildi. Boshqa qavllar: istighroqiya va ahdiyya.
+Muallif «ال» haqida ochiq gapirmadi. Lekin «مالك لجميع الحمد» iborasi bilan jinsiya ma'nosiga ishora qildi. Boshqa qovllar: istighroqiya va ahdiyya.
 
 Sharhlar: Soviy (satr 46-47): «وفي ذلك إشارة إلى أن أل في الحمد جنسية، وهو الأولى من جعلها استغراقية أو عهدية» — «Bunda "الحمد" dagi "ال" jinsiya ekaniga ishora bor; bu uni istighroqiya yoki ahdiyya deyishdan afzal».
 
@@ -171,7 +171,7 @@ Sharhlar: Soviy (satr 51-52): «أشار بذلك إلى أن اللام في { 
 
 **5.4.** «العالمين» dagi taghlib — **(a)** (Jaloloyn, Fotiha 2, satr 50) — 4.2 dagi matn.
 
-Muallif taghlibni tanladi. Boshqa qavl: so'z aslida faqat ilm egalari uchun qo'yilgan, boshqalar ularga ergashib kiradi.
+Muallif taghlibni tanladi. Boshqa qovl: so'z aslida faqat ilm egalari uchun qo'yilgan, boshqalar ularga ergashib kiradi.
 
 Sharhlar: Soviy (satr 70-71): «وقيل: لا تغليب، بل هو اسم وضع لذوي العلم من الملائكة والثقلين، وتناوله لغيرهم بطريق التبع» — «Taghlib yo'q, deyilgan: bu ilm egalari — farishtalar, insonlar va jinlar uchun qo'yilgan ism, boshqalarni ergashish yo'li bilan qamraydi».
 
@@ -181,7 +181,7 @@ Sharhlar: Soviy (satr 70-71): «وقيل: لا تغليب، بل هو اسم و�
 
 Muallif «علم» dedi, lekin ism jomid yoki mushtaq ekanini aytmadi.
 
-Sharhlar: Soviy (satr 53): «علم شخص عربي مرتجل جامد وهو الصحيح» — «Arabcha, murtajal, jomid atoqli ism; to'g'risi shu». Soviy Zamaxshariydan boshqa qavlni naql qiladi (satr 54-55): «إنه اسم جنس صار علما بالغلبة مشتق من أله» — «U jins ismi bo'lib, ko'p ishlatilishi bilan atoqli ismga aylangan, "أله" dan olingan». Futuhot (satr 147140, OCR) ham jomid qavlni to'g'ri deydi: «جامد اي غير مشتق وهو الصحيح».
+Sharhlar: Soviy (satr 53): «علم شخص عربي مرتجل جامد وهو الصحيح» — «Arabcha, murtajal, jomid atoqli ism; to'g'risi shu». Soviy Zamaxshariydan boshqa qovlni naql qiladi (satr 54-55): «إنه اسم جنس صار علما بالغلبة مشتق من أله» — «U jins ismi bo'lib, ko'p ishlatilishi bilan atoqli ismga aylangan, "أله" dan olingan». Futuhot (satr 147140, OCR) ham jomid qovlni to'g'ri deydi: «جامد اي غير مشتق وهو الصحيح».
 
 > **Talabaga eslatma:** Jaloloyn tarjih qilmagan; Soviy va Futuhot tarjih qilgan; boshqa kitoblardan ham tekshirib ko'ring.
 
@@ -227,7 +227,7 @@ Sharhlar: Soviy (satr 174-175): «والهداية تطلق على الدلال�
 
 > ويبدل من الذين بصلته { غير المغضوب عليهم }
 
-Muallif «غير المغضوب» ni «الذين» ga badal qildi. Ikkinchi qavl — u «الذين» ga na't.
+Muallif «غير المغضوب» ni «الذين» ga badal qildi. Ikkinchi qovl — u «الذين» ga na't.
 
 Sharhlar: Soviy (satr 242): «قوله: { غير المغضوب } بكسر الراء بدل كما قال المفسر، أو نعت» — «"غير" ro kasrasi bilan; muallif aytganidek badal yoki na't». Soviy (satr 232-233): «وقيل: نعت ل { الذين }» — «"الذين" ga na't, deyilgan».
 
@@ -235,25 +235,25 @@ Sharhlar: Soviy (satr 242): «قوله: { غير المغضوب } بكسر ال�
 
 > { صراط الذين أنعمت عليهم } بالهداية
 
-Muallif ne'matni «hidoyat» deb aniqladi. Shu bilan ne'mat berilganlar barcha mo'minlar ekaniga ishora qildi. Boshqa qavllar: Niso surasidagi to'rt toifa (payg'ambarlar, siddiqlar, shahidlar, solihlar); faqat payg'ambarlar; Muso va Iso alayhimassalomning tahrifdan oldingi ummatlari.
+Muallif ne'matni «hidoyat» deb aniqladi. Shu bilan ne'mat berilganlar barcha mo'minlar ekaniga ishora qildi. Boshqa qovllar: Niso surasidagi to'rt toifa (payg'ambarlar, siddiqlar, shahidlar, solihlar); faqat payg'ambarlar; Muso va Iso alayhimassalomning tahrifdan oldingi ummatlari.
 
-Sharhlar: Soviy (satr 204-205): «قوله: (بالهداية) أشار بذلك إلى أن المراد بالمنعم عليها المؤمنون، وهو أحد أقوال للمفسرين» — «"Hidoyat bilan" degan so'zi bilan ne'mat berilganlardan murod mo'minlar ekaniga ishora qildi; bu mufassirlarning qavllaridan biri». Futuhot (satr 147401-147403, Qurtubiydan, OCR) boshqa qavllarni sanaydi: «فقال الجمهور من المفسرين: إنه أراد صراط التبيين والصديقين والشهداء والصالحين، وقيل: الذين أنعمت عليهم هم الأنبياء خاصة» va «وقيل: المراد بهم أصحاب موسى وعيسى قبل التحريف والنسخ». Futuhot (satr 147404-147405, OCR): «وأثار الشارح إلى قول رابع، وهو أن المراد بهم مطلق المؤمنين حيث قال بالهداية يعني إلى الايسان» — «Muallif to'rtinchi qavlga ishora qildi: ulardan murod umuman mo'minlar, chunki u "hidoyat bilan", ya'ni imonga hidoyat bilan dedi».
+Sharhlar: Soviy (satr 204-205): «قوله: (بالهداية) أشار بذلك إلى أن المراد بالمنعم عليها المؤمنون، وهو أحد أقوال للمفسرين» — «"Hidoyat bilan" degan so'zi bilan ne'mat berilganlardan murod mo'minlar ekaniga ishora qildi; bu mufassirlarning qovllaridan biri». Futuhot (satr 147401-147403, Qurtubiydan, OCR) boshqa qovllarni sanaydi: «فقال الجمهور من المفسرين: إنه أراد صراط التبيين والصديقين والشهداء والصالحين، وقيل: الذين أنعمت عليهم هم الأنبياء خاصة» va «وقيل: المراد بهم أصحاب موسى وعيسى قبل التحريف والنسخ». Futuhot (satr 147404-147405, OCR): «وأثار الشارح إلى قول رابع، وهو أن المراد بهم مطلق المؤمنين حيث قال بالهداية يعني إلى الايسان» — «Muallif to'rtinchi qovlga ishora qildi: ulardan murod umuman mo'minlar, chunki u "hidoyat bilan", ya'ni imonga hidoyat bilan dedi».
 
 **5.12.** «المغضوب عليهم» va «الضالين» kim — **(a)** (Jaloloyn, Fotiha 7, satr 70-71):
 
 > { غير المغضوب عليهم } وهم اليهود { ولا } وغير { الضالين } وهم النصارى
 
-Muallif «g'azabga uchraganlar» — yahudiylar, «adashganlar» — nasroniylar dedi. Boshqa qavllar: umuman kofirlar; bid'atga ergashganlar va hidoyat yo'lidan adashganlar; umuman kofirlar va munofiqlar.
+Muallif «g'azabga uchraganlar» — yahudiylar, «adashganlar» — nasroniylar dedi. Boshqa qovllar: umuman kofirlar; bid'atga ergashganlar va hidoyat yo'lidan adashganlar; umuman kofirlar va munofiqlar.
 
-Sharhlar: muallifning qavlini Futuhot (satr 147441-147442, Xatibdan, OCR) hadis bilan tasdiqlaydi: «إن المنضوب عليهم اليهود وإن الضالين النصارى" رواه ابن بان وصححه» — «G'azabga uchraganlar — yahudiylar, adashganlar — nasroniylar. Ibn Hibbon rivoyat qilib, sahih degan». Soviy (satr 265) ham Moida surasi 60-oyatni dalil qiladi: «قوله: (وهم اليهود) أي لقوله تعالى فيهم». Boshqa qavllar: Soviy (satr 303-304): «ويراد من { المغضوب عليهم } و { الضآلين } عموم الكفار اعتبارا بعموم اللفظ لا بخصوص السبب» — «Lafzning umumiyligiga qarab, sababning xosligiga emas, ulardan barcha kofirlar murod qilinadi». Futuhot (satr 147483, Qurtubiydan, OCR): «وقيل: المغضوب عليهم باتباع البدع والضالين عن سنن الهدى». Futuhot (satr 147486-147487, Xatibdan, OCR): «وهو آن المغضوب عليهم مطلق الكفار والضالين هم المنافقون».
+Sharhlar: muallifning qovlini Futuhot (satr 147441-147442, Xatibdan, OCR) hadis bilan tasdiqlaydi: «إن المنضوب عليهم اليهود وإن الضالين النصارى" رواه ابن بان وصححه» — «G'azabga uchraganlar — yahudiylar, adashganlar — nasroniylar. Ibn Hibbon rivoyat qilib, sahih degan». Soviy (satr 265) ham Moida surasi 60-oyatni dalil qiladi: «قوله: (وهم اليهود) أي لقوله تعالى فيهم». Boshqa qovllar: Soviy (satr 303-304): «ويراد من { المغضوب عليهم } و { الضآلين } عموم الكفار اعتبارا بعموم اللفظ لا بخصوص السبب» — «Lafzning umumiyligiga qarab, sababning xosligiga emas, ulardan barcha kofirlar murod qilinadi». Futuhot (satr 147483, Qurtubiydan, OCR): «وقيل: المغضوب عليهم باتباع البدع والضالين عن سنن الهدى». Futuhot (satr 147486-147487, Xatibdan, OCR): «وهو آن المغضوب عليهم مطلق الكفار والضالين هم المنافقون».
 
 **5.13.** «ولا» dagi «لا» — **(a)** (Jaloloyn, Fotiha 7, satr 71):
 
 > { ولا } وغير { الضالين }
 
-Muallif «لا» ni «غير» bilan izohlab, uning «غير» ma'nosida ekanini tanladi. Boshqa qavl: «لا» zoida, ya'ni inkorni ta'kidlash uchun keltirilgan.
+Muallif «لا» ni «غير» bilan izohlab, uning «غير» ma'nosida ekanini tanladi. Boshqa qovl: «لا» zoida, ya'ni inkorni ta'kidlash uchun keltirilgan.
 
-Sharhlar: Soviy (satr 273-274): «أشار بذلك إلى أن { لا } بمعنى غير فهي صفة» — «Bu bilan "لا" "غير" ma'nosida, demak sifat ekaniga ishora qildi». Muallifning tanlovini Umar ibn Xattob va Ubay ibn Ka'b roziyallohu anhumoning qiroati quvvatlaydi; Soviy (satr 274): «ويؤيدها قراءة عمر بن الخطاب وإبي بن كعب». Boshqa qavl: Futuhot (satr 147460, Samindan, OCR): «لا زائدة لتاكيد معنى التفي المفهوم من غير» — «"لا" zoida, "غير" dan tushunilgan inkor ma'nosini ta'kidlash uchun».
+Sharhlar: Soviy (satr 273-274): «أشار بذلك إلى أن { لا } بمعنى غير فهي صفة» — «Bu bilan "لا" "غير" ma'nosida, demak sifat ekaniga ishora qildi». Muallifning tanlovini Umar ibn Xattob va Ubay ibn Ka'b roziyallohu anhumoning qiroati quvvatlaydi; Soviy (satr 274): «ويؤيدها قراءة عمر بن الخطاب وإبي بن كعب». Boshqa qovl: Futuhot (satr 147460, Samindan, OCR): «لا زائدة لتاكيد معنى التفي المفهوم من غير» — «"لا" zoida, "غير" dan tushunilgan inkor ma'nosini ta'kidlash uchun».
 
 ### 6-usul. Lafzni izohlash
 
@@ -488,12 +488,12 @@ Har oyatda avval Jaloloyn matni, so'ng iboralar va ulardagi usullar beriladi. Ya
 
 > { الحمد لله } جملة خبرية قصد بها الثناء على الله بمضمونها على أنه تعالى مالك لجميع الحمد من الخلق أو مستحق لأن يحمدوه والله علم على المعبود بحق { رب العالمين } أي مالك جميع الخلق من الإنس والجن والملائكة والدواب وغيرهم وكل منها يطلق عليه عالم يقال عالم الإنس وعالم الجن إلى غير ذلك وغلب في جمعه بالياء والنون أولى العلم على غيرهم وهو من العلامة لأنه علامة على موجده
 
-1. «جملة خبرية قصد بها الثناء» → **5. Bir necha tarkib yoki qavl**, (b) (yangi usul — 2-bo'limga qarang). Shakli xabar, maqsadi hamd ekanini ko'rsatish uchun.
-2. «مالك لجميع الحمد» → **Bir necha tarkib yoki qavl**, (a). «ال» jinsiya ekaniga ishora.
-3. «مالك ... أو مستحق لأن يحمدوه» → **Bir necha tarkib yoki qavl**, (b). Lomning ikki ma'nosini qoldirish uchun.
-4. «والله علم على المعبود بحق» → **6. Lafzni izohlash** (yangi usul — 2-bo'limga qarang), ta'rif; **Bir necha tarkib yoki qavl**, (c). Ismni ta'riflash uchun; jomid-mushtaqlik ochiq qolgan.
-5. «رب العالمين أي مالك جميع الخلق» → **Lafzni izohlash**, sinonim; **Bir necha tarkib yoki qavl**, (a). Ko'p ma'noli «رب» ning shu o'ringa mos ma'nosini berish uchun.
-6. «وغلب في جمعه ... أولى العلم على غيرهم» → **Muqaddar savolga javob**; **Bir necha tarkib yoki qavl**, (a). «Nega "ين" bilan jam' qilingan?» degan savolga javob.
+1. «جملة خبرية قصد بها الثناء» → **5. Bir necha tarkib yoki qovl**, (b) (yangi usul — 2-bo'limga qarang). Shakli xabar, maqsadi hamd ekanini ko'rsatish uchun.
+2. «مالك لجميع الحمد» → **Bir necha tarkib yoki qovl**, (a). «ال» jinsiya ekaniga ishora.
+3. «مالك ... أو مستحق لأن يحمدوه» → **Bir necha tarkib yoki qovl**, (b). Lomning ikki ma'nosini qoldirish uchun.
+4. «والله علم على المعبود بحق» → **6. Lafzni izohlash** (yangi usul — 2-bo'limga qarang), ta'rif; **Bir necha tarkib yoki qovl**, (c). Ismni ta'riflash uchun; jomid-mushtaqlik ochiq qolgan.
+5. «رب العالمين أي مالك جميع الخلق» → **Lafzni izohlash**, sinonim; **Bir necha tarkib yoki qovl**, (a). Ko'p ma'noli «رب» ning shu o'ringa mos ma'nosini berish uchun.
+6. «وغلب في جمعه ... أولى العلم على غيرهم» → **Muqaddar savolga javob**; **Bir necha tarkib yoki qovl**, (a). «Nega "ين" bilan jam' qilingan?» degan savolga javob.
 7. «من الإنس والجن والملائكة والدواب وغيرهم وكل منها يطلق عليه عالم» → usul hali belgilanmagan. Bu «جميع الخلق» ning tafsiloti; uni alohida o'rganish kerak.
 8. «وهو من العلامة» → **Lafzni izohlash**, so'zning asli. «عالم» qayerdan olinganini ko'rsatish uchun.
 
@@ -502,7 +502,7 @@ Har oyatda avval Jaloloyn matni, so'ng iboralar va ulardagi usullar beriladi. Ya
 > { الرحمن الرحيم } أي ذي الرحمة وهي إرادة الخير لأهله
 
 1. «أي ذي الرحمة» → **Lafzni izohlash**, so'zning asli. Ikkala ism «رحمة» dan ekanini ko'rsatish uchun.
-2. «وهي إرادة الخير» → **Lafzni izohlash**, ta'rif; **7. Aqidaviy tanzih** (yangi usul — 2-bo'limga qarang); **Bir necha tarkib yoki qavl**, (a). Rahmatni Allohga munosib ma'noda, zot sifati sifatida ta'riflash uchun.
+2. «وهي إرادة الخير» → **Lafzni izohlash**, ta'rif; **7. Aqidaviy tanzih** (yangi usul — 2-bo'limga qarang); **Bir necha tarkib yoki qovl**, (a). Rahmatni Allohga munosib ma'noda, zot sifati sifatida ta'riflash uchun.
 
 ### 4-oyat (satr 57-60)
 
@@ -510,12 +510,12 @@ Har oyatda avval Jaloloyn matni, so'ng iboralar va ulardagi usullar beriladi. Ya
 
 (Lemma Soviy bo'yicha «ملك»; 5-bo'limga qarang.)
 
-1. «أي الجزاء» → **Lafzni izohlash**, sinonim; **Bir necha tarkib yoki qavl**, (a). «الدين» ning shu o'rindagi ma'nosini berish uchun.
+1. «أي الجزاء» → **Lafzni izohlash**, sinonim; **Bir necha tarkib yoki qovl**, (a). «الدين» ning shu o'rindagi ma'nosini berish uchun.
 2. «وهو يوم القيامة» → **10. Murodni ta'yin qilish** (yangi usul — 2-bo'limga qarang). «Jazo kuni» qaysi kun ekanini aytish uchun.
 3. «وخص بالذكر لأنه لا ملك ظاهرا فيه لأحد» → **Muqaddar savolga javob**. «Nega aynan shu kun?» degan savolga javob.
 4. «بدليل لمن الملك اليوم لله» → **9. Qur'ondan shohid keltirish** (yangi usul — 2-bo'limga qarang). Oldingi so'zga Qur'ondan dalil.
 5. «ومن قرأ مالك» → **8. Qiroat bayoni** (yangi usul — 2-bo'limga qarang). Ikkinchi qiroatni va uning ma'nosini aytish uchun.
-6. «مالك الأمر كله في يوم القيامة أو هو موصوف بذلك دائما» → **Bir necha tarkib yoki qavl**, (b). Ikki ma'noni qoldirish uchun.
+6. «مالك الأمر كله في يوم القيامة أو هو موصوف بذلك دائما» → **Bir necha tarkib yoki qovl**, (b). Ikki ma'noni qoldirish uchun.
 7. «كغافر الذنب» → **Qur'ondan shohid keltirish**. Qur'ondagi o'xshash sifatga qiyoslash uchun.
 8. «فصح وقوعه صفة لمعرفة» → **Muqaddar savolga javob** (nahviy). «Ismi foil ma'rifaga qanday sifat bo'ladi?» degan savolga javob.
 
@@ -534,17 +534,17 @@ Har oyatda avval Jaloloyn matni, so'ng iboralar va ulardagi usullar beriladi. Ya
 
 > { اهدنا الصراط المستقيم } أي أرشدنا إليه ويبدل منه
 
-1. «أي أرشدنا إليه» → **Lafzni izohlash**, sinonim; **Bir necha tarkib yoki qavl**, (a). «اهدنا» ning ma'nosini berish uchun.
+1. «أي أرشدنا إليه» → **Lafzni izohlash**, sinonim; **Bir necha tarkib yoki qovl**, (a). «اهدنا» ning ma'nosini berish uchun.
 2. «ويبدل منه» → **13. I'robni bayon qilish** (yangi usul — 2-bo'limga qarang). Keyingi oyat shu yo'lning bayoni ekanini ko'rsatish uchun.
 
 ### 7-oyat (satr 70-72)
 
 > { صراط الذين أنعمت عليهم } بالهداية ويبدل من الذين بصلته { غير المغضوب عليهم } وهم اليهود { ولا } وغير { الضالين } وهم النصارى ونكته البدل إفادة أن المهتدين ليسوا يهودا ولا نصارى
 
-1. «بالهداية» → **Murodni ta'yin qilish**; **Bir necha tarkib yoki qavl**, (a). Ne'mat nima ekanini aniqlash va ne'mat berilganlar mo'minlar ekaniga ishora qilish uchun.
-2. «ويبدل من الذين بصلته» → **I'robni bayon qilish**; **Bir necha tarkib yoki qavl**, (a). «غير» ning nahviy vazifasini aytish uchun.
-3. «وهم اليهود» / «وهم النصارى» → **Murodni ta'yin qilish**; **Bir necha tarkib yoki qavl**, (a). Umumiy aytilgan ikki toifani aniqlash uchun.
-4. «{ ولا } وغير» → **Lafzni izohlash**, harfning ma'nosi; **Bir necha tarkib yoki qavl**, (a). «لا» ning ma'nosini berish uchun.
+1. «بالهداية» → **Murodni ta'yin qilish**; **Bir necha tarkib yoki qovl**, (a). Ne'mat nima ekanini aniqlash va ne'mat berilganlar mo'minlar ekaniga ishora qilish uchun.
+2. «ويبدل من الذين بصلته» → **I'robni bayon qilish**; **Bir necha tarkib yoki qovl**, (a). «غير» ning nahviy vazifasini aytish uchun.
+3. «وهم اليهود» / «وهم النصارى» → **Murodni ta'yin qilish**; **Bir necha tarkib yoki qovl**, (a). Umumiy aytilgan ikki toifani aniqlash uchun.
+4. «{ ولا } وغير» → **Lafzni izohlash**, harfning ma'nosi; **Bir necha tarkib yoki qovl**, (a). «لا» ning ma'nosini berish uchun.
 5. «ونكته البدل إفادة أن المهتدين ليسوا يهودا ولا نصارى» → **Balog'iy nuktani bayon qilish**. Badalning nozik ma'nosini ochish uchun.
 
 ---

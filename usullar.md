@@ -23,7 +23,7 @@ OpenITI nusxasidagi (JK000818) Jaloloyn matnida ba'zi xatolar bor. Bunday joyda 
 | 2 | Ixtilof bayoni | Muallifning o'zi ixtilofni ochiq aytadi | Fotiha taqdimi |
 | 3 | Mahzufni taqdir qilish | Aytilmagan so'z o'rniga qo'yiladi | Fotiha taqdimi |
 | 4 | Muqaddar savolga javob | Yozilmagan savolga javob beriladi | Fotiha taqdimi, Fotiha 2, Fotiha 4 |
-| 5 | Bir necha tarkib yoki qavl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2, Fotiha 3, Fotiha 4, Fotiha 6, Fotiha 7 |
+| 5 | Bir necha tarkib yoki qovl | Muallif bitta o'qishni yozadi, boshqalari sharhlardan ma'lum bo'ladi | Fotiha 2, Fotiha 3, Fotiha 4, Fotiha 6, Fotiha 7 |
 | 6 | Lafzni izohlash | So'z sinonim, ta'rif yoki asli bilan ochiladi | Fotiha 2, Fotiha 3, Fotiha 4, Fotiha 5, Fotiha 6, Fotiha 7 |
 | 7 | Aqidaviy tanzih | Alloh sifatining lug'aviy ma'nosi unga munosib emas bo'lsa, Allohga yarasha ma'noda izohlanadi | Fotiha 3 |
 | 8 | Qiroat bayoni | Muallif qiroatni eslatib, boshqa o'qishni va uning ma'nosini yoki nahviy natijasini aytadi | Fotiha 4 |
@@ -101,17 +101,17 @@ Batafsil dars: `ish/05-oyat-dars.md`.
 
 Jaloloyn bu yerda ikki narsani aytadi. Birinchisi: sura makkiy, ya'ni Makkada nozil bo'lgan. Ikkinchisi: suraning yetti oyati bor.
 
-Sharhlar: Futuhot (satr 146937-146938, OCR) «مكية» so'zida boshqa qavllarni ham keltiradi: «أي في قول الاكثر، وقال مجاهد: مدنية، وقيل: نزلت مرتين». Keyin Bag'aviydan «والأول أصح» degan so'zni naql qiladi. Soviyda sura taqdimiga sharh topilmadi.
+Sharhlar: Futuhot (satr 146937-146938, OCR) «مكية» so'zida boshqa qovllarni ham keltiradi: «أي في قول الاكثر، وقال مجاهد: مدنية، وقيل: نزلت مرتين». Keyin Bag'aviydan «والأول أصح» degan so'zni naql qiladi. Soviyda sura taqdimiga sharh topilmadi.
 
-Jaloloyn bu yerda bitta qavlni yozgan, boshqa qavllar sharhdan ma'lum bo'ladi. Shuning uchun bu joy 5-usulga ham misol bo'la oladi.
+Jaloloyn bu yerda bitta qovlni yozgan, boshqa qovllar sharhdan ma'lum bo'ladi. Shuning uchun bu joy 5-usulga ham misol bo'la oladi.
 
 ---
 
 ## 2. Ixtilof bayoni
 
-**Ta'rif.** Muallifning o'zi masalada ixtilof borligini ochiq aytadi va har bir qavlni ko'rsatadi. Ba'zan bir qavlni tarjih qiladi, ya'ni kuchliroq deb tanlaydi. Ba'zan tarjih qilmaydi.
+**Ta'rif.** Muallifning o'zi masalada ixtilof borligini ochiq aytadi va har bir qovlni ko'rsatadi. Ba'zan bir qovlni tarjih qiladi, ya'ni kuchliroq deb tanlaydi. Ba'zan tarjih qilmaydi.
 
-**Nimaga kerak.** Talaba masalada bir necha qavl borligini biladi va muallif ulardan birini tanlagan-tanlamaganini ajrata oladi.
+**Nimaga kerak.** Talaba masalada bir necha qovl borligini biladi va muallif ulardan birini tanlagan-tanlamaganini ajrata oladi.
 
 **Misollar**
 
@@ -119,14 +119,14 @@ Jaloloyn bu yerda bitta qavlni yozgan, boshqa qavllar sharhdan ma'lum bo'ladi. S
 
 > سبع آيات بالبسملة إن كانت منها والسابعة صراط الذين إلى آخرها وإن لم تكن منها فالسابعة غير المغضوب إلى آخرها
 
-Fotiha yetti oyat ekanida ixtilof yo'q. Ixtilof basmalada: u Fotihaning oyatimi yoki yo'qmi. Jaloloyn ikki qavlni shart bilan beradi:
+Fotiha yetti oyat ekanida ixtilof yo'q. Ixtilof basmalada: u Fotihaning oyatimi yoki yo'qmi. Jaloloyn ikki qovlni shart bilan beradi:
 
-- **1-qavl.** Basmala Fotihadan bo'lsa, u birinchi oyat bo'ladi. Unda yettinchi oyat «صراط الذين» dan sura oxirigacha.
-- **2-qavl.** Basmala Fotihadan bo'lmasa, yettinchi oyat «غير المغضوب» dan sura oxirigacha.
+- **1-qovl.** Basmala Fotihadan bo'lsa, u birinchi oyat bo'ladi. Unda yettinchi oyat «صراط الذين» dan sura oxirigacha.
+- **2-qovl.** Basmala Fotihadan bo'lmasa, yettinchi oyat «غير المغضوب» dan sura oxirigacha.
 
-**Tarjih:** Jaloloyn tarjih qilmagan. U ikki qavlni «إن كانت» va «وإن لم تكن» shartlari bilan beradi, qaysi biri kuchli ekanini aytmaydi.
+**Tarjih:** Jaloloyn tarjih qilmagan. U ikki qovlni «إن كانت» va «وإن لم تكن» shartlari bilan beradi, qaysi biri kuchli ekanini aytmaydi.
 
-Sharhlar: Futuhot (satr 146994-146996, OCR) al-Xatibdan har qavlning egalarini keltiradi. 1-qavl: «آية من الفاتحة وعليه قراء مكة والكوفة ونقهاؤهما وابن المبارك والشافعي», ya'ni Makka va Kufa qorilari va faqihlari, Ibn al-Muborak, Shofe'iy. 2-qavl: «وقيل: ليست متها وعليه قراء المدينة والبصرة والشام ونقهاؤها والأوزاعي ومالك», ya'ni Madina, Basra va Sham qorilari va faqihlari, Avzo'iy, Molik. Futuhot (satr 146975-146977, OCR) bu iborani noaniq deydi: «هذا التعبير يوهم أنها ان لم تكن منها فليست سبعا». Ya'ni ibora «basmala Fotihadan bo'lmasa, sura yetti oyat bo'lmaydi» degan xayolni berishi mumkin. Futuhot boshqacha tartib taklif qilib, shunday aytilsa «لكان أوضح» deydi. Soviy bu ixtilofni muhokama qilmagan.
+Sharhlar: Futuhot (satr 146994-146996, OCR) al-Xatibdan har qovlning egalarini keltiradi. 1-qovl: «آية من الفاتحة وعليه قراء مكة والكوفة ونقهاؤهما وابن المبارك والشافعي», ya'ni Makka va Kufa qorilari va faqihlari, Ibn al-Muborak, Shofe'iy. 2-qovl: «وقيل: ليست متها وعليه قراء المدينة والبصرة والشام ونقهاؤها والأوزاعي ومالك», ya'ni Madina, Basra va Sham qorilari va faqihlari, Avzo'iy, Molik. Futuhot (satr 146975-146977, OCR) bu iborani noaniq deydi: «هذا التعبير يوهم أنها ان لم تكن منها فليست سبعا». Ya'ni ibora «basmala Fotihadan bo'lmasa, sura yetti oyat bo'lmaydi» degan xayolni berishi mumkin. Futuhot boshqacha tartib taklif qilib, shunday aytilsa «لكان أوضح» deydi. Soviy bu ixtilofni muhokama qilmagan.
 
 ---
 
@@ -192,7 +192,7 @@ Sharhlar: Futuhot (satr 147033-147036, OCR) javobni shunday xulosa qiladi: «ف�
 
 **Javob bo'lgan so'zlar:** «وغلب ... أولى العلم على غيرهم».
 
-Sharhlar: Soviy (satr 71-72) ilm egalari nega ustun qo'yilganini aytadi: «أي لشرفهم». Futuhot (satr 147191-147192, OCR) Boyzoviy iborasini keltiradi: «وغلب العقلاء منهم نجع بالياء والنون كاتر أوصافهم». Soviy va Futuhot bu yerda boshqa qavllarni ham keltiradi (5-usul, 5.4-misolga qarang).
+Sharhlar: Soviy (satr 71-72) ilm egalari nega ustun qo'yilganini aytadi: «أي لشرفهم». Futuhot (satr 147191-147192, OCR) Boyzoviy iborasini keltiradi: «وغلب العقلاء منهم نجع بالياء والنون كاتر أوصافهم». Soviy va Futuhot bu yerda boshqa qovllarni ham keltiradi (5-usul, 5.4-misolga qarang).
 
 **4.3. «وخص بالذكر لأنه لا ملك ظاهرا فيه لأحد إلا لله تعالى»** (Jaloloyn, Fotiha 4, satr 57-58)
 
@@ -216,13 +216,13 @@ Sharhlar: Soviy (satr 100-102) savolni ochiq yozadi: «وفيها إشكال، �
 
 ---
 
-## 5. Bir necha tarkib yoki qavl
+## 5. Bir necha tarkib yoki qovl
 
 **Ta'rif.** Bir jumlani bir necha xil tarkib qilish yoki bir necha xil tushunish mumkin. Muallif ulardan bittasini yozadi. Boshqa o'qishlar borligini sharhlardan bilamiz. So'ng muallifning holatini aniqlaymiz: (a) bittasini tanlagan; (b) ikkalasini yoki hammasini qoldirgan; (c) tanlamagan, masalani ochiq qoldirgan.
 
-**Nimaga kerak.** Talaba Jaloloyn yozgan narsa yagona qavl emasligini biladi va muallifning tanlovini boshqa qavllardan ajrata oladi.
+**Nimaga kerak.** Talaba Jaloloyn yozgan narsa yagona qovl emasligini biladi va muallifning tanlovini boshqa qovllardan ajrata oladi.
 
-Har misolda faqat biz topgan o'qishlar sanaladi. Boshqa kitoblarda yana qavllar bo'lishi mumkin.
+Har misolda faqat biz topgan o'qishlar sanaladi. Boshqa kitoblarda yana qovllar bo'lishi mumkin.
 
 **Misollar**
 
@@ -235,7 +235,7 @@ Biz topgan o'qishlar:
 - **lafzan xabariya** — jumlaning shakli xabar, ya'ni bir narsani bildiradi;
 - **ma'nan insha'iya** — maqsad xabar berish emas, balki shu gapni aytish bilan Allohga hamd aytishdir.
 
-**Muallif holati:** (b) ikkala jihat birga qoldirilgan. Jaloloyn «خبرية» deydi va darhol «قصد بها الثناء» deb qo'shadi. Sharhlar bu ikki jihatni bir-biriga raqib qavl sifatida emas, Jaloloyn so'zining izohi sifatida beradi: shakli xabar, maqsadi hamd.
+**Muallif holati:** (b) ikkala jihat birga qoldirilgan. Jaloloyn «خبرية» deydi va darhol «قصد بها الثناء» deb qo'shadi. Sharhlar bu ikki jihatni bir-biriga raqib qovl sifatida emas, Jaloloyn so'zining izohi sifatida beradi: shakli xabar, maqsadi hamd.
 
 Sharhlar: Soviy (satr 44-45): «(خبرية) أي لفظا وهي إنشائية معنى بدليل قوله: (قصد الثناء)». Futuhot (satr 147126-147127, OCR): «خبرية اي لفظأ وإنشائية معنى لحصول الحمد بالتكلم بها».
 
@@ -250,7 +250,7 @@ Biz topgan o'qishlar (Soviy, satr 46-50):
 - **ahdiyya** — ma'lum bir hamd nazarda tutilgan;
 - Soviy so'fiylarning qarashini ham keltiradi: «واختار الصوفية أنها للعدد قائلين: إنه تعالى لما علم عجز خلقه عن كنه حمده، حمد نفسه بنفسه». Ular nazdida bu — Allohning o'zi o'ziga aytgan hamdi.
 
-**Muallif holati:** (a) Jaloloyn «ال» haqida ochiq gapirmaydi. Lekin uning «مالك لجميع الحمد» iborasi jinsiyaga ishora qiladi va shu qavl afzal. Bu Soviyning so'zi: «وفي ذلك إشارة إلى أن أل في الحمد جنسية، وهو الأولى من جعلها استغراقية أو عهدية».
+**Muallif holati:** (a) Jaloloyn «ال» haqida ochiq gapirmaydi. Lekin uning «مالك لجميع الحمد» iborasi jinsiyaga ishora qiladi va shu qovl afzal. Bu Soviyning so'zi: «وفي ذلك إشارة إلى أن أل في الحمد جنسية، وهو الأولى من جعلها استغراقية أو عهدية».
 
 Sharhlar: Soviy istighroqiya va ahdiyya nega afzal emasligini ham aytadi: «أما الأول فلأنه ليس في طاقة العبيد حصر أفراد الحمد، وأما الثاني فلقصوره». Futuhot (satr 147129, OCR) Karxiydan: «وأل في الحمد للجنس».
 
@@ -280,9 +280,9 @@ Biz topgan o'qishlar:
 - **taghlib yo'q** — so'zning asli ilm egalari, ya'ni farishtalar, insonlar va jinlar uchun qo'yilgan, boshqalar ularga ergashib kiradi. Soviy (satr 70-71): «وقيل: لا تغليب، بل هو اسم وضع لذوي العلم من الملائكة والثقلين، وتناوله لغيرهم بطريق التبع».
 - **bu yerda murod odamlar** — Futuhot (satr 147193, OCR) Boyzoviydan: «وقيل: عتى به الناس ههنا» (OCR yozuvi shunday).
 
-**Muallif holati:** (a) Jaloloyn taghlibni tanlagan, boshqa qavlni aytmagan.
+**Muallif holati:** (a) Jaloloyn taghlibni tanlagan, boshqa qovlni aytmagan.
 
-Sharhlar: Soviy ikkinchi qavlni «وقيل» bilan keltiradi. Futuhot (satr 147192-147193, OCR) Boyzoviydan ikkinchi qavlni ham keltiradi: «وقيل: اسم وضيع لذوي العلم من الملانكة والتقلين وتناوله لغيرهم على بيل الاسباع».
+Sharhlar: Soviy ikkinchi qovlni «وقيل» bilan keltiradi. Futuhot (satr 147192-147193, OCR) Boyzoviydan ikkinchi qovlni ham keltiradi: «وقيل: اسم وضيع لذوي العلم من الملانكة والتقلين وتناوله لغيرهم على بيل الاسباع».
 
 **5.5. «الله» ismi: jomidmi yoki mushtaqmi** (Jaloloyn, Fotiha 2, satr 47-48)
 
@@ -295,7 +295,7 @@ Biz topgan o'qishlar:
 
 **Muallif holati:** (c) tanlamagan, ochiq qoldirgan. U «علم على المعبود بحق» deydi, lekin jomid yoki mushtaq ekanini aytmaydi.
 
-Sharhlar: Soviy jomid qavlni «وهو الصحيح» deb tarjih qiladi. Futuhot (satr 147140, OCR) ham shunday: «جامد اي غير مشتق وهو الصحيح، وعند الزمخشري».
+Sharhlar: Soviy jomid qovlni «وهو الصحيح» deb tarjih qiladi. Futuhot (satr 147140, OCR) ham shunday: «جامد اي غير مشتق وهو الصحيح، وعند الزمخشري».
 
 > **Talabaga eslatma:** Jaloloyn tarjih qilmagan; Soviy va Futuhot tarjih qilgan; boshqa kitoblardan ham tekshirib ko'ring.
 
@@ -377,17 +377,17 @@ Biz topgan o'qishlar: 1) yahudiylar va nasroniylar (Jaloloyn); 2) umuman kofirla
 
 **Muallif holati:** (a) bittasini tanlagan.
 
-Sharhlar: muallifning qavlini Futuhot (satr 147441-147442, Xatibdan, OCR) hadis bilan quvvatlaydi: «إن المنضوب عليهم اليهود وإن الضالين النصارى" رواه ابن بان وصححه» (Ibn Hibbon). Soviy (satr 265-271) Moida 60-oyat va shu hadisni keltiradi. Boshqa qavllar: Soviy (satr 303-304): «ويراد من { المغضوب عليهم } و { الضآلين } عموم الكفار اعتبارا بعموم اللفظ لا بخصوص السبب». Futuhot (satr 147483, Qurtubiydan, OCR): «وقيل: المغضوب عليهم باتباع البدع والضالين عن سنن الهدى». Futuhot (satr 147486-147487, Xatibdan, OCR): «وهو آن المغضوب عليهم مطلق الكفار والضالين هم المنافقون».
+Sharhlar: muallifning qovlini Futuhot (satr 147441-147442, Xatibdan, OCR) hadis bilan quvvatlaydi: «إن المنضوب عليهم اليهود وإن الضالين النصارى" رواه ابن بان وصححه» (Ibn Hibbon). Soviy (satr 265-271) Moida 60-oyat va shu hadisni keltiradi. Boshqa qovllar: Soviy (satr 303-304): «ويراد من { المغضوب عليهم } و { الضآلين } عموم الكفار اعتبارا بعموم اللفظ لا بخصوص السبب». Futuhot (satr 147483, Qurtubiydan, OCR): «وقيل: المغضوب عليهم باتباع البدع والضالين عن سنن الهدى». Futuhot (satr 147486-147487, Xatibdan, OCR): «وهو آن المغضوب عليهم مطلق الكفار والضالين هم المنافقون».
 
 **5.13. «{ ولا } وغير»: «لا» ning ma'nosi** (Jaloloyn, Fotiha 7, satr 71)
 
 > { ولا } وغير { الضالين }
 
-Biz topgan o'qishlar: 1) «لا» — «غير» ma'nosida, sifat (Jaloloyn; Kufaliklar qavli); 2) «لا» — zoida, inkorni ta'kidlash uchun. Umar va Ubay ibn Ka'bning «وغير الضالين» qiroati birinchisini quvvatlaydi.
+Biz topgan o'qishlar: 1) «لا» — «غير» ma'nosida, sifat (Jaloloyn; Kufaliklar qovli); 2) «لا» — zoida, inkorni ta'kidlash uchun. Umar va Ubay ibn Ka'bning «وغير الضالين» qiroati birinchisini quvvatlaydi.
 
 **Muallif holati:** (a) bittasini tanlagan.
 
-Sharhlar: Soviy (satr 273-274): «أشار بذلك إلى أن { لا } بمعنى غير فهي صفة» va «ويؤيدها قراءة عمر بن الخطاب وإبي بن كعب». Futuhot (satr 147459, OCR) ham shunday. Boshqa qavl: Futuhot (satr 147460, Samindan, OCR): «لا زائدة لتاكيد معنى التفي المفهوم من غير». Futuhot (satr 147463, Qurtubiydan, OCR): «فقيل: هي زايدة قاله الطبري». Futuhot (satr 147465, OCR): «وقال الكوفيون: لا بعنى غير». Futuhot (satr 147426, OCR): «قرا عمر بن الخطاب، وأبي بن كمب غير المغضوب عليهم وغير الضالين».
+Sharhlar: Soviy (satr 273-274): «أشار بذلك إلى أن { لا } بمعنى غير فهي صفة» va «ويؤيدها قراءة عمر بن الخطاب وإبي بن كعب». Futuhot (satr 147459, OCR) ham shunday. Boshqa qovl: Futuhot (satr 147460, Samindan, OCR): «لا زائدة لتاكيد معنى التفي المفهوم من غير». Futuhot (satr 147463, Qurtubiydan, OCR): «فقيل: هي زايدة قاله الطبري». Futuhot (satr 147465, OCR): «وقال الكوفيون: لا بعنى غير». Futuhot (satr 147426, OCR): «قرا عمر بن الخطاب، وأبي بن كمب غير المغضوب عليهم وغير الضالين».
 
 **5.14. «مكية»: Fotiha makkiymi yoki madaniymi** (Jaloloyn, Fotiha taqdimi, satr 40)
 
@@ -400,7 +400,7 @@ Biz topgan o'qishlar (Futuhot, satr 146937-146949, OCR):
 - **ikki marta nozil bo'lgan** — bir marta Makkada, bir marta Madinada;
 - **yarmi Makkada, yarmi Madinada** — Abu-l-Lays Samarqandiydan.
 
-**Muallif holati:** (a) bittasini tanlagan. Bu 5-usulning misoli: ixtilofni tarjih bilan keltirish. Jaloloyn faqat «مكية» deydi va boshqa qavllarni tilga olmaydi.
+**Muallif holati:** (a) bittasini tanlagan. Bu 5-usulning misoli: ixtilofni tarjih bilan keltirish. Jaloloyn faqat «مكية» deydi va boshqa qovllarni tilga olmaydi.
 
 Sharhlar: Futuhot (satr 146937-146939, OCR): «(مكية) أي في قول الاكثر، وقال مجاهد: مدنية، وقيل: نزلت مرتين مرة بمكة حين فرضت الصلاة، ومرة بالمدينة حين حولت القبلة، ولذلك سميت مثاني قال البغوي : والأول أصح». Dalil: «ولقد آتيناك سبعا من المثاني» (Hijr 87) va Hijr surasi makkiy ekani (satr 146939 va 146948-146949). Qurtubiydan (satr 146946-146948): «فقال ابن عباس، وقتادة، وأبو العالية ... هي مكية، وقال ابو هريرة، ومجاهد ... مدنية، ويقال نزل نصفها بمكة ونصفها بالمدينة ... والأول اصح». Soviyda Fotiha uchun «مكية» so'ziga sharh topilmadi.
 
@@ -526,7 +526,7 @@ Biz topgan o'qishlar:
 **Ma'no farqi.** «ملك» va «مالك» ma'nosi bir xil emas.
 
 - **ملك:** buyruq va qaytarish bilan tasarruf qilish. **مالك:** o'zi egalik qilgan narsada tasarruf qilish. Futuhot (satr 147223-147224, Boyzoviydan, OCR): «والمالك بالألف هو المصرف في الأعيان المملوكة كيف شاء من الملك بكسر الميم الملك بحلف الألف هو المتصرف بالأمر والنهي ms5408 في المأمورين من الملك بضم الميم».
-- **Qaysi biri balandroq?** Soviy (satr 106-109) ikkala qavlni tarjihsiz beradi: «فقيل: { ملك } أعم وأبلغ من (مالك) إذ كل ملك مالك، ولا عكس ... وقيل: (مالك) أبلغ لما فيه من زيادة البناء».
+- **Qaysi biri balandroq?** Soviy (satr 106-109) ikkala qovlni tarjihsiz beradi: «فقيل: { ملك } أعم وأبلغ من (مالك) إذ كل ملك مالك، ولا عكس ... وقيل: (مالك) أبلغ لما فيه من زيادة البناء».
 - Karxiy (Futuhot, satr 147230-147231, OCR): «وكلتا القراء تين متواترة فلا ترجيح بينهما».
 - **Zot sifati va fe'l sifati.** Qurtubiy (Futuhot, satr 147272-147273, OCR): «إن وصف الله مبحانه وتعالى بأنه ملك كان ذلك من صفات ذاته … وان وصف بأنه مالك كان ذلك من صفات قعله». Ya'ni «ملك» zot sifati, «مالك» fe'l sifati.
 
@@ -598,7 +598,7 @@ Sharhlar: Futuhot (satr 147404-147405, OCR): «حيث قال بالهداية ي
 
 > { غير المغضوب عليهم } وهم اليهود { ولا } وغير { الضالين } وهم النصارى
 
-Oyatda «g'azabga uchraganlar» va «adashganlar» umumiy aytilgan. Jaloloyn ulardan murod yahudiylar va nasroniylar ekanini aytadi. Boshqa qavllar 5.12 da.
+Oyatda «g'azabga uchraganlar» va «adashganlar» umumiy aytilgan. Jaloloyn ulardan murod yahudiylar va nasroniylar ekanini aytadi. Boshqa qovllar 5.12 da.
 
 Sharhlar: Soviy (satr 265): «قوله: (وهم اليهود) أي لقوله تعالى فيهم». Soviy (satr 289): «قوله: (وهم النصارى) أي لقوله تعالى».
 
@@ -676,7 +676,7 @@ Sharhlar: Soviy (satr 199-200): «قوله: (ويبدل منه) أي بدل كل
 
 > { صراط الذين أنعمت عليهم } بالهداية ويبدل من الذين بصلته { غير المغضوب عليهم }
 
-«غير المغضوب عليهم» — «الذين» ga badal. Jaloloyn badalni tanlagan, na't qavli ham bor; shuning uchun bu 5.10 ga ham kiradi.
+«غير المغضوب عليهم» — «الذين» ga badal. Jaloloyn badalni tanlagan, na't qovli ham bor; shuning uchun bu 5.10 ga ham kiradi.
 
 Sharhlar: Soviy (satr 232-233): «قوله: (ويبدل من الذين بصلته) أي بدل كل من كل، ولا يضر إبدال النكرة من المعرفة، وقيل: نعت ل { الذين }». Futuhot (satr 147417-147418, OCR): «أي: بدل كل من كل، وعارة المين: وغير بدل من التين». Badalning nuktasi 11.2 da.
 
